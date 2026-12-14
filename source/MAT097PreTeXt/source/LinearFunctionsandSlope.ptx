@@ -1029,69 +1029,70 @@
     </exercises></subsubsection>
     <subsubsection>
       <title>Graphs of Linear Functions</title>
-      <exercises><exercise>
+      <exercises>
+      <exercise>
         <statement>
-          
-          <figure>
-            <image width="92.5%" source="LinearFunctionsandSlopeImages/Exercise23a.png" />
-          </figure>
-          
-          <figure>
-            <image width="92.5%" source="LinearFunctionsandSlopeImages/Exercise23b.png" />
-          </figure>
-          
-          <figure>
-            <image width="92.5%" source="LinearFunctionsandSlopeImages/Exercise23c.png" />
-          </figure>
-          
-          <figure>
-            <image width="92.5%" source="LinearFunctionsandSlopeImages/Exercise23d.png" />
-          </figure>
-          
+          <p>Which graphs could represent linear functions? Explain your reasoning for each graph.</p>
+          <ol marker="a" cols="2">
+            <li>
+              <image width="82%" source="LinearFunctionsandSlopeImages/Exercise23a.png">
+                <description>The graph rises and falls in a repeating wave.</description>
+              </image>
+            </li>
+            <li>
+              <image width="82%" source="LinearFunctionsandSlopeImages/Exercise23b.png">
+                <description>The graph rises by equal amounts over equal horizontal intervals and crosses the vertical axis below the origin.</description>
+              </image>
+            </li>
+            <li>
+              <image width="82%" source="LinearFunctionsandSlopeImages/Exercise23c.png">
+                <description>The graph falls by equal amounts over equal horizontal intervals and crosses the vertical axis above the origin.</description>
+              </image>
+            </li>
+            <li>
+              <image width="82%" source="LinearFunctionsandSlopeImages/Exercise23d.png">
+                <description>The graph falls steeply at first and then levels off near the horizontal axis.</description>
+              </image>
+            </li>
+          </ol>
         </statement>
         <solution>
-          <p>
-            a. could not be, the graph is clearly not a straight line.
-          </p>
-          <p>
-            b. could be, the graph appears to be a straight line.
-          </p>
-          <p>
-            c. could be, the graph appears to be a straight line.
-          </p>
-          <p>
-            d. could not be, the graph is clearly not a straight line.
-          </p>
+          <p>Graphs (b) and (c) could represent linear functions because each appears to be a straight line with a constant slope. Graphs (a) and (d) curve, so their slopes change.</p>
         </solution>
       </exercise>
       <exercise>
         <statement>
-          
-          <figure>
-            <image width="92.5%" source="LinearFunctionsandSlopeImages/Exercise24a.png" />
-          </figure>
-          
-          <figure>
-            <image width="92.5%" source="LinearFunctionsandSlopeImages/Exercise24b.png" />
-          </figure>
-          
-          <figure>
-            <image width="92.5%" source="LinearFunctionsandSlopeImages/Exercise24c.png" />
-          </figure>
-          
-          <figure>
-            <image width="92.5%" source="LinearFunctionsandSlopeImages/Exercise24d.png" />
-          </figure>
-          
+          <p>Which graphs could represent linear functions? Explain your reasoning for each graph.</p>
+          <ol marker="a" cols="2">
+            <li>
+              <image width="82%" source="LinearFunctionsandSlopeImages/Exercise24a.png">
+                <description>The graph stays at the same height above the horizontal axis.</description>
+              </image>
+            </li>
+            <li>
+              <image width="82%" source="LinearFunctionsandSlopeImages/Exercise24b.png">
+                <description>The graph rises by equal amounts over equal horizontal intervals and crosses the vertical axis above the origin.</description>
+              </image>
+            </li>
+            <li>
+              <image width="82%" source="LinearFunctionsandSlopeImages/Exercise24c.png">
+                <description>The graph rises gently to a peak near the vertical axis and then falls gently.</description>
+              </image>
+            </li>
+            <li>
+              <image width="82%" source="LinearFunctionsandSlopeImages/Exercise24d.png">
+                <description>The graph starts nearly level and rises more steeply as it moves to the right.</description>
+              </image>
+            </li>
+          </ol>
         </statement>
       </exercise>
-      </exercises><p>
-        25-38: if the answer is not a whole number,
-        express your answer either as a decimal
-        (rounded to two decimal places as needed)
-        or a reduced fraction.
-      </p>
-      <exercises><exercise>
+      <exercisegroup>
+        <title>Finding slopes</title>
+        <introduction>
+          <p>For Exercises 3 through 16, give each slope as a whole number, a reduced fraction, or a decimal rounded to two decimal places.</p>
+        </introduction>
+      <exercise>
         <statement>
           <p>
             Find the slope of the linear function whose graph passes through the points <m>(0,2)</m> and <m>(3,14)</m>.
@@ -1160,7 +1161,7 @@
         </statement>
         <solution>
           <p>
-            <m>\frac{7}{3}=2.33</m>
+            <m>\frac{7}{3}\approx 2.33</m>
           </p>
         </solution>
       </exercise>
@@ -1182,7 +1183,7 @@
         </statement>
         <solution>
           <p>
-            <m>-\frac{216}{77}=-2.81</m>
+            <m>-\frac{216}{77}\approx -2.81</m>
           </p>
         </solution>
       </exercise>
@@ -1232,40 +1233,20 @@
           </p>
         </statement>
       </exercise>
+      </exercisegroup>
       <exercise>
         <statement>
-          <p>
-            In questions 25-37 odd, which of the linear functions are increasing,
-            which are decreasing, and which are constant?
-            How do you know?
-          </p>
+          <p>For the odd-numbered exercises from 3 through 15, use the slopes to classify each function as increasing, decreasing, or constant. Explain your reasoning.</p>
         </statement>
         <solution>
-          <p>
-            If a linear function is increasing,
-            then the slope is positive.
-            So, #25 and #31 are increasing linear functions.
-          </p>
-          <p>
-            If a linear function is decreasing,
-            then the slope is negative.
-            So, #27, #29, #33 and #35 are decreasing linear functions.
-          </p>
-          <p>
-            If a function is constant, it is not changing
-            (neither increasing nor decreasing),
-            so it's slope is zero which is #37.
-          </p>
+          <p>The functions in Exercises 3 and 9 are increasing because their slopes are positive.
+          The functions in Exercises 5, 7, 11, and 13 are decreasing because their slopes are negative.
+          The function in Exercise 15 is constant because its slope is zero.</p>
         </solution>
       </exercise>
       <exercise>
         <statement>
-          <p>
-            In questions 26-38 even,
-            which of the linear functions are increasing,
-            which are decreasing, and which are constant?
-            How do you know?
-          </p>
+          <p>For the even-numbered exercises from 4 through 16, use the slopes to classify each function as increasing, decreasing, or constant. Explain your reasoning.</p>
         </statement>
       </exercise>
       <exercise>

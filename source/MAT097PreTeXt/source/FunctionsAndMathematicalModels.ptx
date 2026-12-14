@@ -1572,6 +1572,13 @@
             </ol>
           </p>
         </statement>
+        <solution>
+          <p>a. Substituting the ticket price gives <m>p(7.50)=800(-7.50^{2}+20(7.50)-64)=23{,}800</m>. The projected monthly profit is <m>\$23{,}800</m>.</p>
+          <p>b. Write the model as <m>p(x)=28{,}800-800(x-10)^2</m>. For a profit of <m>\$25{,}000</m>, we need <m>(x-10)^2=4.75</m>. The two prices are <m>10\pm\sqrt{4.75}</m> dollars, or about <m>\$7.82</m> and <m>\$12.18</m>.</p>
+          <p>c. The profit depends on the square of the distance from <m>\$10</m>. A price of <m>\$12.50</m> is just as far above <m>\$10</m> as <m>\$7.50</m> is below it.</p>
+          <p>d. If the theater considers only prices that avoid a projected loss, the break-even prices are <m>\$4</m> and <m>\$16</m>. Treating prices as continuous gives a domain of <m>4\leq x\leq16</m> and a range of <m>0\leq p(x)\leq28{,}800</m>. The maximum occurs at <m>x=10</m>.</p>
+          <p>e. No. At the same ticket price, different movies can attract different numbers of customers, so actual monthly profits can vary.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1595,16 +1602,6 @@
             </li>
           </ol>
         </statement>
-        <solution>
-          <p>
-            a. cancer risk is a function of radiation exposure.
-            It is more natural to look at this as radiation exposure determining the cancer risk.
-          </p>
-          <p>
-            b. <m>f(5)=37</m>,
-            or using the decimal equivalent for percentage <m>f(5)=0.37</m>
-          </p>
-        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1614,6 +1611,9 @@
             Interpret this function statement in ordinary English.
           </p>
         </statement>
+        <solution>
+          <p>The wholesaler charges <m>\$3{,}500</m> for a shipment of <m>250</m> kilograms of ginseng.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1649,25 +1649,6 @@
             </ol>
           </p>
         </statement>
-        <solution>
-          <p>
-            a. It makes sense that it would be fee as a function of the amount charged,
-            since the fee is calculated based on the amount charged.
-            Also, if you plug in a test value like <m>x=100</m> you get <m>f(100)=2.75</m>.
-            It makes no sense that the fee for a $2.75 charge would be $100.
-          </p>
-          <p>
-            b. <m>\$2.46</m>
-          </p>
-          <p>
-            c. <m>\$78</m>
-          </p>
-          <p>
-            d. Yes, because charges close to
-            <m>\$78</m> would also round to the same fee.
-            For example <m>\$77.99</m>
-          </p>
-        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1690,6 +1671,10 @@
             </li>
           </ol>
         </statement>
+        <solution>
+          <p>a. Model the electricity produced as a function of the hours of sunlight. The plant uses sunlight to generate electricity, so the hours of sunlight are the input.</p>
+          <p>b. <m>g(3200)=7500</m>. The input is in hours and the output is in megawatt hours.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1699,11 +1684,6 @@
             Interpret this function statement in ordinary English.
           </p>
         </statement>
-        <solution>
-          <p>
-            Her final average will be <m>87\%</m> if she gets <m>84</m> on the final.
-          </p>
-        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1740,6 +1720,12 @@
             </ol>
           </p>
         </statement>
+        <solution>
+          <p>a. <m>c(10)=24\left(\frac{20}{30}\right)=16</m>, so the mixture is 16-carat gold.</p>
+          <p>b. Solving <m>15=\frac{480}{20+x}</m> gives <m>20+x=32</m>. The jeweler needs to add <m>12</m> grams of other metal.</p>
+          <p>c. Allowing any nonnegative amount of other metal gives the domain <m>x\geq0</m> and range <m>0\lt c(x)\leq24</m>. Pure gold is 24 carats. Adding more metal lowers the purity, but the mixture always contains gold.</p>
+          <p>d. The abstract domain is all real numbers except <m>-20</m>, which makes the denominator zero.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1783,25 +1769,6 @@
             </ol>
           </p>
         </statement>
-        <solution>
-          <p>
-            a. <m>\$111</m>
-          </p>
-          <p>
-            b. 90 minutes
-          </p>
-          <p>
-            c. From 0 to the maximum reasonable length for an appliance service call in minutes.
-            One possibility is <m>\{t|0 \leq t \leq 240\}</m>.
-          </p>
-          <p>
-            d. Relevant range should be based on the costs for the service call lengths included in the domain.
-            A 0 minute service call (i.e. the cost for just showing up) is <m>\$75</m>.
-            The charge for a <m>240</m> minute call is <m>267</m>.
-            So based on my relevant domain,
-            the relevant range would be <m>\{f(t)|75 \leq f(t) \leq 267\}</m>.
-          </p>
-        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1812,6 +1779,9 @@
             Solve this problem.
           </p>
         </statement>
+        <solution>
+          <p>Each member pays <m>\$475</m> plus a share of the <m>\$1{,}850</m> fixed cost. Each share is <m>549-475=74</m> dollars, so <m>1850/74=25</m> members are going.</p>
+        </solution>
       </exercise>
     </exercises></subsubsection>
   </subsection>
