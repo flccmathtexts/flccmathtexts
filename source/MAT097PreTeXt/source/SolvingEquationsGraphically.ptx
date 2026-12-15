@@ -1223,8 +1223,6 @@
             </p>
           </solution>
         </exercise>
-      </exercises>
-      <exercises>
         <exercise>
           <statement>
             <p>
@@ -1247,15 +1245,10 @@
         <exercise>
           <statement>
             <p>
-              <m>z^{2}=3z+1</m>
+              <m>z^{2}=3z+1</m> (This equation has two solutions.)
             </p>
           </statement>
         </exercise>
-      </exercises>
-      <p>
-        (NOTE: This equation has two solutions.)
-      </p>
-      <exercises>
         <exercise>
           <statement>
             <p>

@@ -1,7 +1,6 @@
 <section xml:id="FoundationsOfAlgebraReview">
   <title>Foundations of Algebra Review</title>
   <exercises>
-    <title>Algebraic Expressions</title>
     <exercisegroup cols="2">
       <title>Algebraic Expressions</title>
       <introduction>
@@ -684,9 +683,6 @@
         </solution>
       </exercise>
     </exercisegroup>
-  </exercises>
-  <exercises>
-    <title>Exponents</title>
     <exercisegroup cols="2">
       <title>Exponents</title>
       <introduction>
@@ -923,9 +919,6 @@
         </solution>
       </exercise>
     </exercisegroup>
-  </exercises>
-  <exercises>
-    <title>Negative Exponents</title>
     <exercisegroup cols="2">
       <title>Negative Exponents</title>
       <introduction>
@@ -1262,9 +1255,6 @@
         </solution>
       </exercise>
     </exercisegroup>
-  </exercises>
-  <exercises>
-    <title>Factoring</title>
     <exercisegroup cols="2">
       <title>Factoring</title>
       <introduction>

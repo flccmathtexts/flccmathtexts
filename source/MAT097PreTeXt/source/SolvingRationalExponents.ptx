@@ -174,11 +174,15 @@
   </subsection>
   <subsection>
     <title>Exercises</title>
-    <p>
-      Express each of the following using fractional exponents.
-    </p>
-    
-    <exercises><exercise>
+    <exercises>
+    <exercisegroup>
+      <title>Writing fractional exponents</title>
+      <introduction>
+        <p>
+          Express each of the following using fractional exponents.
+        </p>
+      </introduction>
+    <exercise>
       <statement>
         <p>
           <m>\sqrt{2}</m>
@@ -261,13 +265,16 @@
         </p>
       </statement>
     </exercise>
-    
-    </exercises><p>
-      Write each of the following expressions without fractional exponents
-      (in radical form).
-    </p>
-    
-    <exercises><exercise>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Writing radicals</title>
+      <introduction>
+        <p>
+          Write each of the following expressions without fractional exponents
+          (in radical form).
+        </p>
+      </introduction>
+    <exercise>
       <statement>
         <p>
           <m>s^{\frac{1}{9}}</m>
@@ -350,12 +357,15 @@
         </p>
       </statement>
     </exercise>
-    
-    </exercises><p>
-      Solve the following equations for the given variable.
-    </p>
-    
-    <exercises><exercise>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Solving equations</title>
+      <introduction>
+        <p>
+          Solve the following equations for the given variable.
+        </p>
+      </introduction>
+    <exercise>
       <statement>
         <p>
           <m>u^{3}=125</m>
@@ -499,6 +509,7 @@
         </p>
       </statement>
     </exercise>
-    
-  </exercises></subsection>
+    </exercisegroup>
+    </exercises>
+  </subsection>
 </section>

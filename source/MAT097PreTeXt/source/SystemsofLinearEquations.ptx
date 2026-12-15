@@ -1526,6 +1526,9 @@
             Solve <m>\begin{cases}3t-11p=22\\6t-5p=10 \end{cases}</m>
             </p>
           </statement>
+          <solution>
+            <p>Double the first equation and subtract the second to get <m>-17p=34</m>. Thus <m>p=-2</m> and <m>t=0</m>.</p>
+          </solution>
         </exercise>
         <exercise>
           <statement>
@@ -1533,11 +1536,6 @@
             Solve <m>\begin{cases}5x+y=16\\x=11y-8 \end{cases}</m>
             </p>
           </statement>
-          <solution>
-            <p>
-              <m>x=3</m> and <m>y=1</m>
-            </p>
-          </solution>
         </exercise>
         <exercise>
           <statement>
@@ -1545,6 +1543,9 @@
             Solve <m>\begin{cases}2x+5y=20\\2x=y+8 \end{cases}</m>
             </p>
           </statement>
+          <solution>
+            <p>Substitute <m>2x=y+8</m> into the first equation to get <m>6y+8=20</m>. Thus <m>y=2</m> and <m>x=5</m>.</p>
+          </solution>
         </exercise>
         <exercise>
           <statement>
@@ -1552,11 +1553,6 @@
             Solve <m>\begin{cases}x=3y+1\\x=4y-2 \end{cases}</m>
             </p>
           </statement>
-          <solution>
-            <p>
-              <m>x=10</m> and <m>y=3</m>
-            </p>
-          </solution>
         </exercise>
         <exercise>
           <statement>
@@ -1564,6 +1560,9 @@
             Solve <m>\begin{cases}h=9-2t\\h=t+1 \end{cases}</m>
             </p>
           </statement>
+          <solution>
+            <p>Setting the expressions for <m>h</m> equal gives <m>9-2t=t+1</m>. Thus <m>t=8/3</m> and <m>h=11/3</m>.</p>
+          </solution>
         </exercise>
         <exercise>
           <statement>
@@ -1571,11 +1570,6 @@
             Solve <m>\begin{cases}6x+2y=22\\5x+3y=45 \end{cases}</m>
             </p>
           </statement>
-          <solution>
-            <p>
-              <m>x=-3</m> and <m>y=20</m>
-            </p>
-          </solution>
         </exercise>
         <exercise>
           <statement>
@@ -1616,6 +1610,12 @@
               </ol>
             </p>
           </statement>
+          <solution>
+            <p>a. <m>5P+12A</m> spreadsheet licenses.</p>
+            <p>b. <m>10P+8A</m> word processing licenses.</p>
+            <p>c. <m>5P+12A=200</m> and <m>10P+8A=240</m>.</p>
+            <p>d. Double the first equation and subtract the second to obtain <m>16A=160</m>. Then <m>A=10</m> and <m>P=16</m>. Order 16 Professional Packs and 10 Analyst Packs.</p>
+          </solution>
         </exercise>
         <exercise>
           <statement>
@@ -1653,14 +1653,6 @@
               </ol>
             </p>
           </statement>
-          <solution>
-            <p>
-            a. <m>5P+2J</m> b.
-            <m>2P+6J</m> c.
-            <m>\begin{cases}5P+2J=20\\2P+6J=34 \end{cases}</m> d. a green salad and a diet sprite.
-            But according to this linear system he should have 5 turkey jurkey sticks and two servings of pork rinks.
-          </p>
-          </solution>
         </exercise>
         <exercise>
           <statement>
@@ -1687,6 +1679,9 @@
             Where did she go wrong?
           </p>
           </statement>
+          <solution>
+            <p>Katrina substituted into the same equation she used to find <m>y</m>, so every point on that line passes her check. Substituting into the second equation gives <m>3x+2(2x-7)=28</m>, so <m>x=6</m> and <m>y=5</m>.</p>
+          </solution>
         </exercise>
       </exercises>
     </subsubsection>

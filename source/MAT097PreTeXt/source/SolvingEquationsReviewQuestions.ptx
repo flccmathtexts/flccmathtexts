@@ -2,11 +2,16 @@
   <title>Solving Equations Review Questions</title>
   <subsection>
     <title>Linear Equations</title>
-    <p>
-      Determine which,
-      if any, of the given values satisfy the given equations.
-    </p>
-    <exercises><exercise>
+    <exercises>
+    <exercisegroup>
+      <title>Checking solutions</title>
+      <introduction>
+        <p>
+          Determine which,
+          if any, of the given values satisfy the given equations.
+        </p>
+      </introduction>
+    <exercise>
       <statement>
         <p>
           <m>2a - 7 = 30; a = 13, -11, \text{ or } 7</m>
@@ -66,11 +71,15 @@
         </p>
       </solution>
     </exercise>
-    </exercises><p>
-      Solve each of the following equations for the variable.
-    </p>
-    
-    <exercises><exercise>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Solving for one variable</title>
+      <introduction>
+        <p>
+          Solve each of the following equations for the variable.
+        </p>
+      </introduction>
+    <exercise>
       <statement>
         <p>
           <m>7d - 21 = 42</m>
@@ -301,13 +310,16 @@
         </p>
       </solution>
     </exercise>
-    
-    </exercises><p>
-      State whether the equation is an identity,
-      contradiction, or neither.
-    </p>
-    
-    <exercises><exercise>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Classifying equations</title>
+      <introduction>
+        <p>
+          State whether the equation is an identity,
+          contradiction, or neither.
+        </p>
+      </introduction>
+    <exercise>
       <statement>
         <p>
           <m>15r- 45 = 5(-9 + 3r)</m>
@@ -345,12 +357,15 @@
         </p>
       </solution>
     </exercise>
-    
-    </exercises><p>
-      Solve each of the following equations for the requested variable in terms of the other variable(s).
-    </p>
-    
-    <exercises><exercise>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Rearranging formulas</title>
+      <introduction>
+        <p>
+          Solve each of the following equations for the requested variable in terms of the other variable(s).
+        </p>
+      </introduction>
+    <exercise>
       <statement>
         <p>
           <m>2x - y = 9</m>; solve for <m>y</m>
@@ -477,8 +492,9 @@
         <p><m>z=\frac{xy}{w}</m>, for <m>w\ne 0</m>.</p>
       </solution>
     </exercise>
-    
-  </exercises></subsection>
+    </exercisegroup>
+    </exercises>
+  </subsection>
   <subsection>
     <title>Second Degree Equations</title>
     <p>

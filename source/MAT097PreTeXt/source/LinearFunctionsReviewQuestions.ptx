@@ -234,7 +234,7 @@
     <exercise>
       <statement>
         <p>
-          For the question above <xref ref="LinearFunctionsReviewExercise5" />, find the horizontal intercept.
+          For the cab fare in <xref ref="LinearFunctionsReviewExercise5" text="type-global"/>, find the horizontal intercept.
           Does that have a realistic meaning here?
         </p>
       </statement>
@@ -422,10 +422,15 @@
   </exercises></subsection>
   <subsection>
     <title>System of Linear Equations</title>
-    <p>
-      Solve the system of equations using an algebraic method.
-    </p>
-    <exercises><exercise>
+    <exercises>
+    <exercisegroup>
+      <title>Solving by algebra</title>
+      <introduction>
+        <p>
+          Solve the system of equations using an algebraic method.
+        </p>
+      </introduction>
+    <exercise>
       <statement>
         <p>
           <m>\begin{cases}6x - 2y = 12 \\ 2x + 2y = 36 \end{cases}</m>
@@ -509,10 +514,15 @@
         </p>
       </solution>
     </exercise>
-    </exercises><p>
-      Solve the system of equations using graphically.
-    </p>
-    <exercises><exercise>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Solving by graphing</title>
+      <introduction>
+        <p>
+          Solve each system of equations graphically.
+        </p>
+      </introduction>
+    <exercise>
       <statement>
         <p>
           <m>\begin{cases}x + y = 7 \\ x + 2y = 11 \end{cases}</m>
@@ -536,5 +546,7 @@
         </p>
       </solution>
     </exercise>
-  </exercises></subsection>
+    </exercisegroup>
+    </exercises>
+  </subsection>
 </section>

@@ -806,13 +806,18 @@
     <title>Exercises</title>
     <subsubsection>
       <title>Functions as Mathematical Models</title>
-      <p>
-        <em>1-16:</em> To set up a function to mathematically model each of the following,
-        which quantity is the more natural choice for input and which is the more natural choice for output?
-        Explain your reasoning, and state your answer in the form
-        <q><fillin /> should be a function of <fillin /></q>.
-      </p>
-      <exercises><exercise>
+      <exercises>
+      <exercisegroup>
+        <title>Choosing inputs and outputs</title>
+        <introduction>
+          <p>
+            To set up a function to mathematically model each of the following,
+            which quantity is the more natural choice for input and which is the more natural choice for output?
+            Explain your reasoning, and state your answer in the form
+            <q><fillin /> should be a function of <fillin /></q>.
+          </p>
+        </introduction>
+      <exercise>
         <statement>
           <p>
             The cost to mail a package is calculated based on its weight.
@@ -975,12 +980,17 @@
           </p>
         </statement>
       </exercise>
-      </exercises><p>
-        <em>17-30:</em> Each of the following questions defines a function,
-        and asks you to determine something based on that function.
-        State your answers in ordinary English (i.e. without using function notation or mathematical jargon.) Where necessary round your answers to two decimal places.
-      </p>
-      <exercises><exercise>
+      </exercisegroup>
+      <exercisegroup>
+        <title>Evaluating models</title>
+        <introduction>
+          <p>
+            Each of the following questions defines a function,
+            and asks you to determine something based on that function.
+            State your answers in ordinary English (i.e. without using function notation or mathematical jargon.) Where necessary round your answers to two decimal places.
+          </p>
+        </introduction>
+      <exercise>
         <statement>
           <p>
             A club is planning a field trip to Washington D.C. The total cost of the trip is a function of the number of members who will be going,
@@ -1181,14 +1191,21 @@
           </p>
         </statement>
       </exercise>
-    </exercises></subsubsection>
+      </exercisegroup>
+      </exercises>
+    </subsubsection>
     <subsubsection>
       <title>Interpreting Function Notation</title>
-      <p>
-        <em>31-36:</em> Give an interpretation in ordinary English for the information given in function notation in each of the following questions.
-        Your answer should be phrased in a way that would make sense to someone who has never taken this course.
-      </p>
-      <exercises><exercise>
+      <exercises>
+      <exercisegroup>
+        <title>Reading function notation</title>
+        <introduction>
+          <p>
+            Give an interpretation in ordinary English for the information given in function notation in each of the following questions.
+            Your answer should be phrased in a way that would make sense to someone who has never taken this course.
+          </p>
+        </introduction>
+      <exercise>
         <statement>
           <p>
             The time (in hours) that an editor projects will be needed to edit a manuscript is a function of its length
@@ -1267,11 +1284,16 @@
           </p>
         </statement>
       </exercise>
-      </exercises><p>
-        <em>37-42:</em> Express the situation described in each of the following questions in function notation.
-        Assume the name of the function is always <m>f(x)</m>.
-      </p>
-      <exercises><exercise>
+      </exercisegroup>
+      <exercisegroup>
+        <title>Writing function notation</title>
+        <introduction>
+          <p>
+            Express the situation described in each of the following questions in function notation.
+            Assume the name of the function is always <m>f(x)</m>.
+          </p>
+        </introduction>
+      <exercise>
         <statement>
           <p>
             The dose of a medication a patient requires is a function of her weight.
@@ -1332,7 +1354,9 @@
           </p>
         </statement>
       </exercise>
-    </exercises></subsubsection>
+      </exercisegroup>
+      </exercises>
+    </subsubsection>
     <subsubsection>
       <title>Relevant Domain and Range</title>
       <exercises><exercise>

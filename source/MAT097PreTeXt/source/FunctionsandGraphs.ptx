@@ -1221,7 +1221,7 @@
     <subsubsection>
       <title>Graphs</title>
       <exercises>
-        <exercise>
+        <exercise xml:id="sketch-quadratic">
           <statement>
             <p>
             Use your calculator to create a table of values for the function <m>f(x)=(x+1)(x-1)</m> for the inputs
@@ -1252,7 +1252,7 @@
             </figure>
           </solution>
         </exercise>
-        <exercise>
+        <exercise xml:id="sketch-linear">
           <statement>
             <p>
             Use your calculator to create a table of values for the function <m>f(x)=x-3(x-1)</m> for the inputs
@@ -1619,7 +1619,7 @@
         <exercise>
           <statement>
             <p>
-            Use your calculator to create a graph for the function whose graph you sketched in Exercise <m>15</m>.
+            Use your calculator to create a graph for the function whose graph you sketched in <xref ref="sketch-quadratic" text="type-global"/>.
             Does the calculator's graph agree with your sketch?
           </p>
           </statement>
@@ -1633,7 +1633,7 @@
         <exercise>
           <statement>
             <p>
-            Use your calculator to create a graph for the function whose graph you sketched in Exercise <m>16</m>.
+            Use your calculator to create a graph for the function whose graph you sketched in <xref ref="sketch-linear" text="type-global"/>.
             Does the calculator's graph agree with your sketch?
           </p>
           </statement>

@@ -3139,473 +3139,473 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.4",
   "title": "Foundation of Arithmetic Review Questions",
-  "body": " Foundation of Arithmetic Review Questions   Order of Operations   Order of Operations   Evaluate each of the following algebraic expressions. Work one step at a time, showing your work. Use your calculator to check your answer.                                                                                                                                                                                                                                                                                                                                                                                                                  Algebraic Substitution   Algebraic Substitution   Evaluate the given algebraic expressions by substituting in the given variable value(s).     Evaluate if .           Evaluate if and .           Evaluate if .           Evaluate if .           Evaluate if , , and .           Evaluate if .           Evaluate if .           Evaluate if .           Evaluate if .           Evaluate if .           Evaluate if .           Evaluate if .           The height (in meters) of a diver jumping off a 10 meter platform seconds after jumping is given by the formula . What is the height of the diver seconds after jumping?    4.975 meters (approximately 4.98 meters).      The area of a circle is given by the formula . Find the area of a circle whose radius is inches.     square inches square inches.      The total profit for selling items is given by . Find the total profit if items are sold.           Suppose the cost for your cell phone plan is a month plus a set rate per minute. Your bill is calculated using the formula . Find the cost of your monthly bill if you use the following number of minutes per month:    minutes     minutes     minutes       a. b. c.       A landscaping company sells mulch by the cubic yard, . It will also deliver the mulch based on the distance, in miles, between their shop and the client's location. The total cost is given by the formula . Find the total cost if:    and .    A customer residing miles away orders yards of mulch.       a. b.       The volume of a cone is given by the formula . Find the volume if:    inches and inches.     cm and cm.     inches and inches.       a. b. c.       The balance, , of a savings account earning annual interest compounded monthly is given by the formula . Find the value of the account:   if and years.    with a deposit of after years.       a. b       "
+  "body": " Foundation of Arithmetic Review Questions    Order of Operations   Evaluate each of the following algebraic expressions. Work one step at a time, showing your work. Use your calculator to check your answer.                                                                                                                                                                                                                                                                                                                                                                                                                 Algebraic Substitution   Evaluate the given algebraic expressions by substituting in the given variable value(s).     Evaluate if .           Evaluate if and .           Evaluate if .           Evaluate if .           Evaluate if , , and .           Evaluate if .           Evaluate if .           Evaluate if .           Evaluate if .           Evaluate if .           Evaluate if .           Evaluate if .           The height (in meters) of a diver jumping off a 10 meter platform seconds after jumping is given by the formula . What is the height of the diver seconds after jumping?    4.975 meters (approximately 4.98 meters).      The area of a circle is given by the formula . Find the area of a circle whose radius is inches.     square inches square inches.      The total profit for selling items is given by . Find the total profit if items are sold.           Suppose the cost for your cell phone plan is a month plus a set rate per minute. Your bill is calculated using the formula . Find the cost of your monthly bill if you use the following number of minutes per month:    minutes     minutes     minutes       a. b. c.       A landscaping company sells mulch by the cubic yard, . It will also deliver the mulch based on the distance, in miles, between their shop and the client's location. The total cost is given by the formula . Find the total cost if:    and .    A customer residing miles away orders yards of mulch.       a. b.       The volume of a cone is given by the formula . Find the volume if:    inches and inches.     cm and cm.     inches and inches.       a. b. c.       The balance, , of a savings account earning annual interest compounded monthly is given by the formula . Find the value of the account:   if and years.    with a deposit of after years.       a. b       "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-3",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-3",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-3",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-3",
   "type": "Exercise",
   "number": "1.4.1",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-4",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-4",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-4",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-4",
   "type": "Exercise",
   "number": "1.4.2",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-5",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-5",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-5",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-5",
   "type": "Exercise",
   "number": "1.4.3",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-6",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-6",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-6",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-6",
   "type": "Exercise",
   "number": "1.4.4",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-7",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-7",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-7",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-7",
   "type": "Exercise",
   "number": "1.4.5",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-8",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-8",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-8",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-8",
   "type": "Exercise",
   "number": "1.4.6",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-9",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-9",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-9",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-9",
   "type": "Exercise",
   "number": "1.4.7",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-10",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-10",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-10",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-10",
   "type": "Exercise",
   "number": "1.4.8",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-11",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-11",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-11",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-11",
   "type": "Exercise",
   "number": "1.4.9",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-12",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-12",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-12",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-12",
   "type": "Exercise",
   "number": "1.4.10",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-13",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-13",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-13",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-13",
   "type": "Exercise",
   "number": "1.4.11",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-14",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-14",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-14",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-14",
   "type": "Exercise",
   "number": "1.4.12",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-15",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-15",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-15",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-15",
   "type": "Exercise",
   "number": "1.4.13",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-16",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-16",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-16",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-16",
   "type": "Exercise",
   "number": "1.4.14",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-17",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-17",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-17",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-17",
   "type": "Exercise",
   "number": "1.4.15",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-18",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-18",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-18",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-18",
   "type": "Exercise",
   "number": "1.4.16",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-19",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-19",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-19",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-19",
   "type": "Exercise",
   "number": "1.4.17",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-20",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-20",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-20",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-20",
   "type": "Exercise",
   "number": "1.4.18",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-21",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-21",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-21",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-21",
   "type": "Exercise",
   "number": "1.4.19",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-22",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-22",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-22",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-22",
   "type": "Exercise",
   "number": "1.4.20",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-23",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-23",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-23",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-23",
   "type": "Exercise",
   "number": "1.4.21",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-24",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-24",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-24",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-24",
   "type": "Exercise",
   "number": "1.4.22",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-25",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-25",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-25",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-25",
   "type": "Exercise",
   "number": "1.4.23",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-26",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-26",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-26",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-26",
   "type": "Exercise",
   "number": "1.4.24",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-27",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-27",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-27",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-27",
   "type": "Exercise",
   "number": "1.4.25",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-28",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-28",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-28",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-28",
   "type": "Exercise",
   "number": "1.4.26",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-29",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-29",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-29",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-29",
   "type": "Exercise",
   "number": "1.4.27",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-30",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-30",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-30",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-30",
   "type": "Exercise",
   "number": "1.4.28",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-31",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-31",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-31",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-31",
   "type": "Exercise",
   "number": "1.4.29",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-32",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-32",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-32",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-32",
   "type": "Exercise",
   "number": "1.4.30",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-33",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-33",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-33",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-33",
   "type": "Exercise",
   "number": "1.4.31",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-34",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-34",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-34",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-34",
   "type": "Exercise",
   "number": "1.4.32",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-2-2-35",
+  "id": "FoundationOfArithmeticReviewQuestions-2-1-35",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-35",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-1-35",
   "type": "Exercise",
   "number": "1.4.33",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-3",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-3",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-3",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-3",
   "type": "Exercise",
-  "number": "1.4.1",
+  "number": "1.4.34",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-4",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-4",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-4",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-4",
   "type": "Exercise",
-  "number": "1.4.2",
+  "number": "1.4.35",
   "title": "",
   "body": "  Evaluate if and .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-5",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-5",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-5",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-5",
   "type": "Exercise",
-  "number": "1.4.3",
+  "number": "1.4.36",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-6",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-6",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-6",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-6",
   "type": "Exercise",
-  "number": "1.4.4",
+  "number": "1.4.37",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-7",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-7",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-7",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-7",
   "type": "Exercise",
-  "number": "1.4.5",
+  "number": "1.4.38",
   "title": "",
   "body": "  Evaluate if , , and .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-8",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-8",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-8",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-8",
   "type": "Exercise",
-  "number": "1.4.6",
+  "number": "1.4.39",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-9",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-9",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-9",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-9",
   "type": "Exercise",
-  "number": "1.4.7",
+  "number": "1.4.40",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-10",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-10",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-10",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-10",
   "type": "Exercise",
-  "number": "1.4.8",
+  "number": "1.4.41",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-11",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-11",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-11",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-11",
   "type": "Exercise",
-  "number": "1.4.9",
+  "number": "1.4.42",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-12",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-12",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-12",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-12",
   "type": "Exercise",
-  "number": "1.4.10",
+  "number": "1.4.43",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-13",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-13",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-13",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-13",
   "type": "Exercise",
-  "number": "1.4.11",
+  "number": "1.4.44",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-14",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-14",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-14",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-14",
   "type": "Exercise",
-  "number": "1.4.12",
+  "number": "1.4.45",
   "title": "",
   "body": "  Evaluate if .        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-15",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-15",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-15",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-15",
   "type": "Exercise",
-  "number": "1.4.13",
+  "number": "1.4.46",
   "title": "",
   "body": "  The height (in meters) of a diver jumping off a 10 meter platform seconds after jumping is given by the formula . What is the height of the diver seconds after jumping?    4.975 meters (approximately 4.98 meters).   "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-16",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-16",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-16",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-16",
   "type": "Exercise",
-  "number": "1.4.14",
+  "number": "1.4.47",
   "title": "",
   "body": "  The area of a circle is given by the formula . Find the area of a circle whose radius is inches.     square inches square inches.   "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-17",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-17",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-17",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-17",
   "type": "Exercise",
-  "number": "1.4.15",
+  "number": "1.4.48",
   "title": "",
   "body": "  The total profit for selling items is given by . Find the total profit if items are sold.        "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-18",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-18",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-18",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-18",
   "type": "Exercise",
-  "number": "1.4.16",
+  "number": "1.4.49",
   "title": "",
   "body": "  Suppose the cost for your cell phone plan is a month plus a set rate per minute. Your bill is calculated using the formula . Find the cost of your monthly bill if you use the following number of minutes per month:    minutes     minutes     minutes       a. b. c.    "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-19",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-19",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-19",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-19",
   "type": "Exercise",
-  "number": "1.4.17",
+  "number": "1.4.50",
   "title": "",
   "body": "  A landscaping company sells mulch by the cubic yard, . It will also deliver the mulch based on the distance, in miles, between their shop and the client's location. The total cost is given by the formula . Find the total cost if:    and .    A customer residing miles away orders yards of mulch.       a. b.    "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-20",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-20",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-20",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-20",
   "type": "Exercise",
-  "number": "1.4.18",
+  "number": "1.4.51",
   "title": "",
   "body": "  The volume of a cone is given by the formula . Find the volume if:    inches and inches.     cm and cm.     inches and inches.       a. b. c.    "
 },
 {
-  "id": "FoundationOfArithmeticReviewQuestions-3-2-21",
+  "id": "FoundationOfArithmeticReviewQuestions-2-2-21",
   "level": "2",
-  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-3-2-21",
+  "url": "FoundationOfArithmeticReviewQuestions.html#FoundationOfArithmeticReviewQuestions-2-2-21",
   "type": "Exercise",
-  "number": "1.4.19",
+  "number": "1.4.52",
   "title": "",
   "body": "  The balance, , of a savings account earning annual interest compounded monthly is given by the formula . Find the value of the account:   if and years.    with a deposit of after years.       a. b    "
 },
@@ -6559,104 +6559,284 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "2.7",
   "title": "Foundations of Algebra Review",
-  "body": " Foundations of Algebra Review   Algebraic Expressions   Algebraic Expressions   Determine the number of terms in the algebraic expression. For each term, state the coefficient and literal part.          number of terms:   terms    coefficients: ,   literal parts: ,            number of terms:   terms   coefficients: ,  literal parts:            number of terms:   terms    coefficients: ,   literal parts: ,            number of terms:   terms   coefficients:   literal parts:            number of terms:   terms   coefficients:   literal parts:            Number of terms: .  Terms: , , , .  Coefficients: , , , .  Literal parts: , , , none.           number of terms:   terms   coefficients:   literal parts: none           number of terms:   terms    coefficients: ,   literal parts: , none           number of terms:   terms   coefficients: ,  literal parts:            number of terms:   terms   coefficients:   literal parts:       Algebraic Expressions   Rewrite each of the following in simplified form.                                                                                                                                                                                                                                                     Algebraic Expressions   Simplify the following by combining like terms:                                                     Algebraic Expressions   Simplify the following expressions                                                                                                                                                                  Exponents   Exponents   Rewrite each of the following in simplest form.                                                                                                                                                                                                                                          Negative Exponents   Negative Exponents   Express each of the following without negative exponents.                                                                                                                                                                 Negative Exponents   Express each of the following using fractional exponents.                                                                             Negative Exponents   Express each of the following without fractional exponents.                                                                                          Factoring   Factoring   Factor each of the following expressions:                                                                                                                                                                                                                                                                             "
+  "body": " Foundations of Algebra Review    Algebraic Expressions   Determine the number of terms in the algebraic expression. For each term, state the coefficient and literal part.          number of terms:   terms    coefficients: ,   literal parts: ,            number of terms:   terms   coefficients: ,  literal parts:            number of terms:   terms    coefficients: ,   literal parts: ,            number of terms:   terms   coefficients:   literal parts:            number of terms:   terms   coefficients:   literal parts:            Number of terms: .  Terms: , , , .  Coefficients: , , , .  Literal parts: , , , none.           number of terms:   terms   coefficients:   literal parts: none           number of terms:   terms    coefficients: ,   literal parts: , none           number of terms:   terms   coefficients: ,  literal parts:            number of terms:   terms   coefficients:   literal parts:       Algebraic Expressions   Rewrite each of the following in simplified form.                                                                                                                                                                                                                                                     Algebraic Expressions   Simplify the following by combining like terms:                                                     Algebraic Expressions   Simplify the following expressions                                                                                                                                                                 Exponents   Rewrite each of the following in simplest form.                                                                                                                                                                                                                                         Negative Exponents   Express each of the following without negative exponents.                                                                                                                                                                 Negative Exponents   Express each of the following using fractional exponents.                                                                             Negative Exponents   Express each of the following without fractional exponents.                                                                                         Factoring   Factor each of the following expressions:                                                                                                                                                                                                                                                                             "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-3",
+  "id": "FoundationsOfAlgebraReview-2-1-3",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-3",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-3",
   "type": "Exercise",
   "number": "2.7.1",
   "title": "",
   "body": "       number of terms:   terms    coefficients: ,   literal parts: ,    "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-4",
+  "id": "FoundationsOfAlgebraReview-2-1-4",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-4",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-4",
   "type": "Exercise",
   "number": "2.7.2",
   "title": "",
   "body": "       number of terms:   terms   coefficients: ,  literal parts:    "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-5",
+  "id": "FoundationsOfAlgebraReview-2-1-5",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-5",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-5",
   "type": "Exercise",
   "number": "2.7.3",
   "title": "",
   "body": "       number of terms:   terms    coefficients: ,   literal parts: ,    "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-6",
+  "id": "FoundationsOfAlgebraReview-2-1-6",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-6",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-6",
   "type": "Exercise",
   "number": "2.7.4",
   "title": "",
   "body": "       number of terms:   terms   coefficients:   literal parts:    "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-7",
+  "id": "FoundationsOfAlgebraReview-2-1-7",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-7",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-7",
   "type": "Exercise",
   "number": "2.7.5",
   "title": "",
   "body": "       number of terms:   terms   coefficients:   literal parts:    "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-8",
+  "id": "FoundationsOfAlgebraReview-2-1-8",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-8",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-8",
   "type": "Exercise",
   "number": "2.7.6",
   "title": "",
   "body": "       Number of terms: .  Terms: , , , .  Coefficients: , , , .  Literal parts: , , , none.   "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-9",
+  "id": "FoundationsOfAlgebraReview-2-1-9",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-9",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-9",
   "type": "Exercise",
   "number": "2.7.7",
   "title": "",
   "body": "       number of terms:   terms   coefficients:   literal parts: none   "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-10",
+  "id": "FoundationsOfAlgebraReview-2-1-10",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-10",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-10",
   "type": "Exercise",
   "number": "2.7.8",
   "title": "",
   "body": "       number of terms:   terms    coefficients: ,   literal parts: , none   "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-11",
+  "id": "FoundationsOfAlgebraReview-2-1-11",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-11",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-11",
   "type": "Exercise",
   "number": "2.7.9",
   "title": "",
   "body": "       number of terms:   terms   coefficients: ,  literal parts:    "
 },
 {
-  "id": "FoundationsOfAlgebraReview-2-2-12",
+  "id": "FoundationsOfAlgebraReview-2-1-12",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-12",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-1-12",
   "type": "Exercise",
   "number": "2.7.10",
   "title": "",
   "body": "       number of terms:   terms   coefficients:   literal parts:    "
 },
 {
+  "id": "FoundationsOfAlgebraReview-2-2-3",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-3",
+  "type": "Exercise",
+  "number": "2.7.11",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-4",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-4",
+  "type": "Exercise",
+  "number": "2.7.12",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-5",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-5",
+  "type": "Exercise",
+  "number": "2.7.13",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-6",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-6",
+  "type": "Exercise",
+  "number": "2.7.14",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-7",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-7",
+  "type": "Exercise",
+  "number": "2.7.15",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-8",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-8",
+  "type": "Exercise",
+  "number": "2.7.16",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-9",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-9",
+  "type": "Exercise",
+  "number": "2.7.17",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-10",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-10",
+  "type": "Exercise",
+  "number": "2.7.18",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-11",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-11",
+  "type": "Exercise",
+  "number": "2.7.19",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-12",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-12",
+  "type": "Exercise",
+  "number": "2.7.20",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-13",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-13",
+  "type": "Exercise",
+  "number": "2.7.21",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-14",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-14",
+  "type": "Exercise",
+  "number": "2.7.22",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-15",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-15",
+  "type": "Exercise",
+  "number": "2.7.23",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-16",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-16",
+  "type": "Exercise",
+  "number": "2.7.24",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-17",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-17",
+  "type": "Exercise",
+  "number": "2.7.25",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-18",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-18",
+  "type": "Exercise",
+  "number": "2.7.26",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-19",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-19",
+  "type": "Exercise",
+  "number": "2.7.27",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-20",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-20",
+  "type": "Exercise",
+  "number": "2.7.28",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-21",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-21",
+  "type": "Exercise",
+  "number": "2.7.29",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-2-22",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-2-22",
+  "type": "Exercise",
+  "number": "2.7.30",
+  "title": "",
+  "body": "           "
+},
+{
   "id": "FoundationsOfAlgebraReview-2-3-3",
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-3",
   "type": "Exercise",
-  "number": "2.7.11",
+  "number": "2.7.31",
   "title": "",
   "body": "           "
 },
@@ -6665,7 +6845,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-4",
   "type": "Exercise",
-  "number": "2.7.12",
+  "number": "2.7.32",
   "title": "",
   "body": "           "
 },
@@ -6674,7 +6854,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-5",
   "type": "Exercise",
-  "number": "2.7.13",
+  "number": "2.7.33",
   "title": "",
   "body": "           "
 },
@@ -6683,151 +6863,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-6",
   "type": "Exercise",
-  "number": "2.7.14",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-7",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-7",
-  "type": "Exercise",
-  "number": "2.7.15",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-8",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-8",
-  "type": "Exercise",
-  "number": "2.7.16",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-9",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-9",
-  "type": "Exercise",
-  "number": "2.7.17",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-10",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-10",
-  "type": "Exercise",
-  "number": "2.7.18",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-11",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-11",
-  "type": "Exercise",
-  "number": "2.7.19",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-12",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-12",
-  "type": "Exercise",
-  "number": "2.7.20",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-13",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-13",
-  "type": "Exercise",
-  "number": "2.7.21",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-14",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-14",
-  "type": "Exercise",
-  "number": "2.7.22",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-15",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-15",
-  "type": "Exercise",
-  "number": "2.7.23",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-16",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-16",
-  "type": "Exercise",
-  "number": "2.7.24",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-17",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-17",
-  "type": "Exercise",
-  "number": "2.7.25",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-18",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-18",
-  "type": "Exercise",
-  "number": "2.7.26",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-19",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-19",
-  "type": "Exercise",
-  "number": "2.7.27",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-20",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-20",
-  "type": "Exercise",
-  "number": "2.7.28",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-21",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-21",
-  "type": "Exercise",
-  "number": "2.7.29",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-2-3-22",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-3-22",
-  "type": "Exercise",
-  "number": "2.7.30",
+  "number": "2.7.34",
   "title": "",
   "body": "           "
 },
@@ -6836,7 +6872,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-3",
   "type": "Exercise",
-  "number": "2.7.31",
+  "number": "2.7.35",
   "title": "",
   "body": "           "
 },
@@ -6845,7 +6881,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-4",
   "type": "Exercise",
-  "number": "2.7.32",
+  "number": "2.7.36",
   "title": "",
   "body": "           "
 },
@@ -6854,7 +6890,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-5",
   "type": "Exercise",
-  "number": "2.7.33",
+  "number": "2.7.37",
   "title": "",
   "body": "           "
 },
@@ -6863,7 +6899,88 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-6",
   "type": "Exercise",
-  "number": "2.7.34",
+  "number": "2.7.38",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-4-7",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-7",
+  "type": "Exercise",
+  "number": "2.7.39",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-4-8",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-8",
+  "type": "Exercise",
+  "number": "2.7.40",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-4-9",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-9",
+  "type": "Exercise",
+  "number": "2.7.41",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-4-10",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-10",
+  "type": "Exercise",
+  "number": "2.7.42",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-4-11",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-11",
+  "type": "Exercise",
+  "number": "2.7.43",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-4-12",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-12",
+  "type": "Exercise",
+  "number": "2.7.44",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-4-13",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-13",
+  "type": "Exercise",
+  "number": "2.7.45",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-4-14",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-14",
+  "type": "Exercise",
+  "number": "2.7.46",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "FoundationsOfAlgebraReview-2-4-15",
+  "level": "2",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-4-15",
+  "type": "Exercise",
+  "number": "2.7.47",
   "title": "",
   "body": "           "
 },
@@ -6872,7 +6989,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-3",
   "type": "Exercise",
-  "number": "2.7.35",
+  "number": "2.7.48",
   "title": "",
   "body": "           "
 },
@@ -6881,7 +6998,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-4",
   "type": "Exercise",
-  "number": "2.7.36",
+  "number": "2.7.49",
   "title": "",
   "body": "           "
 },
@@ -6890,7 +7007,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-5",
   "type": "Exercise",
-  "number": "2.7.37",
+  "number": "2.7.50",
   "title": "",
   "body": "           "
 },
@@ -6899,7 +7016,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-6",
   "type": "Exercise",
-  "number": "2.7.38",
+  "number": "2.7.51",
   "title": "",
   "body": "           "
 },
@@ -6908,7 +7025,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-7",
   "type": "Exercise",
-  "number": "2.7.39",
+  "number": "2.7.52",
   "title": "",
   "body": "           "
 },
@@ -6917,7 +7034,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-8",
   "type": "Exercise",
-  "number": "2.7.40",
+  "number": "2.7.53",
   "title": "",
   "body": "           "
 },
@@ -6926,7 +7043,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-9",
   "type": "Exercise",
-  "number": "2.7.41",
+  "number": "2.7.54",
   "title": "",
   "body": "           "
 },
@@ -6935,7 +7052,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-10",
   "type": "Exercise",
-  "number": "2.7.42",
+  "number": "2.7.55",
   "title": "",
   "body": "           "
 },
@@ -6944,7 +7061,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-11",
   "type": "Exercise",
-  "number": "2.7.43",
+  "number": "2.7.56",
   "title": "",
   "body": "           "
 },
@@ -6953,7 +7070,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-12",
   "type": "Exercise",
-  "number": "2.7.44",
+  "number": "2.7.57",
   "title": "",
   "body": "           "
 },
@@ -6962,7 +7079,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-13",
   "type": "Exercise",
-  "number": "2.7.45",
+  "number": "2.7.58",
   "title": "",
   "body": "           "
 },
@@ -6971,7 +7088,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-14",
   "type": "Exercise",
-  "number": "2.7.46",
+  "number": "2.7.59",
   "title": "",
   "body": "           "
 },
@@ -6980,610 +7097,493 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-15",
   "type": "Exercise",
-  "number": "2.7.47",
+  "number": "2.7.60",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-3",
+  "id": "FoundationsOfAlgebraReview-2-5-16",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-3",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-16",
   "type": "Exercise",
-  "number": "2.7.1",
+  "number": "2.7.61",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-4",
+  "id": "FoundationsOfAlgebraReview-2-5-17",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-4",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-17",
   "type": "Exercise",
-  "number": "2.7.2",
+  "number": "2.7.62",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-5",
+  "id": "FoundationsOfAlgebraReview-2-5-18",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-5",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-18",
   "type": "Exercise",
-  "number": "2.7.3",
+  "number": "2.7.63",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-6",
+  "id": "FoundationsOfAlgebraReview-2-5-19",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-6",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-19",
   "type": "Exercise",
-  "number": "2.7.4",
+  "number": "2.7.64",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-7",
+  "id": "FoundationsOfAlgebraReview-2-5-20",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-7",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-20",
   "type": "Exercise",
-  "number": "2.7.5",
+  "number": "2.7.65",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-8",
+  "id": "FoundationsOfAlgebraReview-2-5-21",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-8",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-5-21",
   "type": "Exercise",
-  "number": "2.7.6",
+  "number": "2.7.66",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-9",
+  "id": "FoundationsOfAlgebraReview-2-6-3",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-9",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-3",
   "type": "Exercise",
-  "number": "2.7.7",
+  "number": "2.7.67",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-10",
+  "id": "FoundationsOfAlgebraReview-2-6-4",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-10",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-4",
   "type": "Exercise",
-  "number": "2.7.8",
+  "number": "2.7.68",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-11",
+  "id": "FoundationsOfAlgebraReview-2-6-5",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-11",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-5",
   "type": "Exercise",
-  "number": "2.7.9",
+  "number": "2.7.69",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-12",
+  "id": "FoundationsOfAlgebraReview-2-6-6",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-12",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-6",
   "type": "Exercise",
-  "number": "2.7.10",
+  "number": "2.7.70",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-13",
+  "id": "FoundationsOfAlgebraReview-2-6-7",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-13",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-7",
   "type": "Exercise",
-  "number": "2.7.11",
+  "number": "2.7.71",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-14",
+  "id": "FoundationsOfAlgebraReview-2-6-8",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-14",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-8",
   "type": "Exercise",
-  "number": "2.7.12",
+  "number": "2.7.72",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-15",
+  "id": "FoundationsOfAlgebraReview-2-6-9",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-15",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-9",
   "type": "Exercise",
-  "number": "2.7.13",
+  "number": "2.7.73",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-16",
+  "id": "FoundationsOfAlgebraReview-2-6-10",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-16",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-10",
   "type": "Exercise",
-  "number": "2.7.14",
+  "number": "2.7.74",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-17",
+  "id": "FoundationsOfAlgebraReview-2-6-11",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-17",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-11",
   "type": "Exercise",
-  "number": "2.7.15",
+  "number": "2.7.75",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-18",
+  "id": "FoundationsOfAlgebraReview-2-6-12",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-18",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-12",
   "type": "Exercise",
-  "number": "2.7.16",
+  "number": "2.7.76",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-19",
+  "id": "FoundationsOfAlgebraReview-2-6-13",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-19",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-13",
   "type": "Exercise",
-  "number": "2.7.17",
+  "number": "2.7.77",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-20",
+  "id": "FoundationsOfAlgebraReview-2-6-14",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-20",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-14",
   "type": "Exercise",
-  "number": "2.7.18",
+  "number": "2.7.78",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-3-2-21",
+  "id": "FoundationsOfAlgebraReview-2-6-15",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-3-2-21",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-6-15",
   "type": "Exercise",
-  "number": "2.7.19",
+  "number": "2.7.79",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-3",
+  "id": "FoundationsOfAlgebraReview-2-7-3",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-3",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-7-3",
   "type": "Exercise",
-  "number": "2.7.1",
+  "number": "2.7.80",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-4",
+  "id": "FoundationsOfAlgebraReview-2-7-4",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-4",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-7-4",
   "type": "Exercise",
-  "number": "2.7.2",
+  "number": "2.7.81",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-5",
+  "id": "FoundationsOfAlgebraReview-2-7-5",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-5",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-7-5",
   "type": "Exercise",
-  "number": "2.7.3",
+  "number": "2.7.82",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-6",
+  "id": "FoundationsOfAlgebraReview-2-7-6",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-6",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-7-6",
   "type": "Exercise",
-  "number": "2.7.4",
+  "number": "2.7.83",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-7",
+  "id": "FoundationsOfAlgebraReview-2-7-7",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-7",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-7-7",
   "type": "Exercise",
-  "number": "2.7.5",
+  "number": "2.7.84",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-8",
+  "id": "FoundationsOfAlgebraReview-2-7-8",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-8",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-7-8",
   "type": "Exercise",
-  "number": "2.7.6",
+  "number": "2.7.85",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-9",
+  "id": "FoundationsOfAlgebraReview-2-8-3",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-9",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-8-3",
   "type": "Exercise",
-  "number": "2.7.7",
+  "number": "2.7.86",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-10",
+  "id": "FoundationsOfAlgebraReview-2-8-4",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-10",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-8-4",
   "type": "Exercise",
-  "number": "2.7.8",
+  "number": "2.7.87",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-11",
+  "id": "FoundationsOfAlgebraReview-2-8-5",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-11",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-8-5",
   "type": "Exercise",
-  "number": "2.7.9",
+  "number": "2.7.88",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-12",
+  "id": "FoundationsOfAlgebraReview-2-8-6",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-12",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-8-6",
   "type": "Exercise",
-  "number": "2.7.10",
+  "number": "2.7.89",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-13",
+  "id": "FoundationsOfAlgebraReview-2-8-7",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-13",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-8-7",
   "type": "Exercise",
-  "number": "2.7.11",
+  "number": "2.7.90",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-14",
+  "id": "FoundationsOfAlgebraReview-2-8-8",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-14",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-8-8",
   "type": "Exercise",
-  "number": "2.7.12",
+  "number": "2.7.91",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-2-15",
+  "id": "FoundationsOfAlgebraReview-2-8-9",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-2-15",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-8-9",
   "type": "Exercise",
-  "number": "2.7.13",
+  "number": "2.7.92",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-3-3",
+  "id": "FoundationsOfAlgebraReview-2-9-3",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-3-3",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-3",
   "type": "Exercise",
-  "number": "2.7.14",
+  "number": "2.7.93",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-3-4",
+  "id": "FoundationsOfAlgebraReview-2-9-4",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-3-4",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-4",
   "type": "Exercise",
-  "number": "2.7.15",
+  "number": "2.7.94",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-3-5",
+  "id": "FoundationsOfAlgebraReview-2-9-5",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-3-5",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-5",
   "type": "Exercise",
-  "number": "2.7.16",
+  "number": "2.7.95",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-3-6",
+  "id": "FoundationsOfAlgebraReview-2-9-6",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-3-6",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-6",
   "type": "Exercise",
-  "number": "2.7.17",
+  "number": "2.7.96",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-3-7",
+  "id": "FoundationsOfAlgebraReview-2-9-7",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-3-7",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-7",
   "type": "Exercise",
-  "number": "2.7.18",
+  "number": "2.7.97",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-3-8",
+  "id": "FoundationsOfAlgebraReview-2-9-8",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-3-8",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-8",
   "type": "Exercise",
-  "number": "2.7.19",
+  "number": "2.7.98",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-4-3",
+  "id": "FoundationsOfAlgebraReview-2-9-9",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-4-3",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-9",
   "type": "Exercise",
-  "number": "2.7.20",
+  "number": "2.7.99",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-4-4",
+  "id": "FoundationsOfAlgebraReview-2-9-10",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-4-4",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-10",
   "type": "Exercise",
-  "number": "2.7.21",
+  "number": "2.7.100",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-4-5",
+  "id": "FoundationsOfAlgebraReview-2-9-11",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-4-5",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-11",
   "type": "Exercise",
-  "number": "2.7.22",
+  "number": "2.7.101",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-4-6",
+  "id": "FoundationsOfAlgebraReview-2-9-12",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-4-6",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-12",
   "type": "Exercise",
-  "number": "2.7.23",
+  "number": "2.7.102",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-4-7",
+  "id": "FoundationsOfAlgebraReview-2-9-13",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-4-7",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-13",
   "type": "Exercise",
-  "number": "2.7.24",
+  "number": "2.7.103",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-4-8",
+  "id": "FoundationsOfAlgebraReview-2-9-14",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-4-8",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-14",
   "type": "Exercise",
-  "number": "2.7.25",
+  "number": "2.7.104",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-4-4-9",
+  "id": "FoundationsOfAlgebraReview-2-9-15",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-4-4-9",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-15",
   "type": "Exercise",
-  "number": "2.7.26",
+  "number": "2.7.105",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-5-2-3",
+  "id": "FoundationsOfAlgebraReview-2-9-16",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-3",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-16",
   "type": "Exercise",
-  "number": "2.7.1",
+  "number": "2.7.106",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-5-2-4",
+  "id": "FoundationsOfAlgebraReview-2-9-17",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-4",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-17",
   "type": "Exercise",
-  "number": "2.7.2",
+  "number": "2.7.107",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-5-2-5",
+  "id": "FoundationsOfAlgebraReview-2-9-18",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-5",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-18",
   "type": "Exercise",
-  "number": "2.7.3",
+  "number": "2.7.108",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-5-2-6",
+  "id": "FoundationsOfAlgebraReview-2-9-19",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-6",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-19",
   "type": "Exercise",
-  "number": "2.7.4",
+  "number": "2.7.109",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-5-2-7",
+  "id": "FoundationsOfAlgebraReview-2-9-20",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-7",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-20",
   "type": "Exercise",
-  "number": "2.7.5",
+  "number": "2.7.110",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-5-2-8",
+  "id": "FoundationsOfAlgebraReview-2-9-21",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-8",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-21",
   "type": "Exercise",
-  "number": "2.7.6",
+  "number": "2.7.111",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-5-2-9",
+  "id": "FoundationsOfAlgebraReview-2-9-22",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-9",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-22",
   "type": "Exercise",
-  "number": "2.7.7",
+  "number": "2.7.112",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-5-2-10",
+  "id": "FoundationsOfAlgebraReview-2-9-23",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-10",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-23",
   "type": "Exercise",
-  "number": "2.7.8",
+  "number": "2.7.113",
   "title": "",
   "body": "           "
 },
 {
-  "id": "FoundationsOfAlgebraReview-5-2-11",
+  "id": "FoundationsOfAlgebraReview-2-9-24",
   "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-11",
+  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-2-9-24",
   "type": "Exercise",
-  "number": "2.7.9",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-12",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-12",
-  "type": "Exercise",
-  "number": "2.7.10",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-13",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-13",
-  "type": "Exercise",
-  "number": "2.7.11",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-14",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-14",
-  "type": "Exercise",
-  "number": "2.7.12",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-15",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-15",
-  "type": "Exercise",
-  "number": "2.7.13",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-16",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-16",
-  "type": "Exercise",
-  "number": "2.7.14",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-17",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-17",
-  "type": "Exercise",
-  "number": "2.7.15",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-18",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-18",
-  "type": "Exercise",
-  "number": "2.7.16",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-19",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-19",
-  "type": "Exercise",
-  "number": "2.7.17",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-20",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-20",
-  "type": "Exercise",
-  "number": "2.7.18",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-21",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-21",
-  "type": "Exercise",
-  "number": "2.7.19",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-22",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-22",
-  "type": "Exercise",
-  "number": "2.7.20",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-23",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-23",
-  "type": "Exercise",
-  "number": "2.7.21",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "FoundationsOfAlgebraReview-5-2-24",
-  "level": "2",
-  "url": "FoundationsOfAlgebraReview.html#FoundationsOfAlgebraReview-5-2-24",
-  "type": "Exercise",
-  "number": "2.7.22",
+  "number": "2.7.114",
   "title": "",
   "body": "           "
 },
@@ -7594,7 +7594,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.1",
   "title": "Solving First Degree Equations",
-  "body": " Solving First Degree Equations   Usually our main goal in algebra is to solve problems by solving equations. In this book we'll spend quite a bit of time working on techniques to do this, but you should already have some experience. In this chapter we will review techniques of solving first-degree equations. Speaking a bit loosely, a first-degree equation  First Degree Equation can be defined to be one where we don't need to deal with exponents, roots, variables in denominators, or anything like that.  Before we begin reviewing, let's review some of the terminology we'll need to use. Suppose you have a balance on a pre-paid phone card, and usage costs cents per minute. You can write an algebraic expression for the balance on your card based on minutes used. If we represent the minutes used by the variable , your remaining balance would be . You can find out what your balance would be after any number of minutes of usage just by plugging in different values for . How much would you have after minutes? Plug in ! And so on.  But now suppose you want to know how many minutes you can use before your balance falls to . So, in other words, you need to solve the equation:   Now, most values that we might plug in for will not make this equation true. If we plug in, say, , we would get: which is nonsense. If you use minutes, we can see that your remaining balance is , not the we were looking for. minutes is not the amount of usage you were looking for.  On the other hand, if we plug in , we get: which is exactly what we would have hoped for. If you use minutes, your remaining balance is . minutes is the amount of usage you were looking for.  In algebra, we say that a given value satisfies  Equations Satisfies an equation if and only if the result is true when we plug that value into the equation. We can also say that a given value is a solution for the equation. So, in this example, we would say that satisfies the equation or that is a solution for this equation.   Likewise we would say that does not satisfy (or is not a solution for) this equation.   The set of all solutions for a given equation is called its solution set. We would say that the solution set of is (this solution set has just one member.) We know that must be the only member of this solution set because common sense tells us that there is only one amount of usage that would result in having left.  Most first-degree equations have only one solution, but equations can have multiple solutions. For example, suppose that using physics someone has determined that the expression gives the height of a ball (in feet) seconds after it is thrown upward, and we want to know when the ball will be at a height of feet. So we would need to know the solution set for the equation . (Note that this is not a first-degree equation, because of the squared term). It turns out that this equation has two solutions, and , so the ball is at a height of feet second and seconds after it is thrown. So the solution set is . It makes perfect sense that there would be two solutions for this equation, since the ball would reach this height twice, once on the way up, and once on the way down. Common sense also tells us that these must be the only two solutions to the equation, since the ball would not be at this height at any other time.    Determine which, if any, of the values , , , , or satisfy the equation     To do this, we will need to substitute each of the given values into the given equation. Plugging in we get: which clearly is a false statement and we see that does not satisfy the equation.  Moving on to , we get: which again is a false statement and we conclude that does not satisfy the equation.  You can repeat this process yourself for the remaining values to try. You should see that only satisfies the equation; the other given values do not. }    Solving Equations Using the Balance Principle  Of course, it's one thing to check whether or not a given value satisfies an equation. It's quite another to figure out an equation's solution(s) without being given values to try. If we had not been given the value of to try in our phone care example, how would we have known to try it? This is the great challenge of algebra.  \\begin{SCfigure}[0.6][H]  \\ifx\\undefined\\undefined \\ifx\\undefined\\undefined \\relax \\else \\fi \\else \\fi \\global \\global   \\end{SCfigure}   Balancing is one of the most fundamental principles used in algebra. The basic idea is this: think of an equation as a balanced scale. The two sides of the equation are equal, and so if we placed them on an imaginary scale, the scale would balance. If you change the value of one side of the equation (say by adding or subtracting something to it, or multiplying or dividing it by something) the scale will no longer be in balance. But you can recover that balance by making the same change to the other side.  This all boils down to the following rule:     Equation Balance Principle  The Balance Principle   You can make any change you like to one side of an equation, as long as you make an equivalent change to the other side.    In algebra, we exploit this rule all the time. Let's walk through a very basic example to review how it works, and then we'll proceed to some more complicated problems.  Suppose we want to solve: and let's also forget that anyone ever said anything about trying any particular values as solutions. Let's just suppose we are given the equation and are asked to determine its solution.  So, our goal is to get an equation which directly tells us the correct value of . So, what we will do here is to try to transform the given equation into something that just has the variable isolated on one side, and a number on the other side.  Let's begin by getting rid of the . We can eliminate that on the left by subtracting it - and we are allowed to do that so long as we also subtract from the right, to keep the equation balanced. So:   Now, we don't have isolated yet, but we're closer. We now just have to get rid of the coefficient . Now, it is a common mistake to try to do this by adding to both sides, but that won't work because and are not like terms, and so they cannot be combined. But we can divide both sides by :   Which gives us:   So we conclude that the solution is . Stating this solution in terms appropriate for the question at hand we might phrase it as minutes of usage . We can also feel confident that this is the only solution, because this is the only solution that we arrived at by following the methods of algebra.  Using the principle of balance to transform an equation into one which explicitly states its solution is one of the primary methods of algebra, and really the only technique we will be using in this chapter. However, with more complicated equations, the strategies to use to get the variable by itself may be more involved. The following examples will illustrate how the principle of balance can be used effectively with some of these more complicated equations.    Solve for :     Before putting the principle of balance to work on this, it would be best to simplify by distributing and combining like terms. So:   From here, we just need to add and then divide by to get isolate the :   It never hurts to check your answers by substituting your solution back into the original equation:   Since the equation holds true when we substitute in , the solution checks as correct. }  Often we run into equations where the variable appears on both sides. In those cases, the best strategy is usually to first simply both sides as much as possible, and then collect all the variable terms together on one side, and all the non-variable terms on the other. The following example will illustrate:    Solve for :      It doesn't matter which side we collect the 's on; either is fine. It is more common to collect them on the left, so we'll subtract from both sides to get:   Now since we've collected 's on the left, we'll add to both sides to get rid of the on the left:   And now dividing both sides by 2 we get:   A check confirms the result:   Let's try one more example before moving on.    Solve for :     As before, we'll simplify each side first. Remember that you need to be careful about the negatives when distributing!   Now, as mentioned in the previous example, there is a tendency to collect the variable on the left. So, if we collect the variable on the left we subtract from both sides to get:   Then add to both sides:   And now divide by : which is more commonly rewritten as:   Some people feel a strong preference against negative coefficients if they can be avoided, and so might prefer to subtract from both sides. That is also fine, and in fact we can do this and then switch the equation's sides if we want to. So this is also a correct solution:   Finally, to check. We'll substitute this solution into the original equation. Since the arithmetic gets tedious, typing each side's expression into the calculator is probably the best choice; remember though to be careful to use parentheses appropriately when substituting in this negative number:   As the choice discussed in the above example makes clear, we often have some choice about the order we do things. While the examples given in this book are meant to illustrate sound strategy, all of these problems can be correctly solved in other ways as well. As long as the steps you take follow the laws of algebra you will arrive at a correct solutions.    Solving Equations Involving Fractions  When equations involve fractions, the same principles apply, but the arithmetic can quickly become tedious. Arithmetic with fractions is much more work than arithmetic with whole numbers, even when using a calculator.  We can avoid fraction arithmetic by multiplying both sides of the equation through by a common denominator. This technique is known as clearing the fractions . The following example will illustrate.    Solve for :     Among the denominators , and is 60. So, to clear the fractions, we start by multiplying both sides by 60.   Now, notice what happened when we multiplied; because all of the denominators divide 60 evenly, the result in each term is a whole number. Now we can just continue as we have before:   The reduction of the fraction to lowest terms is useful for expressing the exact answer to the equation. This answer can be checked by substituting back into the original equation (use your calculator for the arithmetic!) }  It is not absolutely necessary to use the lowest common denominator to clear the fractions from an equation; any common denominator will work. So in the previous example, we could also have just multiplied all the denominators together to get a common denominator and so multiplied both sides by . This would have worked out just fine, though the numbers we would have gotten would have been larger after clearing. The benefit of using the lowest common denominator is that it keeps the numbers as small as possible. That is nice, but not mandatory.  Be careful when clearing the fractions if the original equation contains parentheses. When fractions fall inside parentheses, sometimes you may need to multiply through by a common denominator more than once to fully clear all the fractions. The following two examples will illustrate this.    Solve for :     Here the lowest common denominator is , so we multiply both sides:   When simplifying we generally work from inside parentheses out, but here we are better off multiplying 30 into the outermost parenthesis on the right first:   Now continuing as we have before: .    Solve for :     Here the lowest common denominator is , so we multiply both sides:   Now the fractions turn out to no be fully cleared out. So, we have to multiply a second time, this time by to get:   Now, with the fractions cleared, we proceed: .  Clearing the fractions is optional. All of the above examples can be done without it, just working through the algebra with fraction arithmetic. Most people find it easier to clear the fractions instead, but this is a matter of choice not necessity. The choice is yours.    Identities and Contradictions  Not all problems can be solved! This fact of life shows up with equations as well. Suppose you are asked to find a solution for the equation:   Without even trying any algebra on it, we can see we have a problem. The equation says that must be equal to . Any solution to this equation would have to be equal to itself plus one! That's impossible – no number is one bigger than itself. So there is no way that this equation could ever have a solution. Equations like this one that have no solutions are called inconsistent  Equation Inconsistent or contradictions . Equation Contradiction   Now, not all inconsistent equations are as transparent as this one. For example, the equation: is also inconsistent. But while it is pretty obvious that no number can equal itself plus one, it is not even remotely obvious that it is impossible for five times a two less than a number plus three times one more than that number to equal one more than twice the number less three times eleven take away twice the number! So, how can we tell if an equation is inconsistent?  Let's see what would happen if we tried to use algebra to solve this equation:   When we try to get the 's on one side by subtracting from both sides and get an equality which is nonsense as is not equal to . And that is what tells us that this equation is inconsistent. We followed the methods of algebra in good faith, assuming that there was a solution, and those methods led us to the absurd conclusion. So, if you believe this equation has a solution, you then also have to believe that ! Unless you are willing to allow this as true, you have to conclude that the equation has no solution.  The solution set of an inconsistent equation is an empty set. Since there are no solutions, the set has no members. This set is commonly called the empty set or the null set and is represented with the symbol . Be careful not to confuse the empty set with the number . They look similar, but they are not at all the same thing. It is correct to say that this equation's solution set is , but it is completely wrong to say that the solution set is or to say that is a solution to the equation.  On the other hand, sometimes an equation has lots and lots of solutions. For example, consider the equation:   It's probably not immediately obvious that this is not an ordinary equation, but think about what would happen if you distributed the into the parentheses on the right. You'd wind up with the equation:   Now, this is true no matter what you substitute in for ! Any real number is a solution for it. Equations like this are called identities . Equation Identity Because any real number satisfies an identity, we say that its solution set is the set of all real numbers, which we often indicate using the symbol .  Just as many inconsistent equations are not obviously so, many identities are not obvious identities. For example, this equation is an identity: but that's not obvious at all. How can we tell?  Well, suppose we set out to solve this equation:   Now, at this point we have the same expression on both sides of the equation, which is a dead giveaway. If the two sides are the same, then they will be equal irrespective of what might be. If, though, you don't notice that they are the same, you could continue and add to both sides and get:   No matter what is, is equal to itself. So, this also tells us that we have an identity on our hands!  (Be careful here! It is a common mistake to misread this last equation as saying that the solution is . This last equation does not say that , it says that . That is true no matter what is, which is why we conclude that this is an identity.)  When given an equation to solve, it is always a possibility that the equation may turn out to be an inconsistent equation or an identity. But if it is, that will become apparent as you work to solve it. If it is inconsistent, that will become apparent once the algebra leads you to an absurd equation; if it is inconsistent that will become apparent once the algebra leads you to an equation whose sides are both the same. If it is an ordinary equation with a solution (called a conditional equation  Equation Conditional ) the algebra will take you there, too.    Solve for :      At this point you may notice that we have an impossible situation in the equation, but it does no harm to continue. Adding to both sides we get: which is clearly impossible, no matter what value we might substitute in for . The equation is a contradiction; its solution set is . }    Solving for One Variable in Terms of Others  In Section we used the formula: which expresses the relationship between , minutes of vigorous exercise per day, and , a given person's projected weight after one year. In the examples of that section, we substituted in values of and found the resulting values of .  This works great if you know the minutes of exercise and want to know the projected weight, but what if the situation is reversed? Suppose we have in mind a desired weight and want to know the minutes of exercise that would be needed to achieve that. For example, suppose we want to know the minutes of exercise needed to achieve a weight of pounds? Well, we could substitute in to get the equation: which we could then solve for :   So, implies that minutes of daily exercise would be required.  Now, that's fine if we only need to find the minutes required for one weight, but what if we want to be able to find the minutes required for several different weights? It would be tedious to have to work through essentially the same algebra over and over again. Instead, why not rework the original equation so that it is set up to plug in and give as a result. We call this solving for in terms of .  The algebra principles and methods we use are essentially the same as we've been using, except that instead of getting a number as a solution, we expect the result to be a formula: which we can now rewrite as:   It should be apparent that this new equation is set up to give values of readily once a value of is plugged in.    The equation gives , the temperature in degrees Celsius, in terms of , the temperature in degrees Fahrenheit. Solve this equation for in terms of .     which we can then rewrite as:   This is a correct solution. It would also be fine to divide the into each term, giving a final answer of or to rewrite the division by as multiplication by , giving a final answer of . }  Most of the time in this course our equations will involve at most two variables, but there is no reason we can't do this with equations involving more variables.    Solve for in terms of the other variables in         Exercises   Solutions to Equations  Determine which, if any, of the given values satisfy the given equations.     ;             ;        ;      and        ;     Answer each of the following questions based on the information given. Justify your answers.    A technology sales rep quotes the costs for backup data storage systems using the formula where is the number of gigabytes of storage used. I asked the sales rep to quote me costs for , and gigabytes. She wrote up a quote showing a cost of , but the quote doesn't show the amount of storage that's based on, and I can't remember what she used to determine the quote. What amount of storage is the quote based on?     gigabytes      My water bill is calculated using the formula where is the number of gallons used during the month. Last month my bill was , but I'm not sure whether I used , or gallons. Which of these possibilities, if any, was my actual usage?      The mass of carbon dioxide in grams in a pressurized tank at room temperature is given by the formula where is the volume of the tank in liters. A supplier can provide pressurized tanks with volumes of , or liters. A chemist wrote down that he needed to order a tank with grams of carbon dioxide, but didn't write down the volume tank this was based on. What size tank does he need to order?    The formula gives liters. None of the listed tank sizes holds exactly 176 grams under this model.      A landscaper estimates that the time required to cut the grass in an athletic field, (in hours) based on the size of the field, , in square yards is given by the formula . The town has five athletic fields, measuring , and square yards. He scheduled one of his workers for four and one half hours to cut the grass on one of the town's fields, but forgot to say which field it was. Which field is she supposed to cut?      Solving Equations Using the Balance Principle                                                                                                                                                                                                        ...             A technology sales rep quotes the costs for backup data storage systems using the formula where is the number of gigabytes of storage used. She wrote up a quote showing a cost of , but the quote doesn't show the amount of storage that's based on, and I can't remember what she used to determine the quote. What amount of storage is the quote based on?     gigabytes      My water bill is calculated using the formula where is the number of gallons used during the month. Last month my bill was , but I'm not sure how much water I used. How many gallons did I use last month?      The mass of carbon dioxide in grams in a pressurized tank at room temperature is given by the formula where is the volume of the tank in liters. A chemist wrote down that he needed to order a tank with grams of carbon dioxide, but didn't write down the volume tank this was based on. What size tank does he need to order?     liters      A landscaper estimates that the time required to cut the grass in an athletic field, (in hours) based on the size of the field, , in square yards is given by the formula . He scheduled one of his workers for five hours to cut the grass on one of the town's fields. How many square yards does the field measure?      Solving Equations Involving Fractions                             ...                                                                            ...             Identities and Contradictions  Each of the following equations is either an identity or a contradiction (inconsistent equation). Determine which. Justify your answer.         contradiction or inconsistent                  contradiction or inconsistent                  Identity                  contradiction or inconsistent             Solving for One Variable in Terms of Others  Solve each of the following equations for the requested variable in terms of the other variable(s).     for             for        for             for        for             for        for             for        for             for        for             for        for             for       The mass of carbon dioxide in grams in a pressurized tank at room temperature is given by the formula where is the volume of the tank in liters. This formula is set up to give the mass based on the volume. A chemist needs a formula which is instead set up to give the volume based on the mass. Solve the equation for in terms of to create the desired formula.           A landscaper estimates that the time required to cut the grass in an athletic field, (in hours) based on the size of the field, , in square yards is given by the formula . He wants a formula which gives the size of the field based on the time it takes to mow it. Solve the equation for in terms of to create the formula he wants.      General Exercises    Solve            Solve       Solve for :            Solve       Solve     Identity      What is the solution set of the equation ?      What is the solution set of the equation ?           The daily profit for a tour operator depends on the number of paying customers taking his tour . The relationship is expressed by the equation . Yesterday he made a profit of . How many paying customers did he have that day?      The daily profit for a tour operator depends on the number of paying customers taking his tour . The relationship is expressed by the equation . This equation is set up to most easily give profit based on the number of paying customers. The tour operator would like to have a formula which is set up to give the number of customers needed based on the amount of profit, so that he can easily figure out how many customers he needs to draw to reach his profit goals. Find such a formula, by solving for in terms of .           Solve       Solve            Which, if any, of the values , , , , satisfy the equation ?      Solve            Solve       Solve     contradiction or inconsistent      Solve for :       Solve            Solve       What is the solution set of the equation ?           What is the solution set of the equation ?      The cost of mobile phone service for the month depends on the number of minutes used. The cost in dollars, including tax, based on minutes of usage, is given by the formula . If my bill for the month is how many minutes did I use?     minutes      The cost of mobile phone service for the month depends on the number of minutes used. The cost in dollars, including tax, based on minutes of usage, is given by the formula . This formula is set up to most easily give the cost based on the number of minutes used. In order to manage my phone use to stay within my budget, I'd like to have a formula which is set up to tell me the number of minutes based on the amount I want my bill to be. Find such a formula, by solving for in terms of .      Solve            Solve       Which, if any, of the values , , , , , satisfy the equation ?     and       Solve for :       "
+  "body": " Solving First Degree Equations   Usually our main goal in algebra is to solve problems by solving equations. In this book we'll spend quite a bit of time working on techniques to do this, but you should already have some experience. In this chapter we will review techniques of solving first-degree equations. Speaking a bit loosely, a first-degree equation  First Degree Equation can be defined to be one where we don't need to deal with exponents, roots, variables in denominators, or anything like that.  Before we begin reviewing, let's review some of the terminology we'll need to use. Suppose you have a balance on a pre-paid phone card, and usage costs cents per minute. You can write an algebraic expression for the balance on your card based on minutes used. If we represent the minutes used by the variable , your remaining balance would be . You can find out what your balance would be after any number of minutes of usage just by plugging in different values for . How much would you have after minutes? Plug in ! And so on.  But now suppose you want to know how many minutes you can use before your balance falls to . So, in other words, you need to solve the equation:   Now, most values that we might plug in for will not make this equation true. If we plug in, say, , we would get: which is nonsense. If you use minutes, we can see that your remaining balance is , not the we were looking for. minutes is not the amount of usage you were looking for.  On the other hand, if we plug in , we get: which is exactly what we would have hoped for. If you use minutes, your remaining balance is . minutes is the amount of usage you were looking for.  In algebra, we say that a given value satisfies  Equations Satisfies an equation if and only if the result is true when we plug that value into the equation. We can also say that a given value is a solution for the equation. So, in this example, we would say that satisfies the equation or that is a solution for this equation.   Likewise we would say that does not satisfy (or is not a solution for) this equation.   The set of all solutions for a given equation is called its solution set. We would say that the solution set of is (this solution set has just one member.) We know that must be the only member of this solution set because common sense tells us that there is only one amount of usage that would result in having left.  Most first-degree equations have only one solution, but equations can have multiple solutions. For example, suppose that using physics someone has determined that the expression gives the height of a ball (in feet) seconds after it is thrown upward, and we want to know when the ball will be at a height of feet. So we would need to know the solution set for the equation . (Note that this is not a first-degree equation, because of the squared term). It turns out that this equation has two solutions, and , so the ball is at a height of feet second and seconds after it is thrown. So the solution set is . It makes perfect sense that there would be two solutions for this equation, since the ball would reach this height twice, once on the way up, and once on the way down. Common sense also tells us that these must be the only two solutions to the equation, since the ball would not be at this height at any other time.    Determine which, if any, of the values , , , , or satisfy the equation     To do this, we will need to substitute each of the given values into the given equation. Plugging in we get: which clearly is a false statement and we see that does not satisfy the equation.  Moving on to , we get: which again is a false statement and we conclude that does not satisfy the equation.  You can repeat this process yourself for the remaining values to try. You should see that only satisfies the equation; the other given values do not. }    Solving Equations Using the Balance Principle  Of course, it's one thing to check whether or not a given value satisfies an equation. It's quite another to figure out an equation's solution(s) without being given values to try. If we had not been given the value of to try in our phone care example, how would we have known to try it? This is the great challenge of algebra.  \\begin{SCfigure}[0.6][H]  \\ifx\\undefined\\undefined \\ifx\\undefined\\undefined \\relax \\else \\fi \\else \\fi \\global \\global   \\end{SCfigure}   Balancing is one of the most fundamental principles used in algebra. The basic idea is this: think of an equation as a balanced scale. The two sides of the equation are equal, and so if we placed them on an imaginary scale, the scale would balance. If you change the value of one side of the equation (say by adding or subtracting something to it, or multiplying or dividing it by something) the scale will no longer be in balance. But you can recover that balance by making the same change to the other side.  This all boils down to the following rule:     Equation Balance Principle  The Balance Principle   You can make any change you like to one side of an equation, as long as you make an equivalent change to the other side.    In algebra, we exploit this rule all the time. Let's walk through a very basic example to review how it works, and then we'll proceed to some more complicated problems.  Suppose we want to solve: and let's also forget that anyone ever said anything about trying any particular values as solutions. Let's just suppose we are given the equation and are asked to determine its solution.  So, our goal is to get an equation which directly tells us the correct value of . So, what we will do here is to try to transform the given equation into something that just has the variable isolated on one side, and a number on the other side.  Let's begin by getting rid of the . We can eliminate that on the left by subtracting it - and we are allowed to do that so long as we also subtract from the right, to keep the equation balanced. So:   Now, we don't have isolated yet, but we're closer. We now just have to get rid of the coefficient . Now, it is a common mistake to try to do this by adding to both sides, but that won't work because and are not like terms, and so they cannot be combined. But we can divide both sides by :   Which gives us:   So we conclude that the solution is . Stating this solution in terms appropriate for the question at hand we might phrase it as minutes of usage . We can also feel confident that this is the only solution, because this is the only solution that we arrived at by following the methods of algebra.  Using the principle of balance to transform an equation into one which explicitly states its solution is one of the primary methods of algebra, and really the only technique we will be using in this chapter. However, with more complicated equations, the strategies to use to get the variable by itself may be more involved. The following examples will illustrate how the principle of balance can be used effectively with some of these more complicated equations.    Solve for :     Before putting the principle of balance to work on this, it would be best to simplify by distributing and combining like terms. So:   From here, we just need to add and then divide by to get isolate the :   It never hurts to check your answers by substituting your solution back into the original equation:   Since the equation holds true when we substitute in , the solution checks as correct. }  Often we run into equations where the variable appears on both sides. In those cases, the best strategy is usually to first simply both sides as much as possible, and then collect all the variable terms together on one side, and all the non-variable terms on the other. The following example will illustrate:    Solve for :      It doesn't matter which side we collect the 's on; either is fine. It is more common to collect them on the left, so we'll subtract from both sides to get:   Now since we've collected 's on the left, we'll add to both sides to get rid of the on the left:   And now dividing both sides by 2 we get:   A check confirms the result:   Let's try one more example before moving on.    Solve for :     As before, we'll simplify each side first. Remember that you need to be careful about the negatives when distributing!   Now, as mentioned in the previous example, there is a tendency to collect the variable on the left. So, if we collect the variable on the left we subtract from both sides to get:   Then add to both sides:   And now divide by : which is more commonly rewritten as:   Some people feel a strong preference against negative coefficients if they can be avoided, and so might prefer to subtract from both sides. That is also fine, and in fact we can do this and then switch the equation's sides if we want to. So this is also a correct solution:   Finally, to check. We'll substitute this solution into the original equation. Since the arithmetic gets tedious, typing each side's expression into the calculator is probably the best choice; remember though to be careful to use parentheses appropriately when substituting in this negative number:   As the choice discussed in the above example makes clear, we often have some choice about the order we do things. While the examples given in this book are meant to illustrate sound strategy, all of these problems can be correctly solved in other ways as well. As long as the steps you take follow the laws of algebra you will arrive at a correct solutions.    Solving Equations Involving Fractions  When equations involve fractions, the same principles apply, but the arithmetic can quickly become tedious. Arithmetic with fractions is much more work than arithmetic with whole numbers, even when using a calculator.  We can avoid fraction arithmetic by multiplying both sides of the equation through by a common denominator. This technique is known as clearing the fractions . The following example will illustrate.    Solve for :     Among the denominators , and is 60. So, to clear the fractions, we start by multiplying both sides by 60.   Now, notice what happened when we multiplied; because all of the denominators divide 60 evenly, the result in each term is a whole number. Now we can just continue as we have before:   The reduction of the fraction to lowest terms is useful for expressing the exact answer to the equation. This answer can be checked by substituting back into the original equation (use your calculator for the arithmetic!) }  It is not absolutely necessary to use the lowest common denominator to clear the fractions from an equation; any common denominator will work. So in the previous example, we could also have just multiplied all the denominators together to get a common denominator and so multiplied both sides by . This would have worked out just fine, though the numbers we would have gotten would have been larger after clearing. The benefit of using the lowest common denominator is that it keeps the numbers as small as possible. That is nice, but not mandatory.  Be careful when clearing the fractions if the original equation contains parentheses. When fractions fall inside parentheses, sometimes you may need to multiply through by a common denominator more than once to fully clear all the fractions. The following two examples will illustrate this.    Solve for :     Here the lowest common denominator is , so we multiply both sides:   When simplifying we generally work from inside parentheses out, but here we are better off multiplying 30 into the outermost parenthesis on the right first:   Now continuing as we have before: .    Solve for :     Here the lowest common denominator is , so we multiply both sides:   Now the fractions turn out to no be fully cleared out. So, we have to multiply a second time, this time by to get:   Now, with the fractions cleared, we proceed: .  Clearing the fractions is optional. All of the above examples can be done without it, just working through the algebra with fraction arithmetic. Most people find it easier to clear the fractions instead, but this is a matter of choice not necessity. The choice is yours.    Identities and Contradictions  Not all problems can be solved! This fact of life shows up with equations as well. Suppose you are asked to find a solution for the equation:   Without even trying any algebra on it, we can see we have a problem. The equation says that must be equal to . Any solution to this equation would have to be equal to itself plus one! That's impossible – no number is one bigger than itself. So there is no way that this equation could ever have a solution. Equations like this one that have no solutions are called inconsistent  Equation Inconsistent or contradictions . Equation Contradiction   Now, not all inconsistent equations are as transparent as this one. For example, the equation: is also inconsistent. But while it is pretty obvious that no number can equal itself plus one, it is not even remotely obvious that it is impossible for five times a two less than a number plus three times one more than that number to equal one more than twice the number less three times eleven take away twice the number! So, how can we tell if an equation is inconsistent?  Let's see what would happen if we tried to use algebra to solve this equation:   When we try to get the 's on one side by subtracting from both sides and get an equality which is nonsense as is not equal to . And that is what tells us that this equation is inconsistent. We followed the methods of algebra in good faith, assuming that there was a solution, and those methods led us to the absurd conclusion. So, if you believe this equation has a solution, you then also have to believe that ! Unless you are willing to allow this as true, you have to conclude that the equation has no solution.  The solution set of an inconsistent equation is an empty set. Since there are no solutions, the set has no members. This set is commonly called the empty set or the null set and is represented with the symbol . Be careful not to confuse the empty set with the number . They look similar, but they are not at all the same thing. It is correct to say that this equation's solution set is , but it is completely wrong to say that the solution set is or to say that is a solution to the equation.  On the other hand, sometimes an equation has lots and lots of solutions. For example, consider the equation:   It's probably not immediately obvious that this is not an ordinary equation, but think about what would happen if you distributed the into the parentheses on the right. You'd wind up with the equation:   Now, this is true no matter what you substitute in for ! Any real number is a solution for it. Equations like this are called identities . Equation Identity Because any real number satisfies an identity, we say that its solution set is the set of all real numbers, which we often indicate using the symbol .  Just as many inconsistent equations are not obviously so, many identities are not obvious identities. For example, this equation is an identity: but that's not obvious at all. How can we tell?  Well, suppose we set out to solve this equation:   Now, at this point we have the same expression on both sides of the equation, which is a dead giveaway. If the two sides are the same, then they will be equal irrespective of what might be. If, though, you don't notice that they are the same, you could continue and add to both sides and get:   No matter what is, is equal to itself. So, this also tells us that we have an identity on our hands!  (Be careful here! It is a common mistake to misread this last equation as saying that the solution is . This last equation does not say that , it says that . That is true no matter what is, which is why we conclude that this is an identity.)  When given an equation to solve, it is always a possibility that the equation may turn out to be an inconsistent equation or an identity. But if it is, that will become apparent as you work to solve it. If it is inconsistent, that will become apparent once the algebra leads you to an absurd equation; if it is inconsistent that will become apparent once the algebra leads you to an equation whose sides are both the same. If it is an ordinary equation with a solution (called a conditional equation  Equation Conditional ) the algebra will take you there, too.    Solve for :      At this point you may notice that we have an impossible situation in the equation, but it does no harm to continue. Adding to both sides we get: which is clearly impossible, no matter what value we might substitute in for . The equation is a contradiction; its solution set is . }    Solving for One Variable in Terms of Others  In Section we used the formula: which expresses the relationship between , minutes of vigorous exercise per day, and , a given person's projected weight after one year. In the examples of that section, we substituted in values of and found the resulting values of .  This works great if you know the minutes of exercise and want to know the projected weight, but what if the situation is reversed? Suppose we have in mind a desired weight and want to know the minutes of exercise that would be needed to achieve that. For example, suppose we want to know the minutes of exercise needed to achieve a weight of pounds? Well, we could substitute in to get the equation: which we could then solve for :   So, implies that minutes of daily exercise would be required.  Now, that's fine if we only need to find the minutes required for one weight, but what if we want to be able to find the minutes required for several different weights? It would be tedious to have to work through essentially the same algebra over and over again. Instead, why not rework the original equation so that it is set up to plug in and give as a result. We call this solving for in terms of .  The algebra principles and methods we use are essentially the same as we've been using, except that instead of getting a number as a solution, we expect the result to be a formula: which we can now rewrite as:   It should be apparent that this new equation is set up to give values of readily once a value of is plugged in.    The equation gives , the temperature in degrees Celsius, in terms of , the temperature in degrees Fahrenheit. Solve this equation for in terms of .     which we can then rewrite as:   This is a correct solution. It would also be fine to divide the into each term, giving a final answer of or to rewrite the division by as multiplication by , giving a final answer of . }  Most of the time in this course our equations will involve at most two variables, but there is no reason we can't do this with equations involving more variables.    Solve for in terms of the other variables in         Exercises   Solutions to Equations    Checking solutions   Determine which, if any, of the given values satisfy the given equations.      ;             ;        ;      and        ;       Applying equations   Answer each of the following questions based on the information given. Justify your answers.     A technology sales rep quotes the costs for backup data storage systems using the formula where is the number of gigabytes of storage used. I asked the sales rep to quote me costs for , and gigabytes. She wrote up a quote showing a cost of , but the quote doesn't show the amount of storage that's based on, and I can't remember what she used to determine the quote. What amount of storage is the quote based on?     gigabytes      My water bill is calculated using the formula where is the number of gallons used during the month. Last month my bill was , but I'm not sure whether I used , or gallons. Which of these possibilities, if any, was my actual usage?      The mass of carbon dioxide in grams in a pressurized tank at room temperature is given by the formula where is the volume of the tank in liters. A supplier can provide pressurized tanks with volumes of , or liters. A chemist wrote down that he needed to order a tank with grams of carbon dioxide, but didn't write down the volume tank this was based on. What size tank does he need to order?    The formula gives liters. None of the listed tank sizes holds exactly 176 grams under this model.      A landscaper estimates that the time required to cut the grass in an athletic field, (in hours) based on the size of the field, , in square yards is given by the formula . The town has five athletic fields, measuring , and square yards. He scheduled one of his workers for four and one half hours to cut the grass on one of the town's fields, but forgot to say which field it was. Which field is she supposed to cut?        Solving Equations Using the Balance Principle                                                                                                                                                                                                        ...             A technology sales rep quotes the costs for backup data storage systems using the formula where is the number of gigabytes of storage used. She wrote up a quote showing a cost of , but the quote doesn't show the amount of storage that's based on, and I can't remember what she used to determine the quote. What amount of storage is the quote based on?     gigabytes      My water bill is calculated using the formula where is the number of gallons used during the month. Last month my bill was , but I'm not sure how much water I used. How many gallons did I use last month?      The mass of carbon dioxide in grams in a pressurized tank at room temperature is given by the formula where is the volume of the tank in liters. A chemist wrote down that he needed to order a tank with grams of carbon dioxide, but didn't write down the volume tank this was based on. What size tank does he need to order?     liters      A landscaper estimates that the time required to cut the grass in an athletic field, (in hours) based on the size of the field, , in square yards is given by the formula . He scheduled one of his workers for five hours to cut the grass on one of the town's fields. How many square yards does the field measure?      Solving Equations Involving Fractions                             ...                                                                            ...             Identities and Contradictions  Each of the following equations is either an identity or a contradiction (inconsistent equation). Determine which. Justify your answer.         contradiction or inconsistent                  contradiction or inconsistent                  Identity                  contradiction or inconsistent             Solving for One Variable in Terms of Others  Solve each of the following equations for the requested variable in terms of the other variable(s).     for             for        for             for        for             for        for             for        for             for        for             for        for             for       The mass of carbon dioxide in grams in a pressurized tank at room temperature is given by the formula where is the volume of the tank in liters. This formula is set up to give the mass based on the volume. A chemist needs a formula which is instead set up to give the volume based on the mass. Solve the equation for in terms of to create the desired formula.           A landscaper estimates that the time required to cut the grass in an athletic field, (in hours) based on the size of the field, , in square yards is given by the formula . He wants a formula which gives the size of the field based on the time it takes to mow it. Solve the equation for in terms of to create the formula he wants.      General Exercises    Solve            Solve       Solve for :            Solve       Solve     Identity      What is the solution set of the equation ?      What is the solution set of the equation ?           The daily profit for a tour operator depends on the number of paying customers taking his tour . The relationship is expressed by the equation . Yesterday he made a profit of . How many paying customers did he have that day?      The daily profit for a tour operator depends on the number of paying customers taking his tour . The relationship is expressed by the equation . This equation is set up to most easily give profit based on the number of paying customers. The tour operator would like to have a formula which is set up to give the number of customers needed based on the amount of profit, so that he can easily figure out how many customers he needs to draw to reach his profit goals. Find such a formula, by solving for in terms of .           Solve       Solve            Which, if any, of the values , , , , satisfy the equation ?      Solve            Solve       Solve     contradiction or inconsistent      Solve for :       Solve            Solve       What is the solution set of the equation ?           What is the solution set of the equation ?      The cost of mobile phone service for the month depends on the number of minutes used. The cost in dollars, including tax, based on minutes of usage, is given by the formula . If my bill for the month is how many minutes did I use?     minutes      The cost of mobile phone service for the month depends on the number of minutes used. The cost in dollars, including tax, based on minutes of usage, is given by the formula . This formula is set up to most easily give the cost based on the number of minutes used. In order to manage my phone use to stay within my budget, I'd like to have a formula which is set up to tell me the number of minutes based on the amount I want my bill to be. Find such a formula, by solving for in terms of .      Solve            Solve       Which, if any, of the values , , , , , satisfy the equation ?     and       Solve for :       "
 },
 {
   "id": "FirstDegreeEquationsExample1",
@@ -7696,74 +7696,74 @@ var ptx_lunr_docs = [
   "body": "  Solve for in terms of the other variables in    "
 },
 {
-  "id": "FirstDegreeEquations-7-2-3-1",
+  "id": "FirstDegreeEquations-7-2-2-1-3",
   "level": "2",
-  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-3-1",
+  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-2-1-3",
   "type": "Exercise",
   "number": "3.1.5.1.1",
   "title": "",
   "body": "   ;         "
 },
 {
-  "id": "FirstDegreeEquations-7-2-3-2",
+  "id": "FirstDegreeEquations-7-2-2-1-4",
   "level": "2",
-  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-3-2",
+  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-2-1-4",
   "type": "Exercise",
   "number": "3.1.5.1.2",
   "title": "",
   "body": "   ;    "
 },
 {
-  "id": "FirstDegreeEquations-7-2-3-3",
+  "id": "FirstDegreeEquations-7-2-2-1-5",
   "level": "2",
-  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-3-3",
+  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-2-1-5",
   "type": "Exercise",
   "number": "3.1.5.1.3",
   "title": "",
   "body": "   ;      and    "
 },
 {
-  "id": "FirstDegreeEquations-7-2-3-4",
+  "id": "FirstDegreeEquations-7-2-2-1-6",
   "level": "2",
-  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-3-4",
+  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-2-1-6",
   "type": "Exercise",
   "number": "3.1.5.1.4",
   "title": "",
   "body": "   ;    "
 },
 {
-  "id": "FirstDegreeEquations-7-2-5-1",
+  "id": "FirstDegreeEquations-7-2-2-2-3",
   "level": "2",
-  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-5-1",
+  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-2-2-3",
   "type": "Exercise",
-  "number": "3.1.5.1.1",
+  "number": "3.1.5.1.5",
   "title": "",
   "body": "  A technology sales rep quotes the costs for backup data storage systems using the formula where is the number of gigabytes of storage used. I asked the sales rep to quote me costs for , and gigabytes. She wrote up a quote showing a cost of , but the quote doesn't show the amount of storage that's based on, and I can't remember what she used to determine the quote. What amount of storage is the quote based on?     gigabytes   "
 },
 {
-  "id": "FirstDegreeEquations-7-2-5-2",
+  "id": "FirstDegreeEquations-7-2-2-2-4",
   "level": "2",
-  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-5-2",
+  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-2-2-4",
   "type": "Exercise",
-  "number": "3.1.5.1.2",
+  "number": "3.1.5.1.6",
   "title": "",
   "body": "  My water bill is calculated using the formula where is the number of gallons used during the month. Last month my bill was , but I'm not sure whether I used , or gallons. Which of these possibilities, if any, was my actual usage?   "
 },
 {
-  "id": "FirstDegreeEquations-7-2-5-3",
+  "id": "FirstDegreeEquations-7-2-2-2-5",
   "level": "2",
-  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-5-3",
+  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-2-2-5",
   "type": "Exercise",
-  "number": "3.1.5.1.3",
+  "number": "3.1.5.1.7",
   "title": "",
   "body": "  The mass of carbon dioxide in grams in a pressurized tank at room temperature is given by the formula where is the volume of the tank in liters. A supplier can provide pressurized tanks with volumes of , or liters. A chemist wrote down that he needed to order a tank with grams of carbon dioxide, but didn't write down the volume tank this was based on. What size tank does he need to order?    The formula gives liters. None of the listed tank sizes holds exactly 176 grams under this model.   "
 },
 {
-  "id": "FirstDegreeEquations-7-2-5-4",
+  "id": "FirstDegreeEquations-7-2-2-2-6",
   "level": "2",
-  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-5-4",
+  "url": "FirstDegreeEquations.html#FirstDegreeEquations-7-2-2-2-6",
   "type": "Exercise",
-  "number": "3.1.5.1.4",
+  "number": "3.1.5.1.8",
   "title": "",
   "body": "  A landscaper estimates that the time required to cut the grass in an athletic field, (in hours) based on the size of the field, , in square yards is given by the formula . The town has five athletic fields, measuring , and square yards. He scheduled one of his workers for four and one half hours to cut the grass on one of the town's fields, but forgot to say which field it was. Which field is she supposed to cut?   "
 },
@@ -8944,7 +8944,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.4",
   "title": "Solving using Rational Exponents",
-  "body": " Solving using Rational Exponents   Relating equations to this exponent rule will give us another perspective as to why it is meaningful. Remember that there is a connection between radicals and fractional exponents. If we look at the same equation, , we started the section with again we can rationalize the steps in another way. Remember the idea is to isolate the variable. When we solved this equation above, we resulted with just on the left side. The power on that isolated  is 1. If we recall the power rule for exponents given to us in section , where , we can use this rule to help us solve.   We want to raise both sides to some power such that when we multiply that power by the power of that exists on the left side currently, the result is . In other words, times what number gives us ? as . Multiplying a number by its reciprocal will always yield !  So, if we raise both sides to the power, we have the following:   Using the power rule:    We end up with the same solution, because raising both sides to the power is the same as taking the square root!  Let's look at another example:    Solve     We want to isolate that variable on the left side and it is being raised to the third power. We need to think what can I multiply by to give me ? ! Let's take this approach:   Using the power rule:   Remember that can be entered into the calculator as and we get:   It is important to realize that because , taking the cube or third root of both sides would have given us the same solution!    One Solution or Multiple Solutions  Another thing to note here is we have one strict solution in this particular case, whereas in the previous equation we knew that we had solutions, or . In the case of an even power squaring a positive or a negative, results in the same solution:   We can say the same for a number raised to the fourth power (an any even power):   When there is an even number of negatives, the result will always be positive! When we are working with an odd power, we do not yield the same results:   The multiplication of the first two numbers gives us a positive , but then we have a positive times a negative , which leaves us with a negative . So, going back to our example above, , is the unique solution to that equation because if we tried to test our equation with a :     Solve     Let's look at this equation very carefully. The left side reads two times to the third power . We absolutely want to use the balance principal to help us isolate that , but it is important to realize that only the variable is being raised to the third power, not the coefficient out front. For that reason, we need to start here first before we worry about that power. We take the same steps we would take if we had an with a power of on the left side. If we are multiplying, we transform this equation using division:   Divide by on both sides to begin:     Solve     Thinking of this equation where the variable was raised to the first power, the first step we would take would be to add to both sides and then to divide by :     Exercises  Express each of the following using fractional exponents.                                                                              Write each of the following expressions without fractional exponents (in radical form).                                                                              Solve the following equations for the given variable.                                                                                    or                                       or             "
+  "body": " Solving using Rational Exponents   Relating equations to this exponent rule will give us another perspective as to why it is meaningful. Remember that there is a connection between radicals and fractional exponents. If we look at the same equation, , we started the section with again we can rationalize the steps in another way. Remember the idea is to isolate the variable. When we solved this equation above, we resulted with just on the left side. The power on that isolated  is 1. If we recall the power rule for exponents given to us in section , where , we can use this rule to help us solve.   We want to raise both sides to some power such that when we multiply that power by the power of that exists on the left side currently, the result is . In other words, times what number gives us ? as . Multiplying a number by its reciprocal will always yield !  So, if we raise both sides to the power, we have the following:   Using the power rule:    We end up with the same solution, because raising both sides to the power is the same as taking the square root!  Let's look at another example:    Solve     We want to isolate that variable on the left side and it is being raised to the third power. We need to think what can I multiply by to give me ? ! Let's take this approach:   Using the power rule:   Remember that can be entered into the calculator as and we get:   It is important to realize that because , taking the cube or third root of both sides would have given us the same solution!    One Solution or Multiple Solutions  Another thing to note here is we have one strict solution in this particular case, whereas in the previous equation we knew that we had solutions, or . In the case of an even power squaring a positive or a negative, results in the same solution:   We can say the same for a number raised to the fourth power (an any even power):   When there is an even number of negatives, the result will always be positive! When we are working with an odd power, we do not yield the same results:   The multiplication of the first two numbers gives us a positive , but then we have a positive times a negative , which leaves us with a negative . So, going back to our example above, , is the unique solution to that equation because if we tried to test our equation with a :     Solve     Let's look at this equation very carefully. The left side reads two times to the third power . We absolutely want to use the balance principal to help us isolate that , but it is important to realize that only the variable is being raised to the third power, not the coefficient out front. For that reason, we need to start here first before we worry about that power. We take the same steps we would take if we had an with a power of on the left side. If we are multiplying, we transform this equation using division:   Divide by on both sides to begin:     Solve     Thinking of this equation where the variable was raised to the first power, the first step we would take would be to add to both sides and then to divide by :     Exercises    Writing fractional exponents   Express each of the following using fractional exponents.                                                                                 Writing radicals   Write each of the following expressions without fractional exponents (in radical form).                                                                                 Solving equations   Solve the following equations for the given variable.                                                                                     or                                       or               "
 },
 {
   "id": "SolveHigherOrderEquationsExample4",
@@ -8974,272 +8974,272 @@ var ptx_lunr_docs = [
   "body": "  Solve    "
 },
 {
-  "id": "SolvingRationalExponents-4-3-1",
+  "id": "SolvingRationalExponents-4-2-1-3",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-3-1",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-1-3",
   "type": "Exercise",
   "number": "3.4.2.1",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingRationalExponents-4-3-2",
+  "id": "SolvingRationalExponents-4-2-1-4",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-3-2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-1-4",
   "type": "Exercise",
   "number": "3.4.2.2",
   "title": "",
   "body": "      "
 },
 {
-  "id": "SolvingRationalExponents-4-3-3",
+  "id": "SolvingRationalExponents-4-2-1-5",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-3-3",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-1-5",
   "type": "Exercise",
   "number": "3.4.2.3",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingRationalExponents-4-3-4",
+  "id": "SolvingRationalExponents-4-2-1-6",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-3-4",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-1-6",
   "type": "Exercise",
   "number": "3.4.2.4",
   "title": "",
   "body": "      "
 },
 {
-  "id": "SolvingRationalExponents-4-3-5",
+  "id": "SolvingRationalExponents-4-2-1-7",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-3-5",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-1-7",
   "type": "Exercise",
   "number": "3.4.2.5",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingRationalExponents-4-3-6",
+  "id": "SolvingRationalExponents-4-2-1-8",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-3-6",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-1-8",
   "type": "Exercise",
   "number": "3.4.2.6",
   "title": "",
   "body": "      "
 },
 {
-  "id": "SolvingRationalExponents-4-3-7",
+  "id": "SolvingRationalExponents-4-2-1-9",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-3-7",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-1-9",
   "type": "Exercise",
   "number": "3.4.2.7",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingRationalExponents-4-3-8",
+  "id": "SolvingRationalExponents-4-2-1-10",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-3-8",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-1-10",
   "type": "Exercise",
   "number": "3.4.2.8",
   "title": "",
   "body": "      "
 },
 {
-  "id": "SolvingRationalExponents-4-5-1",
+  "id": "SolvingRationalExponents-4-2-2-3",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-5-1",
-  "type": "Exercise",
-  "number": "3.4.2.1",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingRationalExponents-4-5-2",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-5-2",
-  "type": "Exercise",
-  "number": "3.4.2.2",
-  "title": "",
-  "body": "      "
-},
-{
-  "id": "SolvingRationalExponents-4-5-3",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-5-3",
-  "type": "Exercise",
-  "number": "3.4.2.3",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingRationalExponents-4-5-4",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-5-4",
-  "type": "Exercise",
-  "number": "3.4.2.4",
-  "title": "",
-  "body": "      "
-},
-{
-  "id": "SolvingRationalExponents-4-5-5",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-5-5",
-  "type": "Exercise",
-  "number": "3.4.2.5",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingRationalExponents-4-5-6",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-5-6",
-  "type": "Exercise",
-  "number": "3.4.2.6",
-  "title": "",
-  "body": "      "
-},
-{
-  "id": "SolvingRationalExponents-4-5-7",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-5-7",
-  "type": "Exercise",
-  "number": "3.4.2.7",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingRationalExponents-4-5-8",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-5-8",
-  "type": "Exercise",
-  "number": "3.4.2.8",
-  "title": "",
-  "body": "      "
-},
-{
-  "id": "SolvingRationalExponents-4-7-1",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-1",
-  "type": "Exercise",
-  "number": "3.4.2.1",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingRationalExponents-4-7-2",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-2",
-  "type": "Exercise",
-  "number": "3.4.2.2",
-  "title": "",
-  "body": "      "
-},
-{
-  "id": "SolvingRationalExponents-4-7-3",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-3",
-  "type": "Exercise",
-  "number": "3.4.2.3",
-  "title": "",
-  "body": "         "
-},
-{
-  "id": "SolvingRationalExponents-4-7-4",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-4",
-  "type": "Exercise",
-  "number": "3.4.2.4",
-  "title": "",
-  "body": "      "
-},
-{
-  "id": "SolvingRationalExponents-4-7-5",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-5",
-  "type": "Exercise",
-  "number": "3.4.2.5",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingRationalExponents-4-7-6",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-6",
-  "type": "Exercise",
-  "number": "3.4.2.6",
-  "title": "",
-  "body": "      "
-},
-{
-  "id": "SolvingRationalExponents-4-7-7",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-7",
-  "type": "Exercise",
-  "number": "3.4.2.7",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingRationalExponents-4-7-8",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-8",
-  "type": "Exercise",
-  "number": "3.4.2.8",
-  "title": "",
-  "body": "      "
-},
-{
-  "id": "SolvingRationalExponents-4-7-9",
-  "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-9",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-2-3",
   "type": "Exercise",
   "number": "3.4.2.9",
   "title": "",
-  "body": "        or    "
+  "body": "           "
 },
 {
-  "id": "SolvingRationalExponents-4-7-10",
+  "id": "SolvingRationalExponents-4-2-2-4",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-10",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-2-4",
   "type": "Exercise",
   "number": "3.4.2.10",
   "title": "",
   "body": "      "
 },
 {
-  "id": "SolvingRationalExponents-4-7-11",
+  "id": "SolvingRationalExponents-4-2-2-5",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-11",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-2-5",
   "type": "Exercise",
   "number": "3.4.2.11",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingRationalExponents-4-7-12",
+  "id": "SolvingRationalExponents-4-2-2-6",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-12",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-2-6",
   "type": "Exercise",
   "number": "3.4.2.12",
   "title": "",
   "body": "      "
 },
 {
-  "id": "SolvingRationalExponents-4-7-13",
+  "id": "SolvingRationalExponents-4-2-2-7",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-13",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-2-7",
   "type": "Exercise",
   "number": "3.4.2.13",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingRationalExponents-4-2-2-8",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-2-8",
+  "type": "Exercise",
+  "number": "3.4.2.14",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "SolvingRationalExponents-4-2-2-9",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-2-9",
+  "type": "Exercise",
+  "number": "3.4.2.15",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingRationalExponents-4-2-2-10",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-2-10",
+  "type": "Exercise",
+  "number": "3.4.2.16",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-3",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-3",
+  "type": "Exercise",
+  "number": "3.4.2.17",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-4",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-4",
+  "type": "Exercise",
+  "number": "3.4.2.18",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-5",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-5",
+  "type": "Exercise",
+  "number": "3.4.2.19",
+  "title": "",
+  "body": "         "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-6",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-6",
+  "type": "Exercise",
+  "number": "3.4.2.20",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-7",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-7",
+  "type": "Exercise",
+  "number": "3.4.2.21",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-8",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-8",
+  "type": "Exercise",
+  "number": "3.4.2.22",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-9",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-9",
+  "type": "Exercise",
+  "number": "3.4.2.23",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-10",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-10",
+  "type": "Exercise",
+  "number": "3.4.2.24",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-11",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-11",
+  "type": "Exercise",
+  "number": "3.4.2.25",
   "title": "",
   "body": "        or    "
 },
 {
-  "id": "SolvingRationalExponents-4-7-14",
+  "id": "SolvingRationalExponents-4-2-3-12",
   "level": "2",
-  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-7-14",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-12",
   "type": "Exercise",
-  "number": "3.4.2.14",
+  "number": "3.4.2.26",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-13",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-13",
+  "type": "Exercise",
+  "number": "3.4.2.27",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-14",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-14",
+  "type": "Exercise",
+  "number": "3.4.2.28",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-15",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-15",
+  "type": "Exercise",
+  "number": "3.4.2.29",
+  "title": "",
+  "body": "        or    "
+},
+{
+  "id": "SolvingRationalExponents-4-2-3-16",
+  "level": "2",
+  "url": "SolvingRationalExponents.html#SolvingRationalExponents-4-2-3-16",
+  "type": "Exercise",
+  "number": "3.4.2.30",
   "title": "",
   "body": "      "
 },
@@ -9250,329 +9250,329 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.5",
   "title": "Solving Equations Review Questions",
-  "body": " Solving Equations Review Questions   Linear Equations  Determine which, if any, of the given values satisfy the given equations.         none                        or                         or     Solve each of the following equations for the variable.                                                                                                                                                                                                                        State whether the equation is an identity, contradiction, or neither.         identity           contradiction           contradiction    Solve each of the following equations for the requested variable in terms of the other variable(s).     ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for z    , for .      Second Degree Equations  Solve each of the following for the given variable.          or             or             or             or             or             or             or             or             or             or             or             or       Higher Order Equations  Solve each of the following for the given variable.                                              or                         or                              "
+  "body": " Solving Equations Review Questions   Linear Equations    Checking solutions   Determine which, if any, of the given values satisfy the given equations.          none                        or                         or       Solving for one variable   Solve each of the following equations for the variable.                                                                                                                                                                                                                           Classifying equations   State whether the equation is an identity, contradiction, or neither.          identity           contradiction           contradiction      Rearranging formulas   Solve each of the following equations for the requested variable in terms of the other variable(s).      ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for             ; solve for z    , for .        Second Degree Equations  Solve each of the following for the given variable.          or             or             or             or             or             or             or             or             or             or             or             or       Higher Order Equations  Solve each of the following for the given variable.                                              or                         or                              "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-3-1",
+  "id": "SolvingEquationsReviewQuestions-2-2-1-3",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-3-1",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-1-3",
   "type": "Exercise",
   "number": "3.5.1.1",
   "title": "",
   "body": "       none   "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-3-2",
+  "id": "SolvingEquationsReviewQuestions-2-2-1-4",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-3-2",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-1-4",
   "type": "Exercise",
   "number": "3.5.1.2",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-3-3",
+  "id": "SolvingEquationsReviewQuestions-2-2-1-5",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-3-3",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-1-5",
   "type": "Exercise",
   "number": "3.5.1.3",
   "title": "",
   "body": "        or    "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-3-4",
+  "id": "SolvingEquationsReviewQuestions-2-2-1-6",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-3-4",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-1-6",
   "type": "Exercise",
   "number": "3.5.1.4",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-3-5",
+  "id": "SolvingEquationsReviewQuestions-2-2-1-7",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-3-5",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-1-7",
   "type": "Exercise",
   "number": "3.5.1.5",
   "title": "",
   "body": "        or    "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-1",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-3",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-1",
-  "type": "Exercise",
-  "number": "3.5.1.1",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingEquationsReviewQuestions-2-5-2",
-  "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-2",
-  "type": "Exercise",
-  "number": "3.5.1.2",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingEquationsReviewQuestions-2-5-3",
-  "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-3",
-  "type": "Exercise",
-  "number": "3.5.1.3",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingEquationsReviewQuestions-2-5-4",
-  "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-4",
-  "type": "Exercise",
-  "number": "3.5.1.4",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingEquationsReviewQuestions-2-5-5",
-  "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-5",
-  "type": "Exercise",
-  "number": "3.5.1.5",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingEquationsReviewQuestions-2-5-6",
-  "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-6",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-3",
   "type": "Exercise",
   "number": "3.5.1.6",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-7",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-4",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-7",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-4",
   "type": "Exercise",
   "number": "3.5.1.7",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-8",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-5",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-8",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-5",
   "type": "Exercise",
   "number": "3.5.1.8",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-9",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-6",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-9",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-6",
   "type": "Exercise",
   "number": "3.5.1.9",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-10",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-7",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-10",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-7",
   "type": "Exercise",
   "number": "3.5.1.10",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-11",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-8",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-11",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-8",
   "type": "Exercise",
   "number": "3.5.1.11",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-12",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-9",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-12",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-9",
   "type": "Exercise",
   "number": "3.5.1.12",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-13",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-10",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-13",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-10",
   "type": "Exercise",
   "number": "3.5.1.13",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-14",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-11",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-14",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-11",
   "type": "Exercise",
   "number": "3.5.1.14",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-15",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-12",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-15",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-12",
   "type": "Exercise",
   "number": "3.5.1.15",
   "title": "",
-  "body": "         "
+  "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-16",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-13",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-16",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-13",
   "type": "Exercise",
   "number": "3.5.1.16",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-17",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-14",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-17",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-14",
   "type": "Exercise",
   "number": "3.5.1.17",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-5-18",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-15",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-5-18",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-15",
   "type": "Exercise",
   "number": "3.5.1.18",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-7-1",
+  "id": "SolvingEquationsReviewQuestions-2-2-2-16",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-7-1",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-16",
   "type": "Exercise",
-  "number": "3.5.1.1",
+  "number": "3.5.1.19",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingEquationsReviewQuestions-2-2-2-17",
+  "level": "2",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-17",
+  "type": "Exercise",
+  "number": "3.5.1.20",
+  "title": "",
+  "body": "         "
+},
+{
+  "id": "SolvingEquationsReviewQuestions-2-2-2-18",
+  "level": "2",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-18",
+  "type": "Exercise",
+  "number": "3.5.1.21",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingEquationsReviewQuestions-2-2-2-19",
+  "level": "2",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-19",
+  "type": "Exercise",
+  "number": "3.5.1.22",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingEquationsReviewQuestions-2-2-2-20",
+  "level": "2",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-2-20",
+  "type": "Exercise",
+  "number": "3.5.1.23",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingEquationsReviewQuestions-2-2-3-3",
+  "level": "2",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-3-3",
+  "type": "Exercise",
+  "number": "3.5.1.24",
   "title": "",
   "body": "       identity   "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-7-2",
+  "id": "SolvingEquationsReviewQuestions-2-2-3-4",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-7-2",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-3-4",
   "type": "Exercise",
-  "number": "3.5.1.2",
+  "number": "3.5.1.25",
   "title": "",
   "body": "       contradiction   "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-7-3",
+  "id": "SolvingEquationsReviewQuestions-2-2-3-5",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-7-3",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-3-5",
   "type": "Exercise",
-  "number": "3.5.1.3",
+  "number": "3.5.1.26",
   "title": "",
   "body": "       contradiction   "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-1",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-3",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-1",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-3",
   "type": "Exercise",
-  "number": "3.5.1.1",
+  "number": "3.5.1.27",
   "title": "",
   "body": "   ; solve for         "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-2",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-4",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-2",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-4",
   "type": "Exercise",
-  "number": "3.5.1.2",
+  "number": "3.5.1.28",
   "title": "",
   "body": "   ; solve for         "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-3",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-5",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-3",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-5",
   "type": "Exercise",
-  "number": "3.5.1.3",
+  "number": "3.5.1.29",
   "title": "",
   "body": "   ; solve for         "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-4",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-6",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-4",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-6",
   "type": "Exercise",
-  "number": "3.5.1.4",
+  "number": "3.5.1.30",
   "title": "",
   "body": "   ; solve for         "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-5",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-7",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-5",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-7",
   "type": "Exercise",
-  "number": "3.5.1.5",
+  "number": "3.5.1.31",
   "title": "",
   "body": "   ; solve for         "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-6",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-8",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-6",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-8",
   "type": "Exercise",
-  "number": "3.5.1.6",
+  "number": "3.5.1.32",
   "title": "",
   "body": "   ; solve for         "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-7",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-9",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-7",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-9",
   "type": "Exercise",
-  "number": "3.5.1.7",
+  "number": "3.5.1.33",
   "title": "",
   "body": "   ; solve for         "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-8",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-10",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-8",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-10",
   "type": "Exercise",
-  "number": "3.5.1.8",
+  "number": "3.5.1.34",
   "title": "",
   "body": "   ; solve for         "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-9",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-11",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-9",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-11",
   "type": "Exercise",
-  "number": "3.5.1.9",
+  "number": "3.5.1.35",
   "title": "",
   "body": "   ; solve for         "
 },
 {
-  "id": "SolvingEquationsReviewQuestions-2-9-10",
+  "id": "SolvingEquationsReviewQuestions-2-2-4-12",
   "level": "2",
-  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-9-10",
+  "url": "SolvingEquationsReviewQuestions.html#SolvingEquationsReviewQuestions-2-2-4-12",
   "type": "Exercise",
-  "number": "3.5.1.10",
+  "number": "3.5.1.36",
   "title": "",
   "body": "   ; solve for z    , for .   "
 },
@@ -9763,7 +9763,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "4.1",
   "title": "Functions",
-  "body": " Functions   One of the biggest uses of algebra (and mathematics in general) is describing and modeling the relationship between two related quantities. For example, we might want to:   find the amount of grass seed we need to cover an athletic field based on its size, or    calculate the equivalent temperature in Fahrenheit for a temperature in Celsius, or    price a vacation package based on the number of nights we want to stay, or    estimate when we will arrive at our destination from how many miles we have left to travel, or    determine the grade needed on a final exam to achieve a desired final course grade     and we could easily come up with many, many more examples. In this chapter, we'll develop techniques that will be useful in handling these sorts of situations.  Even though these examples deal with unrelated things, they all have something in common. Each involves a relationship between two quantities, and in each we have in mind that we will know the value (or values) we want to consider for one of the quantities (the Celsius temperature, the field size, the number of nights, the distance left to travel, or the desired grade), and we will want to find the value(s) of the other quantity as a result. You might have several athletic fields to seed, and need to figure out how much grass seed you need to take to each one to complete the job. Or you might be taking a trip to Canada, where temperatures are given in Celsius, and want to have a way to convert them to more familiar Fahrenheit temperatures.  These situations all fit nicely into a general framework called a function. In this chapter, we will introduce functions, and show how they can be used in these and other situations.    Functions  We'll start by defining functions and related terms. This all may seem overwhelming at first, but don't worry – it should make more sense after looking at a few examples.      Function    Function Definition    A function is a rule which processes information by assigning one and only one output to each input. If the input variable's name is , the output variable is , and the name of the function is , we write which is read as  equals of . (Other letters can be used for any of the quantities involved, but whatever letters are used they follow the same pattern.)  Functions can be represented using a function diagram like this: or using variables:   When a function exists between two quantities, we say that the output variable (or quantity) is a function of the input variable (or quantity).     Perfectly clear? Probably not – that's a lot of terminology to absorb all at once. With practice, though, these terms will become familiar. Let's take a look at a couple of examples to illustrate how it all works.    The amount of grass seed (in pounds) needed to cover an athletic field can be determined based on the area (in square feet). Let represent the amount of grass seed and let represent the area.   State the input variable and quantity.    State the output variable and quantity.    Describe the relationship by stating is a function of using both the variables and the quantities they represent.    Assuming the function's name is , write an equation which relates the variables and the function.         The relationship described here says that we are going to determine the amount of seed based on the area. The question does not say we need to draw a function diagram, but it may be helpful to do this. It seems that we are meant to tell the function the area we need to cover, and then ask the function to then determine how much grass seed we need. So the function diagram would look like this: and from this diagram it is clear that the input quantity is area (in square feet) and the input variable is .    From the diagram we can see that the output quantity is pounds of grass seed, and the output variable is .    The phrasing always follows the patters output is a function of input . So, using quantities, we would say that the amount of grass seed, , is a function of the area,  .    Following the pattern used in the definition, we would write .    A function can be imagined as a kind of computer, programmed to process just the information we want. The function diagrams can help with that. In the example we just saw, the description clearly indicated that we'd need something we could tell the area of the field and then have it figure out and tell us how much grass seed we'd need. Drawing a diagram to reflect this flow of information makes it clear which is the input and which is the output, and then following the definitions everything else just falls into place. With practice, you may not need to draw diagrams or look back at definitions. But until you've reached the point where this is all second nature, it's a good idea to follow the method shown in the example.    The Fahrenheit temperature can be calculated for any temperature in Celsius, . Let the function which calculates this be called .   State the input variable and quantity.    State the output variable and quantity.    Describe the function using  the output is a function of the input  using the variables and the quantities they represent.    Write an equation which relates the variables and the function.       The problem states that we want to determine Fahrenheit for a given Celsius temperature. So we want our function to do this:    The input quantity is degrees Celsius, and the input variable is     The output quantity is degrees Fahrenheit and the output variable is     It's always  output is a function of input  , so we would say the Fahrenheit temperature, , is a function of the Celsius temperature,  .     In this example Celsius is the input and Fahrenheit is the output. Could it be the other way around? Well, with Fahrenheit and Celsius temperatures at least, sure it could. We could figure out Celsius based on Fahrenheit just as well as Fahrenheit based on Celsius. Which is input and which is output is determined by what we are trying to do. The description of this problem made it clear that in this case we want to determine Fahrenheit for a given Celsius temperature, and that's why we set our function up that way. You have to read carefully to determine input and output – be careful!    Functions and Formulas  Now, in what we've done so far, we've been able to determine the setup of the input-output function relationship and describe it in appropriate terminology, but we haven't had enough information to actually find the correct output for any particular input value. To do that, we need to know the details of the function's rule.  The most common way to give a function's rule is with a formula. A simple example will illustrate. Suppose we want to set up a function to find the area of a square based on the length of its side, . This function would take side length as its input, and give area as its output. So we would say that area is a function of side length, or is a function of . If we name the function , we could write .  But we can go further. We know how to calculate the area of a square based on its side length. Using our variables, we can write the formula for the area of a square as or, replacing the output variable with we could write this formula as   We've taken the formula for the area of a square and used it to write a formula for the function which finds the area of a square. For any given input value of , this formula tells you that the output value you want can be found by using that value in the formula .  In other words, once we have this formula for the function, we can find the output for any input by algebraic substitution into a formula. For example, suppose we want to find the area of a square whose length is inches. We would then use in our formula to get:   Not surprisingly the formula tells us the area would be square inches.  Before we move on, notice that we substituted for both in the formula itself and also inside the  . This left us with the expression   on the left side. This will happen whenever we replace the input variable with a specific value. So wherever we might run into the expression   we would understand that to mean the specific output you get from the function with the input  . A shorter way of saying that is  of  . Likewise, we would read   as  of  and would understand that to mean the output you get from the function if you input the value .    The Fahrenheit temperature is a function of the Celsius temperature . The formula for this function is given by . Use this function formula to find the Fahrenheit temperature equivalent to .    We need to use in the formula. We get:   So the Fahrenheit temperature corresponding to would be .  Of course it is nice to know the purpose of a function, but if all we have is a formula we can still calculate outputs for inputs just the same.    Suppose . Find .     is the result of using as an input into this function. So:     Functions Defined Verbally  Formulas are a very handy way to state a function's rule. But having a formula is not required. To have a function, you must have one and only one output for each input. The way you get that input may be specified by a formula, but it can be expressed in other ways. One of these other ways is a verbal description of the rule.    The sales tax rate in Ontario County, NY is . Let be the total price including tax for a purchase of dollars. Find , the price including sales tax for a laptop priced at . Express your answer both as an answer to the question and in function notation.    The sales tax is of which would be . So the total price would be . So, in answer to the question, the price including tax is . In function notation we would write .  Here, we didn't have a formula, but we had enough information to calculate the output, nonetheless. If we wanted to, we could come up with a formula for this function. It is not too hard to see that this function could also be given as . Sometimes, though, we may have a function for which a formula would be utterly impossible.    Suppose is the rule which assigns to each U.S. state its capital. Find .    The function takes states as inputs and gives their capitals as outputs. There is obviously no way we could ever write an algebraic formula to calculate this. But, we can still determine the output for a given input. If you don't happen to know the state capital of Washington, a few moments with an atlas or surfing the web reveals that .  The state capital example reveals something else about functions: they don't necessarily have to involve numbers or quantities. Other pieces of information, such as states or their capitals, can be used as the inputs and outputs for a function. In mathematics, we are usually most interested in functions with numerical inputs and outputs – and most of the functions we'll see in this class will be numeric ones. But non-numeric functions like this are nonetheless perfectly good functions.    Functions Defined by Tables  Sometimes neither a formula nor a verbal description is available to give a function's rule. Functions can also be defined using a table which lists inputs and gives their corresponding outputs. We don't need to know what the rationale (if any) was for assigning any particular input its output we only need to be able to determine what the output is.  One common example of a table-defined function might be US Social Security numbers. Each US citizen has one and only one Social Security number, and so we can look at Social Security numbers as a function of US citizens. There is no way to possibly define any algebraic formula for this function, nor is there any way to verbally describe a rule that would let you figure out someone's Social Security number based on who they are (if you ever did find such a rule, you could make a fortune in identity theft.) The only way to specify that function would be by listing out every citizen and his or her number. This would be impractical to do on paper, but it is not hard to imagine that a computer could contain this information in a massive table. In fact, the Social Security Administration has such a table in their computer systems.  Here is a more modest example of a table-defined function.    Let be the fine in Pennsylvania for speeding in a zone. A highway road sign shows the fine for speeding as a function of how fast you were going.    Speed  Fine         mph        mph        mph        mph       Find , the fine for going mph. Express your result as an answer to the question and also in function notation.    Reading the table we can see that the fine is . In function notation we would write .  A word of warning about table-defined functions. Unless you have extra information about how the function's outputs are determined, you cannot use a table to find outputs for any inputs that are not listed in the table. Table-defined functions are limited to only the inputs listed in the table.  For example, suppose you want to know the fine for going mph. There is no way to tell this from the given table. It seems that for every mph increase in speed the fine goes up , so it might be reasonable to guess the fine would be . But that is only a guess. It could also be that the maximum fine for speeding is , so that might be the fine for a mph speed. Or, maybe the state has an extra fine tacked on for really excessive speeds, making the fine for mph , or , or ? There just is no way of knowing for sure. Based on this table, you cannot determine the fine for a speed. But really you shouldn't be driving that fast anyway.    Domain and Range  We've defined a function to be any rule that takes inputs, processes them according to some rule, and then gives outputs as a result. We haven't said much, though, about what sorts of things we can use as inputs or get as outputs from our functions. For a given function, some things would make sense as inputs, and some things would not. In Example (the state capitals function) it would make sense to use Washington , Nebraska , or Rhode Island as inputs, since these are all states. But it wouldn't make any sense at all to input the Pacific Ocean , the number , or Justin Bieber into that function – none of these are states, and so asking what the state capital of the Pacific Ocean, 8, or the Bieb wouldn't make any sense.  On the other hand, for the function which we used in Example it makes perfect sense to input the number 8, but Washington , Nebraska or Rhode Island don't make any more sense as inputs than an ocean or a teen idol.  Every function has a certain set of things that it can take as inputs, and also a set of things that can show up as outputs. These are called the domain and range respectively. They're important enough to deserve a highlighted definition:      Function  Domain    Function  Range    Domain and Range    The set of all possible inputs for a function is called its domain . The set of all possible outputs for a function is called its range .    For a function like the state capitals function, determining the domain and range is a matter of asking yourself what sorts of things the described function is intended to take as inputs, and what the relevant outputs would be. For the state capitals example, the domain is the set of all U.S. states. More formally we could write this as . The range would be the set of all U.S. state capitals; formally . Note that the letters used in the formal set descriptions don't matter the domain could also have been written or using any other letter. (You should ask your instructor whether or not you are expected to write domains and ranges in formal set-builder notation or can just give a verbal description.)    Let be the rule that tells what day of the week each human being was born on. What are the domain and range of this function?    This function takes as inputs human beings. So the domain would be the set of all human beings, or .  The outputs from this function are days of the week. So the domain would be the set of days of the week, or , or Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday . }  For a numerical function like the domain would be the set of all real numbers, or , since any real number could be substituted into the formula and give a result. The range for this function is a more complicated question. While the outputs from this function will obviously be real numbers, it's not obvious whether every real number actually does end up as an output from this function. In fact, it turns out that there are lots of real numbers that cannot possibly be output from this function. For example, no matter what you input for you will never get out of this function (take our word for that for now, though you'll see how we know this can never happen later in the course.) So, the range is not the set of all real numbers. At this point in the course we are not ready to determine just what the range of this function is, so we will avoid questions about the ranges of functions like this one for now (we'll revisit this question later.)    What is the domain of the function ?    Any real number could be substituted in to this formula and give a result. So the domain is , the set of all real numbers.  Sometimes there are real numbers that cannot be substituted in to a formula to give an output. For example, the function cannot have the number in its domain, because if you substitute zero into the formula you get which is undefined. Any other real number, though, would be fine. So the domain of this function is all nonzero real numbers, or .  At this point in your mathematical career, you know about two impossibilities. You cannot divide by zero, and you cannot take the square root of a negative number. So, if a function's rule asks you to divide by or take the square root of anything involving the input variable, we need to make sure to exclude from its domain any values that would require doing the impossible.    What is the domain of the function ?    The numerator looks intimidating, but it doesn't matter to us. Nothing impossible will happen in the numerator, no matter what value of you input. On the other hand, we must make sure that the denominator is never zero. So, to find the value we need to exclude from the domain, we solve the equation and get . So since would give us a zero denominator, we must exclude it from the domain. So the domain is all real numbers except 3, or .    What is the domain of the function ?    Here we need to make sure that the expression in the square root is not negative, or, in other words, that it is greater than or equal to zero. So we solve and get that . So our domain is all real numbers greater than or equal to , or , or .    Determining Whether or Not a Rule is a Function  Not every rule is a function. When we have a function, we demand that it provide us a clear and unambiguous output for any input we give it. If I input the length of a square's side, I want to know the area. I don't want a list of several different possible areas. If I know the Celsius temperature is and want to convert that to Fahrenheit, I want one and only one answer to that question. I don't want to be told, well, it might be , or it might be , or it might be twenty below.   Our definition of a function requires that for each input we get one and only one output. A function isn't allowed to hedge. Functions have to always give a straight answer! So, a rule that does not do this can't be a function.  How could a rule not meet this requirement? Well, just about any algebraic formula can be used to define a function. We know from experience that the basic mathematical operations always evaluate to the same result. (Six times nine is fifty-four, it was fifty-four yesterday, it will be fifty-four tomorrow, it is fifty-four in New York, it is fifty-four in China, it is always always always always fifty-four.) So we know that is a perfectly good function, because no matter what input we substitute in for , the process of evaluating the result will always give one and only one final answer, and whatever that answer is it will be the same anytime, anywhere.  But not all rules behave this way. Sometimes, though, we try to set up a function and end up with a rule that can give more than one output for a given input. The following examples will illustrate a few cases where this may be a problem.    Let be the rule that tells you the current NHL hockey team for each location that is the named home of a current NHL team. Does this rule define a function?    This rule is set up to process information, taking homes of NHL teams as inputs and giving the teams themselves as outputs:   Now for many locations this works fine. For example: and similarly if we input Boston, Toronto, or Montreal things work out fine; we get the Bruins, the Leafs, and the Canadiens as outputs respectively.  But we run into a problem if we input New York. There are two NHL teams that call New York home: the Islanders and the Rangers. Which is the output? According to our rule, they both are. This is not allowed. This function doesn't give us a single straight answer, and so it is not a function after all!  Now a couple of comments are important here. It does not matter that most of the time this rule would have given only one output. If there is even one single input that gives multiple outputs, the rule is not a function. That doesn't mean that it is meaningless, or that it doesn't describe any real relationship. But it does mean it is not a function. Rules like our NHL example that can give multiple outputs for an input are called multifunctions and are used in some situations (though we won't be using them in this book.) But they are absolutely not functions.  Secondly, sometimes people will mistakenly think a rule is not a function because some inputs don't give any output. If you input San Diego into this rule, for example, you don't get an output, because San Diego does not have a current NHL team. This is not a problem. That only means that San Diego is not in the domain! A rule does not have to give an output for every imaginable input to be a function. The rule only has to give one and only one output for each input in its domain.    Let be the rule that assigns to each current NHL team the team's named home. Is a function?    This rule is set up to take teams as inputs and give homes as outputs:   Now, here we do not have the problem from the previous example. If you input the Sabres you get Buffalo, input the Bruins you get Boston, etc. But if you input the Rangers you get one and only one output: New York. And if you input the Islanders you also get one and only one output: New York. The fact that two distinct inputs give the same output is not a problem! Since no two teams have two named homes, this is a function.  It is important to contrast these last two examples. Remember: a function must give one and only one output for each input. If there is even one input that gives two outputs according to a rule, that rule is not a function. So, this is not OK:   But there is absolutely nothing wrong with two inputs sharing the same output. This is OK:   The key to functions is that they must never give an ambiguous answer. In the first case, is the output the Rangers or the Islanders? Can't tell? Well, that's a problem. In the second case, there's no ambiguity about what the output is for any input. So that's not a problem at all.    Is the following rule a function? Why or why not?     This rule is a bit ridiculous. No matter what you input for , you always get the same output: . However, that makes this a perfectly fine function. There is nothing you could possibly input for that would give you two or more different outputs. There is always one and only one output for any given input. So this rule is a function.  It is important to note that when you are showing that a rule is not a function, all you need to do is give any one input that has two outputs. There is no need to discuss whether or not the example you give is the only one, one of many, or one of infinitely many. Don't get bogged down in extra unnecessary details. To show that a rule is not a function, you only need one input that gives more than one output. Anything more is unnecessary.    Exercises   Function Terminology  Each of the following relationships can be represented by a function. For each relationship   state the input variable and quantity,    state the output variable and quantity,    describe the relationship as a function using the phrasing  the output is a function of the input  using both the variables and the quantities they represent, and    write an equation which relates the variables and the function. You may find it helpful to draw a function diagram.        The price for a shipment of gallons of paint can be determined using a function called .       input , gallons of paint    output , price    price, , is a function of gallons of paint,               The cost to produce litres of solvent can be calculated using the function .      The number of coaches for a youth soccer league is determined based on the number of kids enrolled in the league, . The function used to determine this is called .       input , number of kids    output , number of coaches    number of coaches, , is a function of the number of kids,               The number of hours Jayden needs to work to earn dollars at his job is determined by the function .      The number of barrels of oil needed to produce gallons of gasoline can be calculated using the function .       input , gallons of gasoline    output , barrels of oil    barrels of oil needed, , is a function of gallons of gasoline,               The number of seconds it takes a computer network to transmit terabytes of data is determined by the function .      The function calculates the speed of a rocket (in miles per hour) seconds after it is launched.       input , seconds since launch    output , speed of the rocket    speed, , is a function of time since launch,               The function determines the height of a baseball (in feet) seconds after it is thrown upward.      If you know the number of questions on a multiple choice test, you can figure out the number you need to answer correctly to pass the test using the function .       input , number of questions    output , number you need to answer correctly    number of questions you need to answer correctly, , is a function of the number of questions,               If you know the distance you need to travel on the thruway you can calculate the toll you will have to pay using the function .     In each of the following problems, two variables and the quantities they represent are given, and an equation relating these variables with a function is also given.   state the input variable and quantity,    state the output variable and quantity,    describe the relationship as a function using the phrasing  the output is a function of the input  using both the variables and the quantities they represent, and         is the number of minutes needed to walk to school at a given pace, is the distance to school in miles, and .       input , miles to school    output , minutes need to walk    minutes to walk, , is a function of miles to school,           is the number of weeks required to install miles of fiber optic cable, and .       is the number of months it will take to pay off a credit card with balance paying the minimum payment, and .       input , balance    output , months to pay off    months to pay off, , is a function of balance,           is the total amount paid over the life of a car loan, is the amount borrowed, and .       is the time in seconds that it takes for a race car to accelerate to a speed of miles per hour, and .       input , speed    output , time to accelerate    time to accelerate, , is a function of speed,           is the temperature in degrees Kelvin, is the temperature in degrees Fahrenheit, and .       is the velocity a race car needs to accelerate up to, is the time required to do this, and .       input , velocity    output , time to accelerate    time to accelerate, , is a function of velocity,           is the temperature in degrees Fahrenheit, is the temperature in degrees Kelvin, and .       is the amount borrowed on a car loan, is the total amount of interest on the loan, and .       input , amount borrowed    output , amount of interest    amount of interest, , is a function of amount borrowed,           is the balance on a credit card, is the number of months it will take to pay it off making the minimum monthly payment, and .       Functions and Formulas     The annual property tax on residential property in the Town of Townsville is calculated using the function , where is the property's assessed value. Use this function to determine the annual property tax on a home assessed at .           The annual property tax on residential property in the Village of Villageport is calculated using the function where is the property's assessed value. Use this function to determine the annual property tax on a home assessed at .      The height in feet of a ball thrown upward with an initial upward velocity of 75 feet per second can be calculated using the function , where is the number of seconds since the ball was thrown. Use this function to find the ball's height seconds after being thrown.     feet      The height of a ball thrown upward with an initial velocity of 18 meters per second can be calculated using the function , where is the number of seconds since the ball was thrown. Use this function to find the ball's height seconds after being thrown (round to one decimal place).      If , find .           If , find .      If , find .           If , find .      If , find .           If , find .      If , find .           If , find .       Functions Defined Verbally     Let be the rule that rounds each real number to the nearest whole integer. Find (a) , (b) , and (c) .                           Let be the rule that rounds each real number to one decimal place. Find (a) , (b) , and (c) .      Let be the rule that assigns to each English word the first letter in the word. Find (a) , (b) , and (c) .                           Let be the rule that assigns to each English word the last letter in the word. Find (a) , (b) , and (c) .       Function Defined by Tables  Answer the following questions based on the table below, which gives the price of each lunch special as a function of the entree ordered. Assume the function's name is .       Lunch Special    Price (includes soup, eggroll, or can of soda)          Beef with broccoli           Kung pao chicken           Shrimp with lobster sauce           Szechuan tofu             Find , the price of the Szechuan tofu lunch special. Express your answer both in ordinary English and in function notation.     ; the price of the Szechuan tofulunch special is       Find , the price of the Kung pao chicken lunch special. Express your answer both in ordinary English and in function notation.     Answer the following questions based on the table below, which gives the weight in pounds at which a year old man is considered obese according to USDA diet guidelines as a function of his height in inches. Assume the function's name is .    Height (inches)  Weight (pounds)                                           Find , the weight at which a inch tall man would be considered obese. Express your answer both in ordinary English and in function notation.     ; a inch tall man would be considered obese at a weight of pounds      Find , the weight at which a inch tall man would be considered obese. Express your answer both in ordinary English and in function notation.       Domain and Range     Let be the function that assigns to each living human being their legal date of birth (month and day). What is the domain of ? What is the range of ?    Domain is all living human beings; range is all possible dates (month and day)      Let be the rule that assigns to each vehicle registered in the state of New York its license plate number. What is the domain of ? What is the range of ?      Let be the rule that gives the rank of each current member of the U.S. Army. What is the domain of ? What is the range of ?    Domain is all current members of the US Army; range is all possible ranks      Let be the rule that gives the wedding date (month and day) of each legally married American married couple. What is the domain of ? What is the range of ?      What is the domain of ?    Domain is all real numbers or       What is the domain of ?      What is the domain of ?    Domain is all real numbers except , or       What is the domain of ?      What is the domain of ?    Domain is all real numbers except 0, or       What is the domain of ?      What is the domain of ?    Domain is all real numbers greater than or equal to 3, or      , or ]     What is the domain of ?      What is the domain of ?    Domain is all real numbers except , or       What is the domain of ?       Determining Whether or Not a Rule is a Function  Each of the following exercises describes a rule which could be used to process information. Determine whether or not the given rule is a function. Clearly justify your answer.     Let be the rule that names the biological father of each living human being.    Yes this is a function. Each input (living human being) has one and only one biological father.      Let be the rule that gives the legal spouse of every legally married American.      Let be the rule that assigns to each biological father his child.    No, this is not a function. There are some inputs (biological fathers) who have more than one child.      Let be the rule that assigns to each person who has ever gotten married the person they married.      Let be the rule that determines the current selling price for each item in stock at the Macedon, NY Walmart store.    Yes, this is a function. Each item has one and only one price (when the cashier rings it up there is only one price that comes up.)      Let be the rule that determines the current selling price for each item in stock at a dollar store.      Let be the rule that gives each student who completes this course his or her final course grade.    Yes, this is a function. Each input (student) gets only one final grade.      Let be the rule that gives each student enrolled at this college his or her current grade point average.      Let be the rule that assigns to each dog owner his or her dog.    No, this is not a function. Some inputs (dog owners) have more than one output (dogs they own.)      Let be the rule that assigns to each owned dog its owner.           Yes, this is a function. If you input any real number and evaluate the result, you get one and only one answer.                  Yes, this is a function. If you input any real number except , you get one and only one answer. ( is not a problem because it is excluded from the domain, and even if you ignored this fact and input you would give you no output, not more than one)                  Yes, this is a function. No matter what you use as input, you get only one output (the output is always zero.)              Grab Bag     Suppose . Calculate:                                            The cost of roaming data on a cellular plan is a function of the amount of data downloaded. The cost is per megabyte. Use this function to determine how much it would cost to download megabytes on this plan.      Let be the cost of roaming data on a cellular plan, let be the amount of data downloaded (in megabytes) and suppose .   State the input variable and quantity,    state the output variable and quantity, and    describe the relationship using both the variables and the quantities they represent using the phrasing the output is a function of the input .           , The amount of data     , the cost    The cost of roaming data, , is a function of the amount of data downloaded, .         What is the domain of ?      For the table given below:    Is a function of ? Justify your answer.    Is a function of ? Justify your answer.           is a function of , Each input ( ) has only one output value ( ).     is not a function of . The input corresponds to two different outputs ( and )         Give an example of a rule that does not define a function. Explain why the rule fails to define a function.      Does the rule define a function? Why or why not.    Yes, is a function. Each input gives one and only one output. ( is excluded from the domain.)      Suppose . Calculate:                       The rated range of an electric vehicle is a function of the storage capacity of its battery. Suppose an electric car is expected to travel miles per kilowatt hour. Use this function to determine its range if it has a kwh battery.     miles      Suppose is the range (in miles) of an electric vehicle, let be the storage capacity of its battery in kilowatt hours, and suppose .   State the input variable and quantity,    state the output variable and quantity, and    describe the relationship using both the variables and the quantities they represent using the phrasing the output is a function of the input .         What is the domain of ?    All real numbers except , or       For the table given below:    Is agent a function of listing? Justify your answer.    Is listing a function of agent? Justify your answer.         Fill in the table below so that is a function of and is also a function of .     There are many possible correct answers. As long as no value appears more than once in either the or row, it works.      Fill in the table below so that is a function of but is not a function of .       Fill in the table below so that is not a function of but is a function of .     There are many possible correct answers. As long as no value appears more than once in the row but at least one value does appear more than once in the row, it works.      Fill in the table below so that is not a function of and is also not a function of .       Suppose is the function which gives the number of electoral votes that each state gets in the Electoral College. Determine , and . (NOTE: Unless you happen to have this information memorized for some reason, look it up in a reference book or on the internet.)                           What is the domain of the function       The mass in kilograms of an object can be determined based on its weight in pounds, using a function called .   State the input variable and quantity,    state the output variable and quantity, and    describe the relationship using both the variables and the quantities they represent using the phrasing the output is a function of the input .    Write an equation which relates the variables and the function.          input , weight in pounds    output , mass in kilograms    mass, is a function of weight               Suppose is defined to be a function which takes as inputs the last name of each student in a college's freshman class and gives as an output that student's academic advisor. Does mean (a) that Smith is Jones' academic advisor or (b) that Jones is Smith's academic advisor?      Suppose is a function that gives the first name of each student in a class as a function of that student's last name.   Since is a function, which of the following must be true: that no two students share the same last name, that no two students share the same first name, or that no two students share either the same first name or last name? Justify your answer.    Rewrite each of the following function equations as a student's name (such as Mary Jones ): , , and .       None of the three restrictions is necessary. For the rule to be a function, every last name that occurs must correspond to exactly one first name. Two students may share both names.  George James, Huang Li, Cooper Bradley.      Suppose . Find    ,     and     .         If find two different input values which give the same output value. Does the fact that you can do this mean is not a function?    There are many possible answers. Take any positive number and the corresponding negative number. and for example, since and . This is not a problem, since it is fine for two different inputs to give the same output.       "
+  "body": " Functions   One of the biggest uses of algebra (and mathematics in general) is describing and modeling the relationship between two related quantities. For example, we might want to:   find the amount of grass seed we need to cover an athletic field based on its size, or    calculate the equivalent temperature in Fahrenheit for a temperature in Celsius, or    price a vacation package based on the number of nights we want to stay, or    estimate when we will arrive at our destination from how many miles we have left to travel, or    determine the grade needed on a final exam to achieve a desired final course grade     and we could easily come up with many, many more examples. In this chapter, we'll develop techniques that will be useful in handling these sorts of situations.  Even though these examples deal with unrelated things, they all have something in common. Each involves a relationship between two quantities, and in each we have in mind that we will know the value (or values) we want to consider for one of the quantities (the Celsius temperature, the field size, the number of nights, the distance left to travel, or the desired grade), and we will want to find the value(s) of the other quantity as a result. You might have several athletic fields to seed, and need to figure out how much grass seed you need to take to each one to complete the job. Or you might be taking a trip to Canada, where temperatures are given in Celsius, and want to have a way to convert them to more familiar Fahrenheit temperatures.  These situations all fit nicely into a general framework called a function. In this chapter, we will introduce functions, and show how they can be used in these and other situations.    Functions  We'll start by defining functions and related terms. This all may seem overwhelming at first, but don't worry – it should make more sense after looking at a few examples.      Function    Function Definition    A function is a rule which processes information by assigning one and only one output to each input. If the input variable's name is , the output variable is , and the name of the function is , we write which is read as  equals of . (Other letters can be used for any of the quantities involved, but whatever letters are used they follow the same pattern.)  Functions can be represented using a function diagram like this: or using variables:   When a function exists between two quantities, we say that the output variable (or quantity) is a function of the input variable (or quantity).     Perfectly clear? Probably not – that's a lot of terminology to absorb all at once. With practice, though, these terms will become familiar. Let's take a look at a couple of examples to illustrate how it all works.    The amount of grass seed (in pounds) needed to cover an athletic field can be determined based on the area (in square feet). Let represent the amount of grass seed and let represent the area.   State the input variable and quantity.    State the output variable and quantity.    Describe the relationship by stating is a function of using both the variables and the quantities they represent.    Assuming the function's name is , write an equation which relates the variables and the function.         The relationship described here says that we are going to determine the amount of seed based on the area. The question does not say we need to draw a function diagram, but it may be helpful to do this. It seems that we are meant to tell the function the area we need to cover, and then ask the function to then determine how much grass seed we need. So the function diagram would look like this: and from this diagram it is clear that the input quantity is area (in square feet) and the input variable is .    From the diagram we can see that the output quantity is pounds of grass seed, and the output variable is .    The phrasing always follows the patters output is a function of input . So, using quantities, we would say that the amount of grass seed, , is a function of the area,  .    Following the pattern used in the definition, we would write .    A function can be imagined as a kind of computer, programmed to process just the information we want. The function diagrams can help with that. In the example we just saw, the description clearly indicated that we'd need something we could tell the area of the field and then have it figure out and tell us how much grass seed we'd need. Drawing a diagram to reflect this flow of information makes it clear which is the input and which is the output, and then following the definitions everything else just falls into place. With practice, you may not need to draw diagrams or look back at definitions. But until you've reached the point where this is all second nature, it's a good idea to follow the method shown in the example.    The Fahrenheit temperature can be calculated for any temperature in Celsius, . Let the function which calculates this be called .   State the input variable and quantity.    State the output variable and quantity.    Describe the function using  the output is a function of the input  using the variables and the quantities they represent.    Write an equation which relates the variables and the function.       The problem states that we want to determine Fahrenheit for a given Celsius temperature. So we want our function to do this:    The input quantity is degrees Celsius, and the input variable is     The output quantity is degrees Fahrenheit and the output variable is     It's always  output is a function of input  , so we would say the Fahrenheit temperature, , is a function of the Celsius temperature,  .     In this example Celsius is the input and Fahrenheit is the output. Could it be the other way around? Well, with Fahrenheit and Celsius temperatures at least, sure it could. We could figure out Celsius based on Fahrenheit just as well as Fahrenheit based on Celsius. Which is input and which is output is determined by what we are trying to do. The description of this problem made it clear that in this case we want to determine Fahrenheit for a given Celsius temperature, and that's why we set our function up that way. You have to read carefully to determine input and output – be careful!    Functions and Formulas  Now, in what we've done so far, we've been able to determine the setup of the input-output function relationship and describe it in appropriate terminology, but we haven't had enough information to actually find the correct output for any particular input value. To do that, we need to know the details of the function's rule.  The most common way to give a function's rule is with a formula. A simple example will illustrate. Suppose we want to set up a function to find the area of a square based on the length of its side, . This function would take side length as its input, and give area as its output. So we would say that area is a function of side length, or is a function of . If we name the function , we could write .  But we can go further. We know how to calculate the area of a square based on its side length. Using our variables, we can write the formula for the area of a square as or, replacing the output variable with we could write this formula as   We've taken the formula for the area of a square and used it to write a formula for the function which finds the area of a square. For any given input value of , this formula tells you that the output value you want can be found by using that value in the formula .  In other words, once we have this formula for the function, we can find the output for any input by algebraic substitution into a formula. For example, suppose we want to find the area of a square whose length is inches. We would then use in our formula to get:   Not surprisingly the formula tells us the area would be square inches.  Before we move on, notice that we substituted for both in the formula itself and also inside the  . This left us with the expression   on the left side. This will happen whenever we replace the input variable with a specific value. So wherever we might run into the expression   we would understand that to mean the specific output you get from the function with the input  . A shorter way of saying that is  of  . Likewise, we would read   as  of  and would understand that to mean the output you get from the function if you input the value .    The Fahrenheit temperature is a function of the Celsius temperature . The formula for this function is given by . Use this function formula to find the Fahrenheit temperature equivalent to .    We need to use in the formula. We get:   So the Fahrenheit temperature corresponding to would be .  Of course it is nice to know the purpose of a function, but if all we have is a formula we can still calculate outputs for inputs just the same.    Suppose . Find .     is the result of using as an input into this function. So:     Functions Defined Verbally  Formulas are a very handy way to state a function's rule. But having a formula is not required. To have a function, you must have one and only one output for each input. The way you get that input may be specified by a formula, but it can be expressed in other ways. One of these other ways is a verbal description of the rule.    The sales tax rate in Ontario County, NY is . Let be the total price including tax for a purchase of dollars. Find , the price including sales tax for a laptop priced at . Express your answer both as an answer to the question and in function notation.    The sales tax is of which would be . So the total price would be . So, in answer to the question, the price including tax is . In function notation we would write .  Here, we didn't have a formula, but we had enough information to calculate the output, nonetheless. If we wanted to, we could come up with a formula for this function. It is not too hard to see that this function could also be given as . Sometimes, though, we may have a function for which a formula would be utterly impossible.    Suppose is the rule which assigns to each U.S. state its capital. Find .    The function takes states as inputs and gives their capitals as outputs. There is obviously no way we could ever write an algebraic formula to calculate this. But, we can still determine the output for a given input. If you don't happen to know the state capital of Washington, a few moments with an atlas or surfing the web reveals that .  The state capital example reveals something else about functions: they don't necessarily have to involve numbers or quantities. Other pieces of information, such as states or their capitals, can be used as the inputs and outputs for a function. In mathematics, we are usually most interested in functions with numerical inputs and outputs – and most of the functions we'll see in this class will be numeric ones. But non-numeric functions like this are nonetheless perfectly good functions.    Functions Defined by Tables  Sometimes neither a formula nor a verbal description is available to give a function's rule. Functions can also be defined using a table which lists inputs and gives their corresponding outputs. We don't need to know what the rationale (if any) was for assigning any particular input its output we only need to be able to determine what the output is.  One common example of a table-defined function might be US Social Security numbers. Each US citizen has one and only one Social Security number, and so we can look at Social Security numbers as a function of US citizens. There is no way to possibly define any algebraic formula for this function, nor is there any way to verbally describe a rule that would let you figure out someone's Social Security number based on who they are (if you ever did find such a rule, you could make a fortune in identity theft.) The only way to specify that function would be by listing out every citizen and his or her number. This would be impractical to do on paper, but it is not hard to imagine that a computer could contain this information in a massive table. In fact, the Social Security Administration has such a table in their computer systems.  Here is a more modest example of a table-defined function.    Let be the fine in Pennsylvania for speeding in a zone. A highway road sign shows the fine for speeding as a function of how fast you were going.    Speed  Fine         mph        mph        mph        mph       Find , the fine for going mph. Express your result as an answer to the question and also in function notation.    Reading the table we can see that the fine is . In function notation we would write .  A word of warning about table-defined functions. Unless you have extra information about how the function's outputs are determined, you cannot use a table to find outputs for any inputs that are not listed in the table. Table-defined functions are limited to only the inputs listed in the table.  For example, suppose you want to know the fine for going mph. There is no way to tell this from the given table. It seems that for every mph increase in speed the fine goes up , so it might be reasonable to guess the fine would be . But that is only a guess. It could also be that the maximum fine for speeding is , so that might be the fine for a mph speed. Or, maybe the state has an extra fine tacked on for really excessive speeds, making the fine for mph , or , or ? There just is no way of knowing for sure. Based on this table, you cannot determine the fine for a speed. But really you shouldn't be driving that fast anyway.    Domain and Range  We've defined a function to be any rule that takes inputs, processes them according to some rule, and then gives outputs as a result. We haven't said much, though, about what sorts of things we can use as inputs or get as outputs from our functions. For a given function, some things would make sense as inputs, and some things would not. In Example (the state capitals function) it would make sense to use Washington , Nebraska , or Rhode Island as inputs, since these are all states. But it wouldn't make any sense at all to input the Pacific Ocean , the number , or Justin Bieber into that function – none of these are states, and so asking what the state capital of the Pacific Ocean, 8, or the Bieb wouldn't make any sense.  On the other hand, for the function which we used in Example it makes perfect sense to input the number 8, but Washington , Nebraska or Rhode Island don't make any more sense as inputs than an ocean or a teen idol.  Every function has a certain set of things that it can take as inputs, and also a set of things that can show up as outputs. These are called the domain and range respectively. They're important enough to deserve a highlighted definition:      Function  Domain    Function  Range    Domain and Range    The set of all possible inputs for a function is called its domain . The set of all possible outputs for a function is called its range .    For a function like the state capitals function, determining the domain and range is a matter of asking yourself what sorts of things the described function is intended to take as inputs, and what the relevant outputs would be. For the state capitals example, the domain is the set of all U.S. states. More formally we could write this as . The range would be the set of all U.S. state capitals; formally . Note that the letters used in the formal set descriptions don't matter the domain could also have been written or using any other letter. (You should ask your instructor whether or not you are expected to write domains and ranges in formal set-builder notation or can just give a verbal description.)    Let be the rule that tells what day of the week each human being was born on. What are the domain and range of this function?    This function takes as inputs human beings. So the domain would be the set of all human beings, or .  The outputs from this function are days of the week. So the domain would be the set of days of the week, or , or Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday . }  For a numerical function like the domain would be the set of all real numbers, or , since any real number could be substituted into the formula and give a result. The range for this function is a more complicated question. While the outputs from this function will obviously be real numbers, it's not obvious whether every real number actually does end up as an output from this function. In fact, it turns out that there are lots of real numbers that cannot possibly be output from this function. For example, no matter what you input for you will never get out of this function (take our word for that for now, though you'll see how we know this can never happen later in the course.) So, the range is not the set of all real numbers. At this point in the course we are not ready to determine just what the range of this function is, so we will avoid questions about the ranges of functions like this one for now (we'll revisit this question later.)    What is the domain of the function ?    Any real number could be substituted in to this formula and give a result. So the domain is , the set of all real numbers.  Sometimes there are real numbers that cannot be substituted in to a formula to give an output. For example, the function cannot have the number in its domain, because if you substitute zero into the formula you get which is undefined. Any other real number, though, would be fine. So the domain of this function is all nonzero real numbers, or .  At this point in your mathematical career, you know about two impossibilities. You cannot divide by zero, and you cannot take the square root of a negative number. So, if a function's rule asks you to divide by or take the square root of anything involving the input variable, we need to make sure to exclude from its domain any values that would require doing the impossible.    What is the domain of the function ?    The numerator looks intimidating, but it doesn't matter to us. Nothing impossible will happen in the numerator, no matter what value of you input. On the other hand, we must make sure that the denominator is never zero. So, to find the value we need to exclude from the domain, we solve the equation and get . So since would give us a zero denominator, we must exclude it from the domain. So the domain is all real numbers except 3, or .    What is the domain of the function ?    Here we need to make sure that the expression in the square root is not negative, or, in other words, that it is greater than or equal to zero. So we solve and get that . So our domain is all real numbers greater than or equal to , or , or .    Determining Whether or Not a Rule is a Function  Not every rule is a function. When we have a function, we demand that it provide us a clear and unambiguous output for any input we give it. If I input the length of a square's side, I want to know the area. I don't want a list of several different possible areas. If I know the Celsius temperature is and want to convert that to Fahrenheit, I want one and only one answer to that question. I don't want to be told, well, it might be , or it might be , or it might be twenty below.   Our definition of a function requires that for each input we get one and only one output. A function isn't allowed to hedge. Functions have to always give a straight answer! So, a rule that does not do this can't be a function.  How could a rule not meet this requirement? Well, just about any algebraic formula can be used to define a function. We know from experience that the basic mathematical operations always evaluate to the same result. (Six times nine is fifty-four, it was fifty-four yesterday, it will be fifty-four tomorrow, it is fifty-four in New York, it is fifty-four in China, it is always always always always fifty-four.) So we know that is a perfectly good function, because no matter what input we substitute in for , the process of evaluating the result will always give one and only one final answer, and whatever that answer is it will be the same anytime, anywhere.  But not all rules behave this way. Sometimes, though, we try to set up a function and end up with a rule that can give more than one output for a given input. The following examples will illustrate a few cases where this may be a problem.    Let be the rule that tells you the current NHL hockey team for each location that is the named home of a current NHL team. Does this rule define a function?    This rule is set up to process information, taking homes of NHL teams as inputs and giving the teams themselves as outputs:   Now for many locations this works fine. For example: and similarly if we input Boston, Toronto, or Montreal things work out fine; we get the Bruins, the Leafs, and the Canadiens as outputs respectively.  But we run into a problem if we input New York. There are two NHL teams that call New York home: the Islanders and the Rangers. Which is the output? According to our rule, they both are. This is not allowed. This function doesn't give us a single straight answer, and so it is not a function after all!  Now a couple of comments are important here. It does not matter that most of the time this rule would have given only one output. If there is even one single input that gives multiple outputs, the rule is not a function. That doesn't mean that it is meaningless, or that it doesn't describe any real relationship. But it does mean it is not a function. Rules like our NHL example that can give multiple outputs for an input are called multifunctions and are used in some situations (though we won't be using them in this book.) But they are absolutely not functions.  Secondly, sometimes people will mistakenly think a rule is not a function because some inputs don't give any output. If you input San Diego into this rule, for example, you don't get an output, because San Diego does not have a current NHL team. This is not a problem. That only means that San Diego is not in the domain! A rule does not have to give an output for every imaginable input to be a function. The rule only has to give one and only one output for each input in its domain.    Let be the rule that assigns to each current NHL team the team's named home. Is a function?    This rule is set up to take teams as inputs and give homes as outputs:   Now, here we do not have the problem from the previous example. If you input the Sabres you get Buffalo, input the Bruins you get Boston, etc. But if you input the Rangers you get one and only one output: New York. And if you input the Islanders you also get one and only one output: New York. The fact that two distinct inputs give the same output is not a problem! Since no two teams have two named homes, this is a function.  It is important to contrast these last two examples. Remember: a function must give one and only one output for each input. If there is even one input that gives two outputs according to a rule, that rule is not a function. So, this is not OK:   But there is absolutely nothing wrong with two inputs sharing the same output. This is OK:   The key to functions is that they must never give an ambiguous answer. In the first case, is the output the Rangers or the Islanders? Can't tell? Well, that's a problem. In the second case, there's no ambiguity about what the output is for any input. So that's not a problem at all.    Is the following rule a function? Why or why not?     This rule is a bit ridiculous. No matter what you input for , you always get the same output: . However, that makes this a perfectly fine function. There is nothing you could possibly input for that would give you two or more different outputs. There is always one and only one output for any given input. So this rule is a function.  It is important to note that when you are showing that a rule is not a function, all you need to do is give any one input that has two outputs. There is no need to discuss whether or not the example you give is the only one, one of many, or one of infinitely many. Don't get bogged down in extra unnecessary details. To show that a rule is not a function, you only need one input that gives more than one output. Anything more is unnecessary.    Exercises   Function Terminology    Writing functions from descriptions   Each of the following relationships can be represented by a function. For each relationship   state the input variable and quantity,    state the output variable and quantity,    describe the relationship as a function using the phrasing  the output is a function of the input  using both the variables and the quantities they represent, and    write an equation which relates the variables and the function. You may find it helpful to draw a function diagram.        The price for a shipment of gallons of paint can be determined using a function called .       input , gallons of paint    output , price    price, , is a function of gallons of paint,               The cost to produce litres of solvent can be calculated using the function .      The number of coaches for a youth soccer league is determined based on the number of kids enrolled in the league, . The function used to determine this is called .       input , number of kids    output , number of coaches    number of coaches, , is a function of the number of kids,               The number of hours Jayden needs to work to earn dollars at his job is determined by the function .      The number of barrels of oil needed to produce gallons of gasoline can be calculated using the function .       input , gallons of gasoline    output , barrels of oil    barrels of oil needed, , is a function of gallons of gasoline,               The number of seconds it takes a computer network to transmit terabytes of data is determined by the function .      The function calculates the speed of a rocket (in miles per hour) seconds after it is launched.       input , seconds since launch    output , speed of the rocket    speed, , is a function of time since launch,               The function determines the height of a baseball (in feet) seconds after it is thrown upward.      If you know the number of questions on a multiple choice test, you can figure out the number you need to answer correctly to pass the test using the function .       input , number of questions    output , number you need to answer correctly    number of questions you need to answer correctly, , is a function of the number of questions,               If you know the distance you need to travel on the thruway you can calculate the toll you will have to pay using the function .      Identifying inputs and outputs   In each of the following problems, two variables and the quantities they represent are given, and an equation relating these variables with a function is also given.   state the input variable and quantity,    state the output variable and quantity,    describe the relationship as a function using the phrasing  the output is a function of the input  using both the variables and the quantities they represent, and         is the number of minutes needed to walk to school at a given pace, is the distance to school in miles, and .       input , miles to school    output , minutes need to walk    minutes to walk, , is a function of miles to school,           is the number of weeks required to install miles of fiber optic cable, and .       is the number of months it will take to pay off a credit card with balance paying the minimum payment, and .       input , balance    output , months to pay off    months to pay off, , is a function of balance,           is the total amount paid over the life of a car loan, is the amount borrowed, and .       is the time in seconds that it takes for a race car to accelerate to a speed of miles per hour, and .       input , speed    output , time to accelerate    time to accelerate, , is a function of speed,           is the temperature in degrees Kelvin, is the temperature in degrees Fahrenheit, and .       is the velocity a race car needs to accelerate up to, is the time required to do this, and .       input , velocity    output , time to accelerate    time to accelerate, , is a function of velocity,           is the temperature in degrees Fahrenheit, is the temperature in degrees Kelvin, and .       is the amount borrowed on a car loan, is the total amount of interest on the loan, and .       input , amount borrowed    output , amount of interest    amount of interest, , is a function of amount borrowed,           is the balance on a credit card, is the number of months it will take to pay it off making the minimum monthly payment, and .        Functions and Formulas     The annual property tax on residential property in the Town of Townsville is calculated using the function , where is the property's assessed value. Use this function to determine the annual property tax on a home assessed at .           The annual property tax on residential property in the Village of Villageport is calculated using the function where is the property's assessed value. Use this function to determine the annual property tax on a home assessed at .      The height in feet of a ball thrown upward with an initial upward velocity of 75 feet per second can be calculated using the function , where is the number of seconds since the ball was thrown. Use this function to find the ball's height seconds after being thrown.     feet      The height of a ball thrown upward with an initial velocity of 18 meters per second can be calculated using the function , where is the number of seconds since the ball was thrown. Use this function to find the ball's height seconds after being thrown (round to one decimal place).      If , find .           If , find .      If , find .           If , find .      If , find .           If , find .      If , find .           If , find .       Functions Defined Verbally     Let be the rule that rounds each real number to the nearest whole integer. Find (a) , (b) , and (c) .                           Let be the rule that rounds each real number to one decimal place. Find (a) , (b) , and (c) .      Let be the rule that assigns to each English word the first letter in the word. Find (a) , (b) , and (c) .                           Let be the rule that assigns to each English word the last letter in the word. Find (a) , (b) , and (c) .       Function Defined by Tables    Lunch prices   Answer the following questions based on the table below, which gives the price of each lunch special as a function of the entree ordered. Assume the function's name is .       Lunch Special    Price (includes soup, eggroll, or can of soda)          Beef with broccoli           Kung pao chicken           Shrimp with lobster sauce           Szechuan tofu             Find , the price of the Szechuan tofu lunch special. Express your answer both in ordinary English and in function notation.     ; the price of the Szechuan tofu lunch special is       Find , the price of the Kung pao chicken lunch special. Express your answer both in ordinary English and in function notation.      Height and weight   Answer the following questions based on the table below, which gives the weight in pounds at which a year old man is considered obese according to USDA diet guidelines as a function of his height in inches. Assume the function's name is .    Height (inches)  Weight (pounds)                                           Find , the weight at which a inch tall man would be considered obese. Express your answer both in ordinary English and in function notation.     ; a inch tall man would be considered obese at a weight of pounds      Find , the weight at which a inch tall man would be considered obese. Express your answer both in ordinary English and in function notation.        Domain and Range     Let be the function that assigns to each living human being their legal date of birth (month and day). What is the domain of ? What is the range of ?    Domain is all living human beings; range is all possible dates (month and day)      Let be the rule that assigns to each vehicle registered in the state of New York its license plate number. What is the domain of ? What is the range of ?      Let be the rule that gives the rank of each current member of the U.S. Army. What is the domain of ? What is the range of ?    Domain is all current members of the US Army; range is all possible ranks      Let be the rule that gives the wedding date (month and day) of each legally married American married couple. What is the domain of ? What is the range of ?      What is the domain of ?    Domain is all real numbers or       What is the domain of ?      What is the domain of ?    Domain is all real numbers except , or       What is the domain of ?      What is the domain of ?    Domain is all real numbers except 0, or       What is the domain of ?      What is the domain of ?    The domain is , or .      What is the domain of ?      What is the domain of ?    Domain is all real numbers except , or       What is the domain of ?       Determining Whether or Not a Rule is a Function  Each of the following exercises describes a rule which could be used to process information. Determine whether or not the given rule is a function. Clearly justify your answer.     Let be the rule that names the biological father of each living human being.    Yes this is a function. Each input (living human being) has one and only one biological father.      Let be the rule that gives the legal spouse of every legally married American.      Let be the rule that assigns to each biological father his child.    No, this is not a function. There are some inputs (biological fathers) who have more than one child.      Let be the rule that assigns to each person who has ever gotten married the person they married.      Let be the rule that determines the current selling price for each item in stock at the Macedon, NY Walmart store.    Yes, this is a function. Each item has one and only one price (when the cashier rings it up there is only one price that comes up.)      Let be the rule that determines the current selling price for each item in stock at a dollar store.      Let be the rule that gives each student who completes this course his or her final course grade.    Yes, this is a function. Each input (student) gets only one final grade.      Let be the rule that gives each student enrolled at this college his or her current grade point average.      Let be the rule that assigns to each dog owner his or her dog.    No, this is not a function. Some inputs (dog owners) have more than one output (dogs they own.)      Let be the rule that assigns to each owned dog its owner.           Yes, this is a function. If you input any real number and evaluate the result, you get one and only one answer.                  Yes, this is a function. If you input any real number except , you get one and only one answer. ( is not a problem because it is excluded from the domain, and even if you ignored this fact and input you would give you no output, not more than one)                  Yes, this is a function. No matter what you use as input, you get only one output (the output is always zero.)              Grab Bag     Suppose . Calculate:                                            The cost of roaming data on a cellular plan is a function of the amount of data downloaded. The cost is per megabyte. Use this function to determine how much it would cost to download megabytes on this plan.      Let be the cost of roaming data on a cellular plan, let be the amount of data downloaded (in megabytes) and suppose .   State the input variable and quantity,    state the output variable and quantity, and    describe the relationship using both the variables and the quantities they represent using the phrasing the output is a function of the input .           , The amount of data     , the cost    The cost of roaming data, , is a function of the amount of data downloaded, .         What is the domain of ?      For the table given below:    Is a function of ? Justify your answer.    Is a function of ? Justify your answer.           is a function of , Each input ( ) has only one output value ( ).     is not a function of . The input corresponds to two different outputs ( and )         Give an example of a rule that does not define a function. Explain why the rule fails to define a function.      Does the rule define a function? Why or why not.    Yes, is a function. Each input gives one and only one output. ( is excluded from the domain.)      Suppose . Calculate:                       The rated range of an electric vehicle is a function of the storage capacity of its battery. Suppose an electric car is expected to travel miles per kilowatt hour. Use this function to determine its range if it has a kwh battery.     miles      Suppose is the range (in miles) of an electric vehicle, let be the storage capacity of its battery in kilowatt hours, and suppose .   State the input variable and quantity,    state the output variable and quantity, and    describe the relationship using both the variables and the quantities they represent using the phrasing the output is a function of the input .         What is the domain of ?    All real numbers except , or       For the table given below:    Is agent a function of listing? Justify your answer.    Is listing a function of agent? Justify your answer.         Fill in the table below so that is a function of and is also a function of .     There are many possible correct answers. As long as no value appears more than once in either the or row, it works.      Fill in the table below so that is a function of but is not a function of .       Fill in the table below so that is not a function of but is a function of .     There are many possible correct answers. As long as no value appears more than once in the row but at least one value does appear more than once in the row, it works.      Fill in the table below so that is not a function of and is also not a function of .       Suppose is the function which gives the number of electoral votes that each state gets in the Electoral College. Determine , and . (NOTE: Unless you happen to have this information memorized for some reason, look it up in a reference book or on the internet.)                           What is the domain of the function       The mass in kilograms of an object can be determined based on its weight in pounds, using a function called .   State the input variable and quantity,    state the output variable and quantity, and    describe the relationship using both the variables and the quantities they represent using the phrasing the output is a function of the input .    Write an equation which relates the variables and the function.          input , weight in pounds    output , mass in kilograms    mass, is a function of weight               Suppose is defined to be a function which takes as inputs the last name of each student in a college's freshman class and gives as an output that student's academic advisor. Does mean (a) that Smith is Jones' academic advisor or (b) that Jones is Smith's academic advisor?      Suppose is a function that gives the first name of each student in a class as a function of that student's last name.   Since is a function, which of the following must be true: that no two students share the same last name, that no two students share the same first name, or that no two students share either the same first name or last name? Justify your answer.    Rewrite each of the following function equations as a student's name (such as Mary Jones ): , , and .       None of the three restrictions is necessary. For the rule to be a function, every last name that occurs must correspond to exactly one first name. Two students may share both names.  George James, Huang Li, Cooper Bradley.      Suppose . Find    ,     and     .         If find two different input values which give the same output value. Does the fact that you can do this mean is not a function?    There are many possible answers. Take any positive number and the corresponding negative number. and for example, since and . This is not a problem, since it is fine for two different inputs to give the same output.       "
 },
 {
   "id": "Functions-3-3",
@@ -9910,182 +9910,182 @@ var ptx_lunr_docs = [
   "body": "  Is the following rule a function? Why or why not?    "
 },
 {
-  "id": "Functions-9-2-3-1",
+  "id": "Functions-9-2-2-1-3",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-1",
+  "url": "Functions.html#Functions-9-2-2-1-3",
   "type": "Exercise",
   "number": "4.1.7.1.1",
   "title": "",
   "body": "  The price for a shipment of gallons of paint can be determined using a function called .       input , gallons of paint    output , price    price, , is a function of gallons of paint,            "
 },
 {
-  "id": "Functions-9-2-3-2",
+  "id": "Functions-9-2-2-1-4",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-2",
+  "url": "Functions.html#Functions-9-2-2-1-4",
   "type": "Exercise",
   "number": "4.1.7.1.2",
   "title": "",
   "body": "  The cost to produce litres of solvent can be calculated using the function .   "
 },
 {
-  "id": "Functions-9-2-3-3",
+  "id": "Functions-9-2-2-1-5",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-3",
+  "url": "Functions.html#Functions-9-2-2-1-5",
   "type": "Exercise",
   "number": "4.1.7.1.3",
   "title": "",
   "body": "  The number of coaches for a youth soccer league is determined based on the number of kids enrolled in the league, . The function used to determine this is called .       input , number of kids    output , number of coaches    number of coaches, , is a function of the number of kids,            "
 },
 {
-  "id": "Functions-9-2-3-4",
+  "id": "Functions-9-2-2-1-6",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-4",
+  "url": "Functions.html#Functions-9-2-2-1-6",
   "type": "Exercise",
   "number": "4.1.7.1.4",
   "title": "",
   "body": "  The number of hours Jayden needs to work to earn dollars at his job is determined by the function .   "
 },
 {
-  "id": "Functions-9-2-3-5",
+  "id": "Functions-9-2-2-1-7",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-5",
+  "url": "Functions.html#Functions-9-2-2-1-7",
   "type": "Exercise",
   "number": "4.1.7.1.5",
   "title": "",
   "body": "  The number of barrels of oil needed to produce gallons of gasoline can be calculated using the function .       input , gallons of gasoline    output , barrels of oil    barrels of oil needed, , is a function of gallons of gasoline,            "
 },
 {
-  "id": "Functions-9-2-3-6",
+  "id": "Functions-9-2-2-1-8",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-6",
+  "url": "Functions.html#Functions-9-2-2-1-8",
   "type": "Exercise",
   "number": "4.1.7.1.6",
   "title": "",
   "body": "  The number of seconds it takes a computer network to transmit terabytes of data is determined by the function .   "
 },
 {
-  "id": "Functions-9-2-3-7",
+  "id": "Functions-9-2-2-1-9",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-7",
+  "url": "Functions.html#Functions-9-2-2-1-9",
   "type": "Exercise",
   "number": "4.1.7.1.7",
   "title": "",
   "body": "  The function calculates the speed of a rocket (in miles per hour) seconds after it is launched.       input , seconds since launch    output , speed of the rocket    speed, , is a function of time since launch,            "
 },
 {
-  "id": "Functions-9-2-3-8",
+  "id": "Functions-9-2-2-1-10",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-8",
+  "url": "Functions.html#Functions-9-2-2-1-10",
   "type": "Exercise",
   "number": "4.1.7.1.8",
   "title": "",
   "body": "  The function determines the height of a baseball (in feet) seconds after it is thrown upward.   "
 },
 {
-  "id": "Functions-9-2-3-9",
+  "id": "Functions-9-2-2-1-11",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-9",
+  "url": "Functions.html#Functions-9-2-2-1-11",
   "type": "Exercise",
   "number": "4.1.7.1.9",
   "title": "",
   "body": "  If you know the number of questions on a multiple choice test, you can figure out the number you need to answer correctly to pass the test using the function .       input , number of questions    output , number you need to answer correctly    number of questions you need to answer correctly, , is a function of the number of questions,            "
 },
 {
-  "id": "Functions-9-2-3-10",
+  "id": "Functions-9-2-2-1-12",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-3-10",
+  "url": "Functions.html#Functions-9-2-2-1-12",
   "type": "Exercise",
   "number": "4.1.7.1.10",
   "title": "",
   "body": "  If you know the distance you need to travel on the thruway you can calculate the toll you will have to pay using the function .   "
 },
 {
-  "id": "Functions-9-2-5-1",
+  "id": "Functions-9-2-2-2-3",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-1",
+  "url": "Functions.html#Functions-9-2-2-2-3",
   "type": "Exercise",
-  "number": "4.1.7.1.1",
+  "number": "4.1.7.1.11",
   "title": "",
   "body": "   is the number of minutes needed to walk to school at a given pace, is the distance to school in miles, and .       input , miles to school    output , minutes need to walk    minutes to walk, , is a function of miles to school,       "
 },
 {
-  "id": "Functions-9-2-5-2",
+  "id": "Functions-9-2-2-2-4",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-2",
+  "url": "Functions.html#Functions-9-2-2-2-4",
   "type": "Exercise",
-  "number": "4.1.7.1.2",
+  "number": "4.1.7.1.12",
   "title": "",
   "body": "   is the number of weeks required to install miles of fiber optic cable, and .   "
 },
 {
-  "id": "Functions-9-2-5-3",
+  "id": "Functions-9-2-2-2-5",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-3",
+  "url": "Functions.html#Functions-9-2-2-2-5",
   "type": "Exercise",
-  "number": "4.1.7.1.3",
+  "number": "4.1.7.1.13",
   "title": "",
   "body": "   is the number of months it will take to pay off a credit card with balance paying the minimum payment, and .       input , balance    output , months to pay off    months to pay off, , is a function of balance,       "
 },
 {
-  "id": "Functions-9-2-5-4",
+  "id": "Functions-9-2-2-2-6",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-4",
+  "url": "Functions.html#Functions-9-2-2-2-6",
   "type": "Exercise",
-  "number": "4.1.7.1.4",
+  "number": "4.1.7.1.14",
   "title": "",
   "body": "   is the total amount paid over the life of a car loan, is the amount borrowed, and .   "
 },
 {
-  "id": "Functions-9-2-5-5",
+  "id": "Functions-9-2-2-2-7",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-5",
+  "url": "Functions.html#Functions-9-2-2-2-7",
   "type": "Exercise",
-  "number": "4.1.7.1.5",
+  "number": "4.1.7.1.15",
   "title": "",
   "body": "   is the time in seconds that it takes for a race car to accelerate to a speed of miles per hour, and .       input , speed    output , time to accelerate    time to accelerate, , is a function of speed,       "
 },
 {
-  "id": "Functions-9-2-5-6",
+  "id": "Functions-9-2-2-2-8",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-6",
+  "url": "Functions.html#Functions-9-2-2-2-8",
   "type": "Exercise",
-  "number": "4.1.7.1.6",
+  "number": "4.1.7.1.16",
   "title": "",
   "body": "   is the temperature in degrees Kelvin, is the temperature in degrees Fahrenheit, and .   "
 },
 {
-  "id": "Functions-9-2-5-7",
+  "id": "Functions-9-2-2-2-9",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-7",
+  "url": "Functions.html#Functions-9-2-2-2-9",
   "type": "Exercise",
-  "number": "4.1.7.1.7",
+  "number": "4.1.7.1.17",
   "title": "",
   "body": "   is the velocity a race car needs to accelerate up to, is the time required to do this, and .       input , velocity    output , time to accelerate    time to accelerate, , is a function of velocity,       "
 },
 {
-  "id": "Functions-9-2-5-8",
+  "id": "Functions-9-2-2-2-10",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-8",
+  "url": "Functions.html#Functions-9-2-2-2-10",
   "type": "Exercise",
-  "number": "4.1.7.1.8",
+  "number": "4.1.7.1.18",
   "title": "",
   "body": "   is the temperature in degrees Fahrenheit, is the temperature in degrees Kelvin, and .   "
 },
 {
-  "id": "Functions-9-2-5-9",
+  "id": "Functions-9-2-2-2-11",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-9",
+  "url": "Functions.html#Functions-9-2-2-2-11",
   "type": "Exercise",
-  "number": "4.1.7.1.9",
+  "number": "4.1.7.1.19",
   "title": "",
   "body": "   is the amount borrowed on a car loan, is the total amount of interest on the loan, and .       input , amount borrowed    output , amount of interest    amount of interest, , is a function of amount borrowed,       "
 },
 {
-  "id": "Functions-9-2-5-10",
+  "id": "Functions-9-2-2-2-12",
   "level": "2",
-  "url": "Functions.html#Functions-9-2-5-10",
+  "url": "Functions.html#Functions-9-2-2-2-12",
   "type": "Exercise",
-  "number": "4.1.7.1.10",
+  "number": "4.1.7.1.20",
   "title": "",
   "body": "   is the balance on a credit card, is the number of months it will take to pay it off making the minimum monthly payment, and .   "
 },
@@ -10234,38 +10234,38 @@ var ptx_lunr_docs = [
   "body": "  Let be the rule that assigns to each English word the last letter in the word. Find (a) , (b) , and (c) .   "
 },
 {
-  "id": "Functions-9-5-4-1",
+  "id": "Functions-9-5-2-1-3",
   "level": "2",
-  "url": "Functions.html#Functions-9-5-4-1",
+  "url": "Functions.html#Functions-9-5-2-1-3",
   "type": "Exercise",
   "number": "4.1.7.4.1",
   "title": "",
-  "body": "  Find , the price of the Szechuan tofu lunch special. Express your answer both in ordinary English and in function notation.     ; the price of the Szechuan tofulunch special is    "
+  "body": "  Find , the price of the Szechuan tofu lunch special. Express your answer both in ordinary English and in function notation.     ; the price of the Szechuan tofu lunch special is    "
 },
 {
-  "id": "Functions-9-5-4-2",
+  "id": "Functions-9-5-2-1-4",
   "level": "2",
-  "url": "Functions.html#Functions-9-5-4-2",
+  "url": "Functions.html#Functions-9-5-2-1-4",
   "type": "Exercise",
   "number": "4.1.7.4.2",
   "title": "",
   "body": "  Find , the price of the Kung pao chicken lunch special. Express your answer both in ordinary English and in function notation.   "
 },
 {
-  "id": "Functions-9-5-7-1",
+  "id": "Functions-9-5-2-2-3",
   "level": "2",
-  "url": "Functions.html#Functions-9-5-7-1",
+  "url": "Functions.html#Functions-9-5-2-2-3",
   "type": "Exercise",
-  "number": "4.1.7.4.1",
+  "number": "4.1.7.4.3",
   "title": "",
   "body": "  Find , the weight at which a inch tall man would be considered obese. Express your answer both in ordinary English and in function notation.     ; a inch tall man would be considered obese at a weight of pounds   "
 },
 {
-  "id": "Functions-9-5-7-2",
+  "id": "Functions-9-5-2-2-4",
   "level": "2",
-  "url": "Functions.html#Functions-9-5-7-2",
+  "url": "Functions.html#Functions-9-5-2-2-4",
   "type": "Exercise",
-  "number": "4.1.7.4.2",
+  "number": "4.1.7.4.4",
   "title": "",
   "body": "  Find , the weight at which a inch tall man would be considered obese. Express your answer both in ordinary English and in function notation.   "
 },
@@ -10366,32 +10366,32 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "4.1.7.5.11",
   "title": "",
-  "body": "  What is the domain of ?    Domain is all real numbers greater than or equal to 3, or    "
+  "body": "  What is the domain of ?    The domain is , or .   "
 },
 {
-  "id": "Functions-9-6-4-1",
+  "id": "Functions-9-6-2-12",
   "level": "2",
-  "url": "Functions.html#Functions-9-6-4-1",
+  "url": "Functions.html#Functions-9-6-2-12",
   "type": "Exercise",
-  "number": "4.1.7.5.1",
+  "number": "4.1.7.5.12",
   "title": "",
   "body": "  What is the domain of ?   "
 },
 {
-  "id": "Functions-9-6-4-2",
+  "id": "Functions-9-6-2-13",
   "level": "2",
-  "url": "Functions.html#Functions-9-6-4-2",
+  "url": "Functions.html#Functions-9-6-2-13",
   "type": "Exercise",
-  "number": "4.1.7.5.2",
+  "number": "4.1.7.5.13",
   "title": "",
   "body": "  What is the domain of ?    Domain is all real numbers except , or    "
 },
 {
-  "id": "Functions-9-6-4-3",
+  "id": "Functions-9-6-2-14",
   "level": "2",
-  "url": "Functions.html#Functions-9-6-4-3",
+  "url": "Functions.html#Functions-9-6-2-14",
   "type": "Exercise",
-  "number": "4.1.7.5.3",
+  "number": "4.1.7.5.14",
   "title": "",
   "body": "  What is the domain of ?   "
 },
@@ -10753,7 +10753,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "4.2",
   "title": "Functions and Graphs",
-  "body": " Functions and Graphs   As we saw in the preceding section, functions can be represented in many different ways. If a rule gives one and only one output for each input, it's a function, whether we specify that rule using a formula, a description, a table, or some other means.  In this section we'll discuss another tool for describing, and working with, functions. You probably already have some experience work working with this tool, but in this section we'll develop the idea of a graph in the framework of functions. If some of this section is old news to you, you'll still want to walk through this carefully, to see how graphs and functions are related to each other. If, on the other hand, you don't have much experience with them, don't panic – we'll build everything from the ground up.    Functions and Coordinates  We've already discussed the use of tables as a way of describing a function. A table is simply an organized list of the inputs for a function together with their outputs. An alternative way of doing this is to use coordinate pairs. A coordinate pair is a way of writing a given input together with its output, written in the form:     For example, suppose we define a function using the following table:                                             We could also define this function with a list of coordinate pairs for each input and output. The table tells us that for the input we get the output . As a coordinate pair, we would write this as . Likewise, we could express the fact that by writing the coordinate pair . And so on. Listing out the remaining inputs and outputs in the same way, we could represent this function as a set of coordinate pairs:   (the curly brackets are used to indicate that this is a set of coordinate pairs).    Rewrite the function given in the table below as a set of coordinate pairs.       4  7  3  9  1               0  0  2  -4  6      Following the pattern of , we would write     Suppose that for a given function . Express this as a coordinate pair.    Following the pattern again, we would write this as the coordinate pair .  You may notice that coordinate pairs look an exactly like interval notation, read as a coordinate pair means the input gives the output  ; but read as an interval means all the real numbers between and not including and themselves. It is really unfortunate that the same notation can be correctly interpreted as two completely different things. Fortunately, though, this is almost never a problem because it is just about always clear from context whether we are talking about a coordinate pair or an interval.  Any function that can be described with a table can be described with coordinate pairs. And so, anything we can do with a function as a table we can do with a function as a set of coordinate pairs.    Is a function?    In this set of coordinate pairs, each distinct input has one and only one output. Therefore this is a function.    Is a function?    In this set of coordinate pairs we have both and . This means that the input gets both and as outputs. A function cannot give two different outputs for the same input. This is not a function.    Graphs  Tables, and lists of coordinate pairs, both are very limited. If we are working with a function that has just a few possible inputs, then tables and lists of coordinate pairs are a simple and efficient way of giving the function. But if a function has a big domain with lots of possible inputs, producing a table or a list of coordinate pairs is impractical if not impossible.  For example, let's start by considering a fairly simple function, the doubling function . The domain of this function is all real numbers – if we give this function any real number at all, the function can double it and give us the result as an output.  We could give some sample values of this function in a table, such as this:    x  0  1  2  3  4  5             f(x)  0  2  4  6  8  10    which might be useful to give a sense, by examples, of just what this function does. But this table does not fully describe the function, because it only gives the outputs for the comparatively few selected inputs listed in the table. We might assume from this table what the outputs would be for other inputs, but we could not, just from this table, know for sure. This table certainly looks like we've got the doubling function in mind. It certainly looks like if we input we'd get an output of . But we can't tell for sure. This table only tells us the outputs for the specific inputs listed.  On the face of it, it seems like it would be impossible to create a table that would list all infinitely many inputs and outputs for the doubling function. But, it turns out that there actually is a way to do this. How do you make a list of all the real numbers? Well, in fact you already know a way of doing this: by drawing a number line.  A number line lists all the real numbers because every real number corresponds to a point on the line. Some of the numbers, such as , and are marked specifically on the number line below. But we understand the other numbers are there as well. Where is ?  Well, we understand it to be at the point of the way between 4 and 5. Where is ?  Well, we understand that arrow to the left to mean the line continues forever, and so it eventually gets to the right place.   A visualization of all real numbers     Descartes: He thought, therefore he was. Source: wikipedia.org    Descartes' innovation was to draw two number lines, one perpendicular to the other, to create a plane, called the coordinate plane ,  Coordinate Plane  or, in his honor, the Cartesian plane   Cartesian Plane   \\quotes{Cartesian} is derived from the name \\quotes{Descartes}. The \\quotes{Des} is left off for reasons having to do with the Latin form of his name. . The horizontal number line is used to represent all the possible input values of a function. It is known as the horizontal axis, or the input axis ,  Coordinate Plane  Horizontal Axis  or, since the most common variable name to use for inputs is , the  -axis .  The output values for the function are represented using the vertical number line, known as the vertical axis, or output axis ,  Coordinate Plane  Vertical Axis  or, since the most common variable name to use for outputs is , the -axis .   A set of coordinate axes.    Any coordinate pair can be represented as a point in this plane. The and values of the coordinate pair give its point's location. We move right or left along the -axis to the value, and then from there we move up or down parallel to the -axis to the value. For example, the coordinate pair would be represented by the point in the plane shown below:   The point marked on a set of axes.    Now, we can represent any numerical table as a collection of points in the plane. The table we create above, giving a few selected inputs and outputs for the function could be represented by the following points in the plane:   Some input-output pairs for .    Now here's the infinitely clever part. If we want to represent all the input-output pairs for a function, we can actually do that. Notice that the points we plotted for in the diagram above all seem to fall into a pattern – they seem to fall in a straight line. It turns out that if we plotted all the input-output pairs for they would form a straight line like this:   The line formed by input-output pairs for .    Note that for the time being, you'll have to take it on faith that all the input-output pairs for this function actually do fall into this line; in the next chapter we'll see how we know for sure that the input-output pairs are precisely the same as the points on the line. It should though seem reasonable to expect there is something more than just a coincidence going on that the points we plotted happen to fit a straight line.  For many functions, the points for all the input-output pairs will form straight lines like this one. There are other possibilities, however. For example, if we consider the function we can create this table:       -3  -2  -1  0  1  2  3                 9  4  1  0  1  4  9    and if we plot the points from this table in the plane we get:   Some of the input-output pairs for the function .    which clearly can't be made to fit any straight line. It turns out (again, we'll see exactly why this is later) that the actual collection of points for this function looks like this:   The shape formed by the input-output pairs for .    Even though that's not a straight line, it definitely fits a pattern. That's huge. It turns out that when we plot all the points for all the input-output pairs for just about any function we might care about, the result will always be some reasonable shape or pattern.  The collection of all the input-output pairs for a function plotted in a coordinate plane is called a graph   Graph  of the function. We will see in the upcoming chapters of this book that graphs are an incredibly powerful tools for working with functions.  Before moving on, there are a few terms that are commonly used with graphs and the coordinate plane that we should define. The point that lies in the center where the two axes intersect is called the origin .  Coordinate Plane  Origin  You can think of the origin as the starting point from which we move to the coordinates of other points.  Also, the two axes naturally divide the coordinate plan into four quarters, which are called quadrants .  Coordinate Plane  Quadrants  The quadrants are numbered, usually with Roman numerals, starting in the upper right and moving around counter-clockwise, as shown below:   The quadrants of the Cartesian Plane.    Quadrant I is called the first quadrant , quadrant II is called the second quadrant , etc.    Sketch the location of the point in the Cartesian plane. In which quadrant is this point located?    To locate this point we follow the input (horizontal) axis from the origin to the left to and then follow the output (vertical) axis up to a height of .   The location of in the Cartesian Plane    This point lies in the second quadrant (i.e. Quadrant II). }    Sketch the location of the point in the Cartesian plane. In which quadrant is this point located?    Because the first coordinate is , we don't move at all to the right or left from the origin. We then follow the output (vertical) axis down to .   The location of in the Cartesian Plane    This point does not lie in any quadrant. It is located directly on the output (vertical) axis between Quadrants III and IV. }  We can create graphs for functions whose formulas we know (more on that later). We can also, though, use graphs even without formulas as a way of describing functions. For example, suppose you are filling a tub with water at a steady rate. The amount of water in the tub is a function of the time (since at any given time there is one and only one amount of water in the tub). Can we sketch a graph of what this function would look like?  If we assume the starting time (when time is zero ) is when we first started the water flowing in, we know that the graph must include the origin, since when the time is zero (i.e. when we start) the amount of water in the tub is also zero (i.e. the tub is empty). Then as time passes, the amount of water goes up at a steady rate, so our graph should also go up at a steady rate until the tub is full, at which point the graph would level off. So, the graph should look something like this:   Graph of water in the tub as a function of time    Now, we can't put numbers on this graph because we don't have that information; we don't know the rate of the water's flow, the volume of the tub, how long it took to fill, etc. But we can label the axes with the quantities each axis represents, and we can feel confident that this graph communicates the idea of filling the tub at a steady rate.  Notice that in this graph we only are looking at the first quadrant. This is because our interest lies only with positive values of the variables. We are not interested in the amount of water in the tub before we begin to fill it, and there could never be negative amount of water in the tub. Of course we could include show those empty quadrants if we wanted to for some reason, but doing so would serve no purpose.  When using a graph to describe a function you should always label the graph with as much relevant information as you have available. At a minimum, the axes should always be labeled. If other information is available, that may be included as well.    A radioactive isotope of iodine decays with a half life of 8 hours (that is, one half of the isotope decays every 8 hours). A lab has a 20 gram sample of this isotope. Sketch a graph of the remaining amount of the isotope as a function of time.    The amount is decreasing, so our graph should move downward. It cannot move down in a straight line, though, because if it did the graph would eventually fall below the horizontal axis – meaning a negative amount of iodine, which is ridiculous. So, the graph must curve downward.  We can get a sense of how this would work by plotting a few points based on the information we have. Since the amount is reduced by half every 8 hours, we can figure out the amounts we have at 8 hour intervals:    Time (hours)  Amount (grams)        0  20    8  10    16  5    24  2.5    Roughly plotting these points:     gives us a sense of what the graph must look like. Connecting these dots into a smooth shape and labeling we should end up with a graph something like this:     It is not necessary and probably not even desirable to show all the plotted points specifically labeled; but it would be good to label a few values to give a sense of scale. A graph such as this would be a good choice:     Graphs can take on all sorts of shapes. For example, here is graph for the closing price of the Dow Jones Industrial Average (a reflection of the US stock market) as a function of time over the years 2008-2009:     And of course wilder shapes are possible. Is there any restriction on what shapes a graph can take? Well, what about a graph like this one:   Could this be a graph of a function?    This is a nice, smooth, geometrically pretty shape. Shapes don't come much nicer than circles. But could it be the graph of a function? Well, no, actually. Remember that a function must give one and only one output for each input in its domain.  The input does not have an output here, but that is fine if this were the graph of a function. That just means is not in the domain. The problem lies with inputs like . What is the output for the input ? Well based on where the marks on the axis are located, it looks as though the point is on the graph, so we might think the output must be . Or, in other words, . But the point is also appears to be on the graph, so the output for must also be . Or in other words, too. And that is a problem. Remember, a function must always give a straight answer! For the input the graph cannot show two different outputs. Therefore this circle cannot be the graph of a function.  There's nothing special about the input . We could have used lots of other choices for and run into the same problem. In fact, we could have used any input where the graph shows to different outputs. We don't even need to be able to tell what the specific outputs are. If we used the input , say, we might not be able to tell very well what the corresponding outputs are, but we could tell that there are two of them.   Drawing a vertical line shows how the input value we've drawn it through has two outputs    The observation we are making here is sometimes referred to as the vertical line test.      Vertical Line Test    The Vertical Line Test    A graph is the graph of a function if, and only if,  you can never draw a vertical line which intersects the graph more than once.  OR equivalently  A graph is the graph of a function if, and only if,  every vertical line you can draw will intersect the graph at most one time.    Because the only requirement of a function is that it give one and only one output for each input, the only requirement for a graph to be a function is the vertical line test.    The Graphing Calculator  Throughout this course, we will be using graphs extensively. A graphing calculator is required for this course, and before we conclude this section we will introduce the use of the calculator to obtain graphs of functions when we know their formulas. (We'll just introduce the basics here, and expand on the use of the graphing calculator in future chapters.)  Let's return to the function we started this chapter with, . We can use the calculator to obtain a graph of this function using the following process.    Calculator:Graphing   Step 1: Enter the function formula into the calculator. We first need to tell the calculator the formula for the function we want to graph. (We do this the same way that we entered formulas to create tables in .) First, hit the Y= key in the upper left corner of your TI-83 or 84, and then enter the formula on the first ( Y1= ) line. As with tables, the other lines ( Y2= , Y3= etc.) are there to allow you to enter more than one formula at a time – not something we care about right now. Also as with tables, the formula must be written with X as the input variable. Use the X,T ,n key to get an X . The resulting screen should look like this:       Calculator:Window Settings   Step 2: Set the window. The Cartesian plane extends out to infinity in all directions, and many graphs do as well. So of course there is no way to display the whole plane on the calculator screen. We need to tell the calculator what portion of the plane we want it to display.  In the calculator's top row there is a key labeled WINDOW . Hit that key now, and it will take you to a screen that should look like this (though the specific numbers you see may not be the same):     The Xmin and Xmax tell the calculator the interval of (input) values to show on the graph. On the screen shown above as an example, the calculator would show the portion of the graph that lies between and . Likewise, the Ymin and Ymax determine the range of (output) values used; in this window it would be the portion of the graph that lies between and .  The Xscl and Yscl determine where the marks on the axes occur. These both being set to 1 tells the calculator to mark both axes in intervals of 1 unit. The Xres helps determine how precisely the calculator sketches the points on the graph; the precise way in which this is used need no concern us right now. We will just leave that at the default of Xres=1.  The settings to enter here will depend on what portion of the graph you want to look at in any particular situation. The default, which we'll use whenever we don't have reason to look elsewhere, is the standard window, which ranges from to on both axes, with hashmarks (ticks) every one unit. So, to set things to the standard window, we would want the following settings:      Step 3: Get the graph. In the upper right corner, you'll see a key labeled GRAPH . Hit that key now and you should see this:       Calculator:Zoom  As an alternative, when you want a graph in the standard window, you can just hit the ZOOM key in your calculator's upper row, and select 6: ZStandard :     This will take you directly to the graph in the standard window, essentially combining Step 2 and Step 3.   It is important to remember that the calculator only shows the portion of the graph that our window instructions tell it to. It should be apparent that the graph of continues above and below the graph we generated above. If you wish to see those portions of the graph, you can adjust your window settings and see them. But whether we see them or not, they are there, and while we can't see them on the calculator's screen with our actual eyes, we can see them with the mind's eye.  Following these steps, we can now create a graph for just about function defined with a formula. Our goal is of course not just to admire these graphs' beauty – we want to use them as a tool, and as we proceed through the course we'll see more and more how to do this. Before leaving this chapter, though, we'll mention at least one use for these graphs.  Since a function's graph consists of all its input-output pairs, we can use graphs to find the output for any given input. The calculator allows you to walk along the graph, telling you the coordinates of points you encounter along the way. In the top row of your calculator you will see a key labeled TRACE . If you hit this key, you'll see a blob placed somewhere on the graph, and the input and output values of its coordinates:     If you don't see the coordinate values, hit 2nd  ZOOM (that is, FORMAT ) and make sure your settings are like this:     You can now move around to different points on the graph by using the right and left directional keys in the upper right portion of your calculator.  As you do this you'll notice that not every point on the graph is visited when you trace. That can't be avoided – there are infinitely many points on the graph, so there's no way you could visit them all! To visit the point on the graph associated with a given input value, hit 2nd  TRACE (that is, CALC ) in the top row to get this menu:     Select 1: value and you'll be returned to the graph with a screen that looks like this:     Now you can enter the input ( ) value you want to visit. If we want, say, to visit the point that goes with we get:       Obtain a graph for in the standard window, and use this graph to find     Following the steps outlined above, we first need to enter the function's formula into the calculator. Recall that the calculator only understands X as the input value, so we need to rewrite that formula replacing the with an X:     Now, either directly adjusting the window setting to the standard window and hitting GRAPH , or just using ZOOM  > 6: ZStandard , we get:     Then using 2nd  TRACE (that is, CALC ) > 1: value and entering X=2 we get:     So, we conclude that which we would either recognize as or round t0 something reasonable such as . }    Exercises   Coordinates     Rewrite the function given in the table below as a set of coordinate pairs.               1  2  4  8  12               2  2  7  1  0                     Rewrite the function given in the table below as a set of coordinate pairs.               0  -3  6  4  3               5  7  6  11  -1                Suppose . Express this as a coordinate pair.           Suppose . Express this as a coordinate pair.      Rewrite the function given by the following set of coordinate pairs as a table, assume : .         Rewrite the function given by the following set of coordinate pairs as a table, assume : .      The coordinate pair gives an input and output for the function . Does this mean or that ?           The coordinate pair gives an input and output for the function . Does this mean or ?      Is a function? Why or why not?    Yes, each input has one and only one corresponding output.      Is a function? Why or why not?      Is a function? Why or why not?    Yes, each input has one and only one corresponding output.      Is a function? Why or why not?      Is a function? Why or why not?    No, because the input has two different outputs ( and ).      Is a function? Why or why not?       Graphs     Use your calculator to create a table of values for the function for the inputs or create the table yourself by hand. Then sketch a coordinate plane and plot these points on it. Use the points you plotted to sketch what the graph of appears to be.               Use your calculator to create a table of values for the function for the inputs or create the table yourself by hand. Then sketch a coordinate plane and plot these points on it. Use the points you plotted to sketch what the graph of appears to be.      Sketch the location of each of the following points in the Cartesian plan, and state the quadrant in which each is located.                             First quadrant       Second quadrant       Fourth quadrant       none, between first and second quadrants            Sketch the location of each of the following points in the Cartesian plan, and state the quadrant in which each is located.                            Sketch a possible graph for each of the functions described. Label your axes, and, if available, include any other relevant information in your graph as well.   the remaining balance on a mortgage as a function of time as the loan is being paid    the monthly sales of hybrid cars as a function of the price per gallon of gasoline    the height of a sunflower as a function of time since the seed was planted       Possible graphs, answers will vary                             Sketch a possible graph for each of the functions described. Label your axes, and, if available, include any other relevant information in your graph as well.   the height of a ball as a function of time since it was thrown upward    the risk of a heart attack as a function of a man's weight    the amount of oil in a reservoir as a function of time since production from the reservoir began         For each of the given scenarios, make a reasonable sketch of what the graph of noise in the college's basketball area as function of time might look like:   Everyone was excited at the start of the game, since the two teams were bitter rivals in close competition for the league championship. The first half was close, with the two teams pretty well matched and neither team able to get much of a lead. But in the second half, the home team quickly fell behind and never even got close again, finally losing by 18 points.    No one really expected much from this game, since the visiting team was heavily favored, but the home team hung in there and kept the game close through the first half and the first part of the second half. But then the home team had a terrific run and broke away to a 7 point lead. The visitors came back and made it close, taking the lead again just before the buzzer, but the home team put the game away on a last second 3 pointer.    The visiting team already had the league championship locked up, and for the home team this was the last game of a disappointing season. The visitors quickly built up a sizeable lead, and the game never was even competitive.       There are many possible answers, but all should show the noise level getting higher when the game is more exciting and lower when the game is less exciting      For each of the given scenarios, make a reasonable sketch of what the graph of Zarofire Systems' stock price might look like as a function of time:   The stock began the year at a price of $2 per share, and stayed pretty much flat for several months. Then the company reported blow out earnings, and the stock price quickly soared to new highs, after which it continued to rise gradually for the next few months, before leveling off through the end of the year and ending the year at $10 per share.    The stock began the year at around $2 per share, and over the first few months of the year slowly and gradually faded downward. About mid–year it started to move upward again for a month or so, approaching but not quite returning to where it started the year, and then leveled off for a few months. Finally, the company unexpectedly filed for bankruptcy, and on that news the stock fell dramatically and ended the year nearly worthless.    The stock began the year at around $2 per share, and gradually wavered between $1.75 and $2.25 for the first half of the year. A bit past midyear, the company received a buyout offer at $5 per share, and the stock immediately shot up to nearly that price, where it remained until the deal was completed at year's end.         Which of the following could be the graph of a function? Explain your reasoning.        a.     b.     c.        a. is a function b. is not a function c. is a function      Which of the following could be the graph of a function? Explain your reasoning.        a.     b.     c.           Graphing Calculator     Use your calculator to obtain a graph for in the standard window. Use your graph to find , , and .     , , and       Use your calculator to obtain a graph for the function in the standard window. Use your graph to find , and .      Use your calculator to create a graph for the function whose graph you sketched in Exercise . Does the calculator's graph agree with your sketch?    The graph should match. (The scale may be different.)      Use your calculator to create a graph for the function whose graph you sketched in Exercise . Does the calculator's graph agree with your sketch?      Use your calculator to obtain a graph for the function in the window . Use your graph to find and .     and       Use your calculator to obtain a graph for the function in the window . Use your graph to find and .       Grab Bag     If possible, give a value for that would make the following set of coordinate pairs a function: . If it is not possible to do this, explain.    You can use any value except or . If you used , then you would have a redundant pair , but it would still be a function.      If possible, give a value for that would make the following set of coordinate pairs not a function: . If it is not possible to do this, explain.      If possible, give a value for that would make the following set of coordinate pairs a function: . If it is not possible to do this, explain.    You can use any value except .      If possible, give a value for that would make the following set of coordinate pairs not a function: . If it is not possible to do this, explain.      Sketch a possible graph for , the speed of your car as a function of time since you got on the thruway.    There are several possibilities, but any such graph should show you speeding up when getting on the thruway. Here is one possibility:         Use your calculator to obtain a graph for in the standard window. Use your graph to find , , and .      Sketch a possible graph for the temperature inside an oven as a function of time since the oven was turned on.    There are several possibilities, but any such graph should show the oven starting at room temperature and heating up to the set temperature and pretty much staying at that temperature. Here is one possible graph:         Sketch a possible graph for the temperature inside a hot oven as a function of time since the oven was turned off.      Use your calculator to obtain a graph for in the window     The graph         Sketch a possible graph for the volume of water in a backyard pool as a function of the depth of the water in the pool.      Use your calculator to obtain a graph for in the standard window for . Use your graph to find , , and .    The graph      , , and       Use your calculator to obtain a graph for in the window .      In January, the temperature in Frostbite Falls never went above . Let be the temperature there as a function of time since the start of the year. If you were to sketch the graph of for the month of January, in which quadrant would the graph be located?    Quadrant IV      An agricultural scientist is developing a new fertilizer for corn. She will be conducting a study where different amounts of this fertilizer are applied to several hundred test plots. The expected yield (in bushels) of corn from a test plot is a function of the amount of fertilizer applied (in pounds). The scientist's expected results are given in the table below:            Fertilizer (pounds)  0  1  2  3  4            Expected Yield (bushels)  5  8  9  8  5            Let be the amount of fertilizer applied, and let be the expected yield.   Sketch a graph of this function by plotting the points for the data given in the table and making a reasonable guess about the shape of the graph based on these points.    This table gives expected yield as a function of fertilizer applied. Would the actual yield of corn be a function of fertilizer applied? Why or why not?         Suppose is the population of New York City as a function of time since the start of this year. Would the graph of pass through the origin? Why or why not?    No it would not. The origin is , so if the graph pass through this point then meaning the population of NYC was 0 at the beginning of the year.      Suppose is the distance I've travelled on a road trip as a function of time since I left my house. Would the graph of pass through the origin? Why or why not?      Which of the following shapes could be the graph of a function? Explain your reasoning.   a circle    a horizontal line    a triangle    a semicircle    a vertical line       a horizontal line and a semicircle that is either the top half or the bottom half of a circle (any other semicircle would fail to be a function)      Which of the following upper-case letters could be the shape of the graph of a function? Explain your reasoning.   V    W    E    O    C         Suppose . Express this as a coordinate pair.     )      The point is on the graph of . Does this mean ? Why or why not.      The point is on the graph of . Does this mean ? Why or why not.    Yes. The first value is the input and the second value is the output.       , , and . Express this as a set of coordinate pairs.       "
+  "body": " Functions and Graphs   As we saw in the preceding section, functions can be represented in many different ways. If a rule gives one and only one output for each input, it's a function, whether we specify that rule using a formula, a description, a table, or some other means.  In this section we'll discuss another tool for describing, and working with, functions. You probably already have some experience work working with this tool, but in this section we'll develop the idea of a graph in the framework of functions. If some of this section is old news to you, you'll still want to walk through this carefully, to see how graphs and functions are related to each other. If, on the other hand, you don't have much experience with them, don't panic – we'll build everything from the ground up.    Functions and Coordinates  We've already discussed the use of tables as a way of describing a function. A table is simply an organized list of the inputs for a function together with their outputs. An alternative way of doing this is to use coordinate pairs. A coordinate pair is a way of writing a given input together with its output, written in the form:     For example, suppose we define a function using the following table:                                             We could also define this function with a list of coordinate pairs for each input and output. The table tells us that for the input we get the output . As a coordinate pair, we would write this as . Likewise, we could express the fact that by writing the coordinate pair . And so on. Listing out the remaining inputs and outputs in the same way, we could represent this function as a set of coordinate pairs:   (the curly brackets are used to indicate that this is a set of coordinate pairs).    Rewrite the function given in the table below as a set of coordinate pairs.       4  7  3  9  1               0  0  2  -4  6      Following the pattern of , we would write     Suppose that for a given function . Express this as a coordinate pair.    Following the pattern again, we would write this as the coordinate pair .  You may notice that coordinate pairs look an exactly like interval notation, read as a coordinate pair means the input gives the output  ; but read as an interval means all the real numbers between and not including and themselves. It is really unfortunate that the same notation can be correctly interpreted as two completely different things. Fortunately, though, this is almost never a problem because it is just about always clear from context whether we are talking about a coordinate pair or an interval.  Any function that can be described with a table can be described with coordinate pairs. And so, anything we can do with a function as a table we can do with a function as a set of coordinate pairs.    Is a function?    In this set of coordinate pairs, each distinct input has one and only one output. Therefore this is a function.    Is a function?    In this set of coordinate pairs we have both and . This means that the input gets both and as outputs. A function cannot give two different outputs for the same input. This is not a function.    Graphs  Tables, and lists of coordinate pairs, both are very limited. If we are working with a function that has just a few possible inputs, then tables and lists of coordinate pairs are a simple and efficient way of giving the function. But if a function has a big domain with lots of possible inputs, producing a table or a list of coordinate pairs is impractical if not impossible.  For example, let's start by considering a fairly simple function, the doubling function . The domain of this function is all real numbers – if we give this function any real number at all, the function can double it and give us the result as an output.  We could give some sample values of this function in a table, such as this:    x  0  1  2  3  4  5             f(x)  0  2  4  6  8  10    which might be useful to give a sense, by examples, of just what this function does. But this table does not fully describe the function, because it only gives the outputs for the comparatively few selected inputs listed in the table. We might assume from this table what the outputs would be for other inputs, but we could not, just from this table, know for sure. This table certainly looks like we've got the doubling function in mind. It certainly looks like if we input we'd get an output of . But we can't tell for sure. This table only tells us the outputs for the specific inputs listed.  On the face of it, it seems like it would be impossible to create a table that would list all infinitely many inputs and outputs for the doubling function. But, it turns out that there actually is a way to do this. How do you make a list of all the real numbers? Well, in fact you already know a way of doing this: by drawing a number line.  A number line lists all the real numbers because every real number corresponds to a point on the line. Some of the numbers, such as , and are marked specifically on the number line below. But we understand the other numbers are there as well. Where is ?  Well, we understand it to be at the point of the way between 4 and 5. Where is ?  Well, we understand that arrow to the left to mean the line continues forever, and so it eventually gets to the right place.   A visualization of all real numbers     Descartes: He thought, therefore he was. Source: wikipedia.org    Descartes' innovation was to draw two number lines, one perpendicular to the other, to create a plane, called the coordinate plane ,  Coordinate Plane  or, in his honor, the Cartesian plane   Cartesian Plane   \\quotes{Cartesian} is derived from the name \\quotes{Descartes}. The \\quotes{Des} is left off for reasons having to do with the Latin form of his name. . The horizontal number line is used to represent all the possible input values of a function. It is known as the horizontal axis, or the input axis ,  Coordinate Plane  Horizontal Axis  or, since the most common variable name to use for inputs is , the  -axis .  The output values for the function are represented using the vertical number line, known as the vertical axis, or output axis ,  Coordinate Plane  Vertical Axis  or, since the most common variable name to use for outputs is , the -axis .   A set of coordinate axes.    Any coordinate pair can be represented as a point in this plane. The and values of the coordinate pair give its point's location. We move right or left along the -axis to the value, and then from there we move up or down parallel to the -axis to the value. For example, the coordinate pair would be represented by the point in the plane shown below:   The point marked on a set of axes.    Now, we can represent any numerical table as a collection of points in the plane. The table we create above, giving a few selected inputs and outputs for the function could be represented by the following points in the plane:   Some input-output pairs for .    Now here's the infinitely clever part. If we want to represent all the input-output pairs for a function, we can actually do that. Notice that the points we plotted for in the diagram above all seem to fall into a pattern – they seem to fall in a straight line. It turns out that if we plotted all the input-output pairs for they would form a straight line like this:   The line formed by input-output pairs for .    Note that for the time being, you'll have to take it on faith that all the input-output pairs for this function actually do fall into this line; in the next chapter we'll see how we know for sure that the input-output pairs are precisely the same as the points on the line. It should though seem reasonable to expect there is something more than just a coincidence going on that the points we plotted happen to fit a straight line.  For many functions, the points for all the input-output pairs will form straight lines like this one. There are other possibilities, however. For example, if we consider the function we can create this table:       -3  -2  -1  0  1  2  3                 9  4  1  0  1  4  9    and if we plot the points from this table in the plane we get:   Some of the input-output pairs for the function .    which clearly can't be made to fit any straight line. It turns out (again, we'll see exactly why this is later) that the actual collection of points for this function looks like this:   The shape formed by the input-output pairs for .    Even though that's not a straight line, it definitely fits a pattern. That's huge. It turns out that when we plot all the points for all the input-output pairs for just about any function we might care about, the result will always be some reasonable shape or pattern.  The collection of all the input-output pairs for a function plotted in a coordinate plane is called a graph   Graph  of the function. We will see in the upcoming chapters of this book that graphs are an incredibly powerful tools for working with functions.  Before moving on, there are a few terms that are commonly used with graphs and the coordinate plane that we should define. The point that lies in the center where the two axes intersect is called the origin .  Coordinate Plane  Origin  You can think of the origin as the starting point from which we move to the coordinates of other points.  Also, the two axes naturally divide the coordinate plan into four quarters, which are called quadrants .  Coordinate Plane  Quadrants  The quadrants are numbered, usually with Roman numerals, starting in the upper right and moving around counter-clockwise, as shown below:   The quadrants of the Cartesian Plane.    Quadrant I is called the first quadrant , quadrant II is called the second quadrant , etc.    Sketch the location of the point in the Cartesian plane. In which quadrant is this point located?    To locate this point we follow the input (horizontal) axis from the origin to the left to and then follow the output (vertical) axis up to a height of .   The location of in the Cartesian Plane    This point lies in the second quadrant (i.e. Quadrant II). }    Sketch the location of the point in the Cartesian plane. In which quadrant is this point located?    Because the first coordinate is , we don't move at all to the right or left from the origin. We then follow the output (vertical) axis down to .   The location of in the Cartesian Plane    This point does not lie in any quadrant. It is located directly on the output (vertical) axis between Quadrants III and IV. }  We can create graphs for functions whose formulas we know (more on that later). We can also, though, use graphs even without formulas as a way of describing functions. For example, suppose you are filling a tub with water at a steady rate. The amount of water in the tub is a function of the time (since at any given time there is one and only one amount of water in the tub). Can we sketch a graph of what this function would look like?  If we assume the starting time (when time is zero ) is when we first started the water flowing in, we know that the graph must include the origin, since when the time is zero (i.e. when we start) the amount of water in the tub is also zero (i.e. the tub is empty). Then as time passes, the amount of water goes up at a steady rate, so our graph should also go up at a steady rate until the tub is full, at which point the graph would level off. So, the graph should look something like this:   Graph of water in the tub as a function of time    Now, we can't put numbers on this graph because we don't have that information; we don't know the rate of the water's flow, the volume of the tub, how long it took to fill, etc. But we can label the axes with the quantities each axis represents, and we can feel confident that this graph communicates the idea of filling the tub at a steady rate.  Notice that in this graph we only are looking at the first quadrant. This is because our interest lies only with positive values of the variables. We are not interested in the amount of water in the tub before we begin to fill it, and there could never be negative amount of water in the tub. Of course we could include show those empty quadrants if we wanted to for some reason, but doing so would serve no purpose.  When using a graph to describe a function you should always label the graph with as much relevant information as you have available. At a minimum, the axes should always be labeled. If other information is available, that may be included as well.    A radioactive isotope of iodine decays with a half life of 8 hours (that is, one half of the isotope decays every 8 hours). A lab has a 20 gram sample of this isotope. Sketch a graph of the remaining amount of the isotope as a function of time.    The amount is decreasing, so our graph should move downward. It cannot move down in a straight line, though, because if it did the graph would eventually fall below the horizontal axis – meaning a negative amount of iodine, which is ridiculous. So, the graph must curve downward.  We can get a sense of how this would work by plotting a few points based on the information we have. Since the amount is reduced by half every 8 hours, we can figure out the amounts we have at 8 hour intervals:    Time (hours)  Amount (grams)        0  20    8  10    16  5    24  2.5    Roughly plotting these points:     gives us a sense of what the graph must look like. Connecting these dots into a smooth shape and labeling we should end up with a graph something like this:     It is not necessary and probably not even desirable to show all the plotted points specifically labeled; but it would be good to label a few values to give a sense of scale. A graph such as this would be a good choice:     Graphs can take on all sorts of shapes. For example, here is graph for the closing price of the Dow Jones Industrial Average (a reflection of the US stock market) as a function of time over the years 2008-2009:     And of course wilder shapes are possible. Is there any restriction on what shapes a graph can take? Well, what about a graph like this one:   Could this be a graph of a function?    This is a nice, smooth, geometrically pretty shape. Shapes don't come much nicer than circles. But could it be the graph of a function? Well, no, actually. Remember that a function must give one and only one output for each input in its domain.  The input does not have an output here, but that is fine if this were the graph of a function. That just means is not in the domain. The problem lies with inputs like . What is the output for the input ? Well based on where the marks on the axis are located, it looks as though the point is on the graph, so we might think the output must be . Or, in other words, . But the point is also appears to be on the graph, so the output for must also be . Or in other words, too. And that is a problem. Remember, a function must always give a straight answer! For the input the graph cannot show two different outputs. Therefore this circle cannot be the graph of a function.  There's nothing special about the input . We could have used lots of other choices for and run into the same problem. In fact, we could have used any input where the graph shows to different outputs. We don't even need to be able to tell what the specific outputs are. If we used the input , say, we might not be able to tell very well what the corresponding outputs are, but we could tell that there are two of them.   Drawing a vertical line shows how the input value we've drawn it through has two outputs    The observation we are making here is sometimes referred to as the vertical line test.      Vertical Line Test    The Vertical Line Test    A graph is the graph of a function if, and only if,  you can never draw a vertical line which intersects the graph more than once.  OR equivalently  A graph is the graph of a function if, and only if,  every vertical line you can draw will intersect the graph at most one time.    Because the only requirement of a function is that it give one and only one output for each input, the only requirement for a graph to be a function is the vertical line test.    The Graphing Calculator  Throughout this course, we will be using graphs extensively. A graphing calculator is required for this course, and before we conclude this section we will introduce the use of the calculator to obtain graphs of functions when we know their formulas. (We'll just introduce the basics here, and expand on the use of the graphing calculator in future chapters.)  Let's return to the function we started this chapter with, . We can use the calculator to obtain a graph of this function using the following process.    Calculator:Graphing   Step 1: Enter the function formula into the calculator. We first need to tell the calculator the formula for the function we want to graph. (We do this the same way that we entered formulas to create tables in .) First, hit the Y= key in the upper left corner of your TI-83 or 84, and then enter the formula on the first ( Y1= ) line. As with tables, the other lines ( Y2= , Y3= etc.) are there to allow you to enter more than one formula at a time – not something we care about right now. Also as with tables, the formula must be written with X as the input variable. Use the X,T ,n key to get an X . The resulting screen should look like this:       Calculator:Window Settings   Step 2: Set the window. The Cartesian plane extends out to infinity in all directions, and many graphs do as well. So of course there is no way to display the whole plane on the calculator screen. We need to tell the calculator what portion of the plane we want it to display.  In the calculator's top row there is a key labeled WINDOW . Hit that key now, and it will take you to a screen that should look like this (though the specific numbers you see may not be the same):     The Xmin and Xmax tell the calculator the interval of (input) values to show on the graph. On the screen shown above as an example, the calculator would show the portion of the graph that lies between and . Likewise, the Ymin and Ymax determine the range of (output) values used; in this window it would be the portion of the graph that lies between and .  The Xscl and Yscl determine where the marks on the axes occur. These both being set to 1 tells the calculator to mark both axes in intervals of 1 unit. The Xres helps determine how precisely the calculator sketches the points on the graph; the precise way in which this is used need no concern us right now. We will just leave that at the default of Xres=1.  The settings to enter here will depend on what portion of the graph you want to look at in any particular situation. The default, which we'll use whenever we don't have reason to look elsewhere, is the standard window, which ranges from to on both axes, with hashmarks (ticks) every one unit. So, to set things to the standard window, we would want the following settings:      Step 3: Get the graph. In the upper right corner, you'll see a key labeled GRAPH . Hit that key now and you should see this:       Calculator:Zoom  As an alternative, when you want a graph in the standard window, you can just hit the ZOOM key in your calculator's upper row, and select 6: ZStandard :     This will take you directly to the graph in the standard window, essentially combining Step 2 and Step 3.   It is important to remember that the calculator only shows the portion of the graph that our window instructions tell it to. It should be apparent that the graph of continues above and below the graph we generated above. If you wish to see those portions of the graph, you can adjust your window settings and see them. But whether we see them or not, they are there, and while we can't see them on the calculator's screen with our actual eyes, we can see them with the mind's eye.  Following these steps, we can now create a graph for just about function defined with a formula. Our goal is of course not just to admire these graphs' beauty – we want to use them as a tool, and as we proceed through the course we'll see more and more how to do this. Before leaving this chapter, though, we'll mention at least one use for these graphs.  Since a function's graph consists of all its input-output pairs, we can use graphs to find the output for any given input. The calculator allows you to walk along the graph, telling you the coordinates of points you encounter along the way. In the top row of your calculator you will see a key labeled TRACE . If you hit this key, you'll see a blob placed somewhere on the graph, and the input and output values of its coordinates:     If you don't see the coordinate values, hit 2nd  ZOOM (that is, FORMAT ) and make sure your settings are like this:     You can now move around to different points on the graph by using the right and left directional keys in the upper right portion of your calculator.  As you do this you'll notice that not every point on the graph is visited when you trace. That can't be avoided – there are infinitely many points on the graph, so there's no way you could visit them all! To visit the point on the graph associated with a given input value, hit 2nd  TRACE (that is, CALC ) in the top row to get this menu:     Select 1: value and you'll be returned to the graph with a screen that looks like this:     Now you can enter the input ( ) value you want to visit. If we want, say, to visit the point that goes with we get:       Obtain a graph for in the standard window, and use this graph to find     Following the steps outlined above, we first need to enter the function's formula into the calculator. Recall that the calculator only understands X as the input value, so we need to rewrite that formula replacing the with an X:     Now, either directly adjusting the window setting to the standard window and hitting GRAPH , or just using ZOOM  > 6: ZStandard , we get:     Then using 2nd  TRACE (that is, CALC ) > 1: value and entering X=2 we get:     So, we conclude that which we would either recognize as or round t0 something reasonable such as . }    Exercises   Coordinates     Rewrite the function given in the table below as a set of coordinate pairs.               1  2  4  8  12               2  2  7  1  0                     Rewrite the function given in the table below as a set of coordinate pairs.               0  -3  6  4  3               5  7  6  11  -1                Suppose . Express this as a coordinate pair.           Suppose . Express this as a coordinate pair.      Rewrite the function given by the following set of coordinate pairs as a table, assume : .         Rewrite the function given by the following set of coordinate pairs as a table, assume : .      The coordinate pair gives an input and output for the function . Does this mean or that ?           The coordinate pair gives an input and output for the function . Does this mean or ?      Is a function? Why or why not?    Yes, each input has one and only one corresponding output.      Is a function? Why or why not?      Is a function? Why or why not?    Yes, each input has one and only one corresponding output.      Is a function? Why or why not?      Is a function? Why or why not?    No, because the input has two different outputs ( and ).      Is a function? Why or why not?       Graphs     Use your calculator to create a table of values for the function for the inputs or create the table yourself by hand. Then sketch a coordinate plane and plot these points on it. Use the points you plotted to sketch what the graph of appears to be.               Use your calculator to create a table of values for the function for the inputs or create the table yourself by hand. Then sketch a coordinate plane and plot these points on it. Use the points you plotted to sketch what the graph of appears to be.      Sketch the location of each of the following points in the Cartesian plan, and state the quadrant in which each is located.                             First quadrant       Second quadrant       Fourth quadrant       none, between first and second quadrants            Sketch the location of each of the following points in the Cartesian plan, and state the quadrant in which each is located.                            Sketch a possible graph for each of the functions described. Label your axes, and, if available, include any other relevant information in your graph as well.   the remaining balance on a mortgage as a function of time as the loan is being paid    the monthly sales of hybrid cars as a function of the price per gallon of gasoline    the height of a sunflower as a function of time since the seed was planted       Possible graphs, answers will vary                             Sketch a possible graph for each of the functions described. Label your axes, and, if available, include any other relevant information in your graph as well.   the height of a ball as a function of time since it was thrown upward    the risk of a heart attack as a function of a man's weight    the amount of oil in a reservoir as a function of time since production from the reservoir began         For each of the given scenarios, make a reasonable sketch of what the graph of noise in the college's basketball area as function of time might look like:   Everyone was excited at the start of the game, since the two teams were bitter rivals in close competition for the league championship. The first half was close, with the two teams pretty well matched and neither team able to get much of a lead. But in the second half, the home team quickly fell behind and never even got close again, finally losing by 18 points.    No one really expected much from this game, since the visiting team was heavily favored, but the home team hung in there and kept the game close through the first half and the first part of the second half. But then the home team had a terrific run and broke away to a 7 point lead. The visitors came back and made it close, taking the lead again just before the buzzer, but the home team put the game away on a last second 3 pointer.    The visiting team already had the league championship locked up, and for the home team this was the last game of a disappointing season. The visitors quickly built up a sizeable lead, and the game never was even competitive.       There are many possible answers, but all should show the noise level getting higher when the game is more exciting and lower when the game is less exciting      For each of the given scenarios, make a reasonable sketch of what the graph of Zarofire Systems' stock price might look like as a function of time:   The stock began the year at a price of $2 per share, and stayed pretty much flat for several months. Then the company reported blow out earnings, and the stock price quickly soared to new highs, after which it continued to rise gradually for the next few months, before leveling off through the end of the year and ending the year at $10 per share.    The stock began the year at around $2 per share, and over the first few months of the year slowly and gradually faded downward. About mid–year it started to move upward again for a month or so, approaching but not quite returning to where it started the year, and then leveled off for a few months. Finally, the company unexpectedly filed for bankruptcy, and on that news the stock fell dramatically and ended the year nearly worthless.    The stock began the year at around $2 per share, and gradually wavered between $1.75 and $2.25 for the first half of the year. A bit past midyear, the company received a buyout offer at $5 per share, and the stock immediately shot up to nearly that price, where it remained until the deal was completed at year's end.         Which of the following could be the graph of a function? Explain your reasoning.        a.     b.     c.        a. is a function b. is not a function c. is a function      Which of the following could be the graph of a function? Explain your reasoning.        a.     b.     c.           Graphing Calculator     Use your calculator to obtain a graph for in the standard window. Use your graph to find , , and .     , , and       Use your calculator to obtain a graph for the function in the standard window. Use your graph to find , and .      Use your calculator to create a graph for the function whose graph you sketched in . Does the calculator's graph agree with your sketch?    The graph should match. (The scale may be different.)      Use your calculator to create a graph for the function whose graph you sketched in . Does the calculator's graph agree with your sketch?      Use your calculator to obtain a graph for the function in the window . Use your graph to find and .     and       Use your calculator to obtain a graph for the function in the window . Use your graph to find and .       Grab Bag     If possible, give a value for that would make the following set of coordinate pairs a function: . If it is not possible to do this, explain.    You can use any value except or . If you used , then you would have a redundant pair , but it would still be a function.      If possible, give a value for that would make the following set of coordinate pairs not a function: . If it is not possible to do this, explain.      If possible, give a value for that would make the following set of coordinate pairs a function: . If it is not possible to do this, explain.    You can use any value except .      If possible, give a value for that would make the following set of coordinate pairs not a function: . If it is not possible to do this, explain.      Sketch a possible graph for , the speed of your car as a function of time since you got on the thruway.    There are several possibilities, but any such graph should show you speeding up when getting on the thruway. Here is one possibility:         Use your calculator to obtain a graph for in the standard window. Use your graph to find , , and .      Sketch a possible graph for the temperature inside an oven as a function of time since the oven was turned on.    There are several possibilities, but any such graph should show the oven starting at room temperature and heating up to the set temperature and pretty much staying at that temperature. Here is one possible graph:         Sketch a possible graph for the temperature inside a hot oven as a function of time since the oven was turned off.      Use your calculator to obtain a graph for in the window     The graph         Sketch a possible graph for the volume of water in a backyard pool as a function of the depth of the water in the pool.      Use your calculator to obtain a graph for in the standard window for . Use your graph to find , , and .    The graph      , , and       Use your calculator to obtain a graph for in the window .      In January, the temperature in Frostbite Falls never went above . Let be the temperature there as a function of time since the start of the year. If you were to sketch the graph of for the month of January, in which quadrant would the graph be located?    Quadrant IV      An agricultural scientist is developing a new fertilizer for corn. She will be conducting a study where different amounts of this fertilizer are applied to several hundred test plots. The expected yield (in bushels) of corn from a test plot is a function of the amount of fertilizer applied (in pounds). The scientist's expected results are given in the table below:            Fertilizer (pounds)  0  1  2  3  4            Expected Yield (bushels)  5  8  9  8  5            Let be the amount of fertilizer applied, and let be the expected yield.   Sketch a graph of this function by plotting the points for the data given in the table and making a reasonable guess about the shape of the graph based on these points.    This table gives expected yield as a function of fertilizer applied. Would the actual yield of corn be a function of fertilizer applied? Why or why not?         Suppose is the population of New York City as a function of time since the start of this year. Would the graph of pass through the origin? Why or why not?    No it would not. The origin is , so if the graph pass through this point then meaning the population of NYC was 0 at the beginning of the year.      Suppose is the distance I've travelled on a road trip as a function of time since I left my house. Would the graph of pass through the origin? Why or why not?      Which of the following shapes could be the graph of a function? Explain your reasoning.   a circle    a horizontal line    a triangle    a semicircle    a vertical line       a horizontal line and a semicircle that is either the top half or the bottom half of a circle (any other semicircle would fail to be a function)      Which of the following upper-case letters could be the shape of the graph of a function? Explain your reasoning.   V    W    E    O    C         Suppose . Express this as a coordinate pair.     )      The point is on the graph of . Does this mean ? Why or why not.      The point is on the graph of . Does this mean ? Why or why not.    Yes. The first value is the input and the second value is the output.       , , and . Express this as a set of coordinate pairs.       "
 },
 {
   "id": "FunctionsandGraphsExample1",
@@ -11242,18 +11242,18 @@ var ptx_lunr_docs = [
   "body": "  Is a function? Why or why not?   "
 },
 {
-  "id": "FunctionsandGraphs-6-3-2-1",
+  "id": "sketch-quadratic",
   "level": "2",
-  "url": "FunctionsandGraphs.html#FunctionsandGraphs-6-3-2-1",
+  "url": "FunctionsandGraphs.html#sketch-quadratic",
   "type": "Exercise",
   "number": "4.2.4.2.1",
   "title": "",
   "body": "  Use your calculator to create a table of values for the function for the inputs or create the table yourself by hand. Then sketch a coordinate plane and plot these points on it. Use the points you plotted to sketch what the graph of appears to be.            "
 },
 {
-  "id": "FunctionsandGraphs-6-3-2-2",
+  "id": "sketch-linear",
   "level": "2",
-  "url": "FunctionsandGraphs.html#FunctionsandGraphs-6-3-2-2",
+  "url": "FunctionsandGraphs.html#sketch-linear",
   "type": "Exercise",
   "number": "4.2.4.2.2",
   "title": "",
@@ -11356,7 +11356,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "4.2.4.3.3",
   "title": "",
-  "body": "  Use your calculator to create a graph for the function whose graph you sketched in Exercise . Does the calculator's graph agree with your sketch?    The graph should match. (The scale may be different.)   "
+  "body": "  Use your calculator to create a graph for the function whose graph you sketched in . Does the calculator's graph agree with your sketch?    The graph should match. (The scale may be different.)   "
 },
 {
   "id": "FunctionsandGraphs-6-4-2-4",
@@ -11365,7 +11365,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "4.2.4.3.4",
   "title": "",
-  "body": "  Use your calculator to create a graph for the function whose graph you sketched in Exercise . Does the calculator's graph agree with your sketch?   "
+  "body": "  Use your calculator to create a graph for the function whose graph you sketched in . Does the calculator's graph agree with your sketch?   "
 },
 {
   "id": "FunctionsandGraphs-6-4-2-5",
@@ -11590,7 +11590,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "4.3",
   "title": "Solving Equations Graphically",
-  "body": " Solving Equations Graphically   Graphs are a powerful tool which we will exploit throughout this book. A particularly powerful use for graphs is as a tool to solve equations, particularly in cases where traditional algebra methods would be tedious or ineffective. In this chapter we will introduce this method and discuss when it is - and when it is not - a useful alternative.    Graphical Solution  We'll begin this chapter by showing how we could use a graph to solve a fairly simple equation. Consider, for example, the equation:   Now, it is not hard to solve this equation with traditional algebra. Add one to both sides, divide by two, and you can quickly conclude that the solution is . Fair enough. But we also could have seen this in another way.  The algebraic expression on the left side of that equation can be used to define a function, . Using the calculator, we can readily obtain a graph of this function (shown below in the standard window):   Graph of in the standard window    Now, remember that a graph for a function consists of all of its input-output pairs. For example, lies on this graph, because when you input into the function the resulting output is .  Now, solving the equation amounts to asking what value do we need to input into to get as the resulting output? We can find this by looking for the point on the graph where the output value is ; that is, where .  We could try to do this by tracing along the graph to get to the point we are seeking, but we can find it more efficiently in another way. If we consider the right side of the equation as also defining a function and graph that function, the result is just a flat horizontal line whose output value stays at no matter where we go on the input axis (shown below in the standard window):   Graph of in the standard window    Now, we can graph the right-side function and left-side function together. The Y= screen allows us to enter more than one function at once, so if we do this:   Entering two function in the calculator    And then we get both graphed together in the same window:   Graph of and in the standard window    Now, how does this help? Well, we are looking for the place where the output of is  or, in other words, where the graph of is at a height of . But the output of is always , or, in other words, the graph of is always at a height of . So, the point on the graph of that we are looking for is the point where the two graphs intersect!  The calculator has programs built in to find the intersection between two graphs. We'll walk through that right now, step-by-step.    Calculator:Intersection  In the top row of your calculator, you will see a key labeled TRACE which is marked above as CALC . Hit 2nd and then this key to reach the CALC menu. You should see this:   The \\quotes{CALC} menu    Now, select 5: Intersect and the graphs will appear:   The first step toward finding the intersection    Now we are ready to work through the calculator program to find the intersection. Because the calculator can store more than two graphs, the program first asks you to confirm which two graphs you want to intersect. (Unfortunately, you still have to do this even if you've only entered two!) The First curve? question at the bottom of the screen is asking you to confirm that one of the two graphs you want to intersect is indeed the one shown in the upper left-hand corner, Y1=2X-1 . (The word curve is an old-fashioned word for graph; for our purposes you can just read this as meaning the same thing as graph .) Since this is correct, you only need to hit Enter to confirm. The screen should now show this:   The second step toward finding the intersection    Since Y2=7 is indeed the other graph, hit Enter again to confirm.   The third step toward finding the intersection    The calculator is now asking for a guess. The calculator will find the intersection that is closest to the guess you enter here. Since there is only one intersection, this doesn't really matter, though when there is more than one intersection (which we will see an example of shortly) this step is important. Here, you can use the arrow keys to move the blob closer to the intersection if you like, but you can also just hit Enter without changing anything and let it go:   Found the intersection    So the intersection occurs at . Our goal though was to solve the original equation, so this is not quite the answer we were looking for. We set these graphs up so that the input ( ) value of their intersection would be the solution to the original equation. So, we conclude that the solution is: which agrees with the answer we got solving using traditional algebra.  Now, the equation in this example we've worked through was quite simple, chosen just to illustrate how the method works. Given the choice, you'd almost certainly not choose to use graphical solution for this one, since traditional algebra would have been much less work. The point, though, is that the graphing method works just as well if the algebra to solve the equations would be more demanding. We'll illustrate this with a few examples.    Solve     We begin by making each side of the equation a function, and entering them into the calculator. Remember that in the calculator the input variable must always be rewritten as X . So we enter:   Entering both sides of the equation    Running through the steps:   Select 2nd  TRACE (i.e. CALC ) > 5:Intersect     Hit Enter to confirm we want to use Y1=X+2    Hit Enter to confirm we want to use Y2=4(2X+1) – 2(3X – 1)    Hit Enter to agree to the suggested guess     We end up with:   The intersection on the calculator    From this we use the X-value of the intersection to conclude that the solution to the equation is   We can check this is by substituting it back into the original equation. (It's not a bad idea to do this, since even though the calculator will never make an error in finding the intersection, it is always possible that you might make a typographical error entering the formulas.) }    Solve . Round to two decimal places if necessary. This equation has two solutions.    Now, this is actually a problem that we cannot (yet) solve using traditional algebra, because if we try to put the terms together we are unable to do so, because we cannot put the and together – they are unlike terms. Graphical solution still works just fine though.  Starting with:   Entering both sides of the equation    Running the intersect program up to the Guess? step we get:   Finding an intersection    We can see there that there are two intersections between the graphs, meaning that our equation has more than one solution. We will need to run the intersect program twice, once to get each of the shown solutions. Now, use the arrow keys to move the blob closer to the intersection on the left. You don't have to worry about getting really close to it, you just need to be close enough that the calculator clearly understands which intersection you are after. Then hitting enter to confirm, you get:   First intersection    so one solution to the equation (rounded to two decimal places) is .  We now need to run through the program again. Once we get to the Guess step, we will need to use the arrow keys to move the blob closer to the intersection on the right. We end up with:   Second intersection    So the equation's two solutions are and . }    Window Setting for Graphical Solution  In all of the examples we've seen so far, we've been able to find the intersection(s) we were looking for within the standard window. Of course this won't always happen.  The standard window is usually a good place to start but if the graphs you see in the standard window don't intersect you'll have to change the window so that you can see the intersection. Fortunately, you're usually not flying blind when you do this. The graph you see in the standard window often will give you some hint about how you need to adjust.    Solve graphically    We start with the standard window:   Standard Window    We don't get an intersection in the standard window, but looking at the graphs but they do appear to be coming together. If we try to run the intersect program here, though we end up with this error:   Error screen    Not the most descriptive error code ever written, but this is the error you will get whenever you try to intersect two graphs that don't intersect within your window's interval of -values. The intersect program will only find the intersection if it occurs within the interval of -values that you have graphed. The calculator is not smart enough to know to look for an intersection outside that window.  But the intersection does exist. We just have to adjust our window to find it. Looking at the graphs, we can see that they appear to be getting closer together as we move up and to the right. So, we need to use a larger upper limit for both X and Y to find the intersection. We can't tell how much higher we need to go, but we can make a reasonable guess and adjust as needed. Let's try increasing both to :   Xmax, Ymax set from to     which gives us this view of the graphs:   New graph based on new window    It's not clear whether or not they actually intersect in this window. If you try to run the Intersect program, though, you'll see that they don't. It doesn't look like we need to go higher to get the intersection, but it does appear we need to go a bit farther to the right. So, adjusting Xmax up to, say, , and walking through the Intersect program we end up with:   New graph based on new window    So we can conclude the solution to this equation is . }  We don't always get enough of a hint from the standard window, though. Sometimes we need to actually take a look at some values of the two functions to get a sense of a window where we might see the graphs.    Solve     We start by entering the two sides of the equation as functions:   Treating both sides as functions in the calculator    But if we look at these graphs in the standard window we see nothing at all! These graphs both lie entirely outside the standard window.  To get a hint of where to look, we can create a table. It doesn't much matter what values we try - we're just trying to get any glimpse of the graphs – so we'll just use an automatic table starting at zero and going up in increments of one unit:   Treating both sides as functions in the calculator    From this we can see that if we are using X-values that fall within the standard window, the Y-values are much higher than the standard window. So, we might try something like switching to Ymin=0 and Ymax=50 , which gives us this view:   Treating both sides as functions in the calculator    Luckily, this view not only gives us a hint where the intersection might be, it actually includes it. Completing the process of finding the intersection, we get:   Treating both sides as functions in the calculator    allowing us to conclude that the solution is . }  Before concluding this discussion, there are a couple of additional points which we should address.  We saw in Example that it's possible for an equation to have multiple solutions. Which raises the question: how do we know in Examples and that we got all the solutions? We adjusted our window to find a solution ... but how do we know that we wouldn't find another if we looked elsewhere?  In both of these examples, though, we had first degree equations. We know from our prior experience of algebra that unless a first degree equation is inconsistent (no solutions) or an identity (everything is a solution) it will have one and only one solution. So, while we can't say for sure just by looking at the graphs whether or not there are other solutions out there, what we know about algebra assures us that we don't have to worry about this with these examples. For equations that are not first degree, such as the one in Example , you need to know more about how they behave algebraically and graphically to know how many solutions you are looking for. We will explore this in later chapters of this book; for the time being, if you are asked to solve an equation that is not first degree you will be given enough additional information to know whether or not you need to look for additional solutions.  Another comment needs to be made about the window adjustment. It actually is not necessary to see the intersection on your calculator screen to find the intersection! The calculator requires that the solution's input value fall inside the window in order to find the intersection, but it does not require the output value to fall within the window. Or, said another way, the calculator cannot find the intersection if it is to the right or left of the window, but it actually can find the intersection if it falls above or below the window. So sometimes if you don't have the intersection in the window but run the intersect program, you get the answer anyway. This actually would have happened in Example if we had not adjusted the window to see the intersection. But since you can't really rely on that happening, it's probably best to always try to get a window that the intersection falls within.  Sometimes you can get away with not seeing the intersection, sometimes you can't. It's safer to always try to get the intersection on screen before trying to find it.    When to Use a Graphical Solution  Graphical solution is a fantastically useful tool but it is not always the best approach. Often a graphical approach will allow you to solve an equation with much less effort than traditional algebra would require. And sometimes as we've seen it even opens up the possibility of solving equations we could not otherwise solve. But it's also often true that graphical solution is sometimes much more work than just working through the problem with algebra.  For example, let's reconsider the first equation we used as an example in this chapter:   This can be solved either way, but I think you'll agree that the work involved in solving this graphically was way more than the very minimal effort it takes to solve it with algebra. We used this simple equation as a first example to illustrate how graphical solution works, but in fact you almost certainly would not want to use graphical solution given the choice.  On the other hand, and equation like this one: seems like it would take a lot of effort to work through algebraically. While it would be a pain to type each side in to the calculator, that seems like less effort than slogging through clearing all those fractions. For this equation, graphing might be a better choice.  Of course, there's no hard and fast rule about this. Which method would be better to solve this one?   On the one hand, solving this with algebra is going to involve a lot of distributing and combining like terms. Solving graphically would avoid that work. On the other hand, though, putting each side of this equation into the Y= screen will involve a lot of typing, and even the slightest typographical error will throw everything off. And, those are all whole numbers, which are not too bad to work with. Which approach is better? That's really a judgment call – given the choice of methods to solve this problem, whichever one sounds preferable to you is probably the better choice for you. Someone else might choose differently, depending on their own experience and preferences.  Even though there are no absolute rules here, we can make some suggestions. In general:        Traditional algebra is preferable when:      A graphical solution may be preferable when:       The equation takes few algebraic steps.    The equation requires extensive simplification.      The numbers are whole numbers or convenient fractions or decimals.    The numbers are awkward decimals or fractions.      Large numbers make a suitable graphing window difficult to find.    A suitable graphing window is easy to find.      An exact answer is required.    A rounded answer is acceptable.      You know the required algebraic techniques.    The equation requires algebraic techniques you have not learned.       Which solution method would be the better bet for each of the following equations? Why?                             For this, traditional algebra is probably the better bet, since solving this equation would not require too many steps and would probably be less work than setting up and using a graph.     The numbers in this equation are awkward, and solving this using traditional algebra would require quite a few steps. Graphical solution would probably be less work, though it does require being very careful to avoid typos when entering the two sides into the calculator.     Here, the algebra required to solve this would not be terribly demanding. And since the numbers are so large it would be difficult to get an appropriate window setting for the graphs. Traditional algebra is almost certainly the better bet.     This one is really a matter of preference. Because of the fractions and the simplification required, solving this one with traditional algebra will require some effort. But the fractions are not that bad and the amount of simplification required won't be excessive so it is debatable whether that work is more or less effort than graphical solution. Either approach would be a reasonable choice.    Sometimes you might start with one approach, and then decide that maybe it wasn't the best approach after all. Don't be afraid to change tactics!  Suppose you set out to solve this equation graphically:   Doing so, in the standard window you'd end up with the graph:   A very hard to find intersection    Now, the two graphs don't intersect in this window, and it's hard to see which direction we should move if we want to find the intersection. The graphs are not coming together in any obvious way. Now you could spend hours driving yourself crazy trying to find an appropriate window to get the intersection. Or you could just decide that maybe graphical solution won't work so well after all.  Solving with algebra instead we get:   It turns out that this is an inconsistent equation: it has no solutions. You could have spent the rest of your life looking for that intersection, and you never would have found it. Stubbornly sticking with graphical solution here would have condemned you to an eternity of futility with your graphing calculator. The horror!  You might object, saying that you could have seen from the initial graphs that there would never be an intersection. The graphs certainly looked like they were parallel lines, which never intersect. Unfortunately, you can never tell that for sure just by looking at the graph. If you set out to graphically solve: your graphs also look like parallel lines   A very hard to find intersection    But in fact this equation does have a solution:   Just because you can't find an intersection doesn't mean that one doesn't exist. These graphs actually do intersect, but you'd have to extend your window all the way out to include within the window to find it. It would take you a very long time before you'd come up with that window.  If you first try graphical solution and can't find the intersection, it is incorrect to conclude that no intersection exists. It is, though, correct to conclude that maybe graphical solution isn't the way to go.  In the exercises, you will find many problems where you are specifically asked to use graphical solution. If you are specifically asked to solve graphically, make sure to do so, even if you'd rather use traditional algebra. It's important to get enough practice with this method to have it at the ready when you need it. In other exercises, though, you'll have the choice of methods. In these, and in the future, be flexible in your approach. As we've seen, there are times when graphical solution is by far the best approach, and other times where traditional algebra is the way to go. If you are comfortable with both approaches, you'll often be able to save yourself needless exertion by having the option of choosing the easier path.    Exercises   Graphical Solutions  Solve each of the following equations graphically. Some of these equations may have multiple solutions, but all solutions for these equations occur within the standard window. Round your answers to two decimal places if necessary.                                                                                       and               Window Setting for Graphical Solution  Solve each of the following equations graphically. You may need to adjust your window settings. Each of these equations has one and only one solution. Round your answers to two decimal places if necessary.                                                                                                                        When to use graphical solutions  For each of the following questions, decide whether you would rather try to solve using graphical solution or traditional algebra. Do not actually solve the equations. The better method is a matter of opinion, so there are no right or wrong answers, but you should explain your reasoning.          Graphically since the algebra looks lengthy.                  Algebraically, it looks quick to solve.                  Either, algebraically is reasonable and graphical would not take too long.                  Algebraically, as long as fractions are not terrible it is preferable                  Graphically, it is easier to find both solutions visually              Grab Bag  Solve each of these equations either graphically or using traditional algebra. Choose the most efficient solution method – do not work harder than you need to! Unless otherwise noted, each of these equations has only one solution. Round your answers to two decimal places if necessary.                                                                                    (NOTE: This equation has two solutions.)     and                     No Solutions            (NOTE: This equation has two solutions.)                                                       Suppose is a rule that takes equations as inputs and gives their solutions as outputs. Is is function? Why or why not?       "
+  "body": " Solving Equations Graphically   Graphs are a powerful tool which we will exploit throughout this book. A particularly powerful use for graphs is as a tool to solve equations, particularly in cases where traditional algebra methods would be tedious or ineffective. In this chapter we will introduce this method and discuss when it is - and when it is not - a useful alternative.    Graphical Solution  We'll begin this chapter by showing how we could use a graph to solve a fairly simple equation. Consider, for example, the equation:   Now, it is not hard to solve this equation with traditional algebra. Add one to both sides, divide by two, and you can quickly conclude that the solution is . Fair enough. But we also could have seen this in another way.  The algebraic expression on the left side of that equation can be used to define a function, . Using the calculator, we can readily obtain a graph of this function (shown below in the standard window):   Graph of in the standard window    Now, remember that a graph for a function consists of all of its input-output pairs. For example, lies on this graph, because when you input into the function the resulting output is .  Now, solving the equation amounts to asking what value do we need to input into to get as the resulting output? We can find this by looking for the point on the graph where the output value is ; that is, where .  We could try to do this by tracing along the graph to get to the point we are seeking, but we can find it more efficiently in another way. If we consider the right side of the equation as also defining a function and graph that function, the result is just a flat horizontal line whose output value stays at no matter where we go on the input axis (shown below in the standard window):   Graph of in the standard window    Now, we can graph the right-side function and left-side function together. The Y= screen allows us to enter more than one function at once, so if we do this:   Entering two function in the calculator    And then we get both graphed together in the same window:   Graph of and in the standard window    Now, how does this help? Well, we are looking for the place where the output of is  or, in other words, where the graph of is at a height of . But the output of is always , or, in other words, the graph of is always at a height of . So, the point on the graph of that we are looking for is the point where the two graphs intersect!  The calculator has programs built in to find the intersection between two graphs. We'll walk through that right now, step-by-step.    Calculator:Intersection  In the top row of your calculator, you will see a key labeled TRACE which is marked above as CALC . Hit 2nd and then this key to reach the CALC menu. You should see this:   The \\quotes{CALC} menu    Now, select 5: Intersect and the graphs will appear:   The first step toward finding the intersection    Now we are ready to work through the calculator program to find the intersection. Because the calculator can store more than two graphs, the program first asks you to confirm which two graphs you want to intersect. (Unfortunately, you still have to do this even if you've only entered two!) The First curve? question at the bottom of the screen is asking you to confirm that one of the two graphs you want to intersect is indeed the one shown in the upper left-hand corner, Y1=2X-1 . (The word curve is an old-fashioned word for graph; for our purposes you can just read this as meaning the same thing as graph .) Since this is correct, you only need to hit Enter to confirm. The screen should now show this:   The second step toward finding the intersection    Since Y2=7 is indeed the other graph, hit Enter again to confirm.   The third step toward finding the intersection    The calculator is now asking for a guess. The calculator will find the intersection that is closest to the guess you enter here. Since there is only one intersection, this doesn't really matter, though when there is more than one intersection (which we will see an example of shortly) this step is important. Here, you can use the arrow keys to move the blob closer to the intersection if you like, but you can also just hit Enter without changing anything and let it go:   Found the intersection    So the intersection occurs at . Our goal though was to solve the original equation, so this is not quite the answer we were looking for. We set these graphs up so that the input ( ) value of their intersection would be the solution to the original equation. So, we conclude that the solution is: which agrees with the answer we got solving using traditional algebra.  Now, the equation in this example we've worked through was quite simple, chosen just to illustrate how the method works. Given the choice, you'd almost certainly not choose to use graphical solution for this one, since traditional algebra would have been much less work. The point, though, is that the graphing method works just as well if the algebra to solve the equations would be more demanding. We'll illustrate this with a few examples.    Solve     We begin by making each side of the equation a function, and entering them into the calculator. Remember that in the calculator the input variable must always be rewritten as X . So we enter:   Entering both sides of the equation    Running through the steps:   Select 2nd  TRACE (i.e. CALC ) > 5:Intersect     Hit Enter to confirm we want to use Y1=X+2    Hit Enter to confirm we want to use Y2=4(2X+1) – 2(3X – 1)    Hit Enter to agree to the suggested guess     We end up with:   The intersection on the calculator    From this we use the X-value of the intersection to conclude that the solution to the equation is   We can check this is by substituting it back into the original equation. (It's not a bad idea to do this, since even though the calculator will never make an error in finding the intersection, it is always possible that you might make a typographical error entering the formulas.) }    Solve . Round to two decimal places if necessary. This equation has two solutions.    Now, this is actually a problem that we cannot (yet) solve using traditional algebra, because if we try to put the terms together we are unable to do so, because we cannot put the and together – they are unlike terms. Graphical solution still works just fine though.  Starting with:   Entering both sides of the equation    Running the intersect program up to the Guess? step we get:   Finding an intersection    We can see there that there are two intersections between the graphs, meaning that our equation has more than one solution. We will need to run the intersect program twice, once to get each of the shown solutions. Now, use the arrow keys to move the blob closer to the intersection on the left. You don't have to worry about getting really close to it, you just need to be close enough that the calculator clearly understands which intersection you are after. Then hitting enter to confirm, you get:   First intersection    so one solution to the equation (rounded to two decimal places) is .  We now need to run through the program again. Once we get to the Guess step, we will need to use the arrow keys to move the blob closer to the intersection on the right. We end up with:   Second intersection    So the equation's two solutions are and . }    Window Setting for Graphical Solution  In all of the examples we've seen so far, we've been able to find the intersection(s) we were looking for within the standard window. Of course this won't always happen.  The standard window is usually a good place to start but if the graphs you see in the standard window don't intersect you'll have to change the window so that you can see the intersection. Fortunately, you're usually not flying blind when you do this. The graph you see in the standard window often will give you some hint about how you need to adjust.    Solve graphically    We start with the standard window:   Standard Window    We don't get an intersection in the standard window, but looking at the graphs but they do appear to be coming together. If we try to run the intersect program here, though we end up with this error:   Error screen    Not the most descriptive error code ever written, but this is the error you will get whenever you try to intersect two graphs that don't intersect within your window's interval of -values. The intersect program will only find the intersection if it occurs within the interval of -values that you have graphed. The calculator is not smart enough to know to look for an intersection outside that window.  But the intersection does exist. We just have to adjust our window to find it. Looking at the graphs, we can see that they appear to be getting closer together as we move up and to the right. So, we need to use a larger upper limit for both X and Y to find the intersection. We can't tell how much higher we need to go, but we can make a reasonable guess and adjust as needed. Let's try increasing both to :   Xmax, Ymax set from to     which gives us this view of the graphs:   New graph based on new window    It's not clear whether or not they actually intersect in this window. If you try to run the Intersect program, though, you'll see that they don't. It doesn't look like we need to go higher to get the intersection, but it does appear we need to go a bit farther to the right. So, adjusting Xmax up to, say, , and walking through the Intersect program we end up with:   New graph based on new window    So we can conclude the solution to this equation is . }  We don't always get enough of a hint from the standard window, though. Sometimes we need to actually take a look at some values of the two functions to get a sense of a window where we might see the graphs.    Solve     We start by entering the two sides of the equation as functions:   Treating both sides as functions in the calculator    But if we look at these graphs in the standard window we see nothing at all! These graphs both lie entirely outside the standard window.  To get a hint of where to look, we can create a table. It doesn't much matter what values we try - we're just trying to get any glimpse of the graphs – so we'll just use an automatic table starting at zero and going up in increments of one unit:   Treating both sides as functions in the calculator    From this we can see that if we are using X-values that fall within the standard window, the Y-values are much higher than the standard window. So, we might try something like switching to Ymin=0 and Ymax=50 , which gives us this view:   Treating both sides as functions in the calculator    Luckily, this view not only gives us a hint where the intersection might be, it actually includes it. Completing the process of finding the intersection, we get:   Treating both sides as functions in the calculator    allowing us to conclude that the solution is . }  Before concluding this discussion, there are a couple of additional points which we should address.  We saw in Example that it's possible for an equation to have multiple solutions. Which raises the question: how do we know in Examples and that we got all the solutions? We adjusted our window to find a solution ... but how do we know that we wouldn't find another if we looked elsewhere?  In both of these examples, though, we had first degree equations. We know from our prior experience of algebra that unless a first degree equation is inconsistent (no solutions) or an identity (everything is a solution) it will have one and only one solution. So, while we can't say for sure just by looking at the graphs whether or not there are other solutions out there, what we know about algebra assures us that we don't have to worry about this with these examples. For equations that are not first degree, such as the one in Example , you need to know more about how they behave algebraically and graphically to know how many solutions you are looking for. We will explore this in later chapters of this book; for the time being, if you are asked to solve an equation that is not first degree you will be given enough additional information to know whether or not you need to look for additional solutions.  Another comment needs to be made about the window adjustment. It actually is not necessary to see the intersection on your calculator screen to find the intersection! The calculator requires that the solution's input value fall inside the window in order to find the intersection, but it does not require the output value to fall within the window. Or, said another way, the calculator cannot find the intersection if it is to the right or left of the window, but it actually can find the intersection if it falls above or below the window. So sometimes if you don't have the intersection in the window but run the intersect program, you get the answer anyway. This actually would have happened in Example if we had not adjusted the window to see the intersection. But since you can't really rely on that happening, it's probably best to always try to get a window that the intersection falls within.  Sometimes you can get away with not seeing the intersection, sometimes you can't. It's safer to always try to get the intersection on screen before trying to find it.    When to Use a Graphical Solution  Graphical solution is a fantastically useful tool but it is not always the best approach. Often a graphical approach will allow you to solve an equation with much less effort than traditional algebra would require. And sometimes as we've seen it even opens up the possibility of solving equations we could not otherwise solve. But it's also often true that graphical solution is sometimes much more work than just working through the problem with algebra.  For example, let's reconsider the first equation we used as an example in this chapter:   This can be solved either way, but I think you'll agree that the work involved in solving this graphically was way more than the very minimal effort it takes to solve it with algebra. We used this simple equation as a first example to illustrate how graphical solution works, but in fact you almost certainly would not want to use graphical solution given the choice.  On the other hand, and equation like this one: seems like it would take a lot of effort to work through algebraically. While it would be a pain to type each side in to the calculator, that seems like less effort than slogging through clearing all those fractions. For this equation, graphing might be a better choice.  Of course, there's no hard and fast rule about this. Which method would be better to solve this one?   On the one hand, solving this with algebra is going to involve a lot of distributing and combining like terms. Solving graphically would avoid that work. On the other hand, though, putting each side of this equation into the Y= screen will involve a lot of typing, and even the slightest typographical error will throw everything off. And, those are all whole numbers, which are not too bad to work with. Which approach is better? That's really a judgment call – given the choice of methods to solve this problem, whichever one sounds preferable to you is probably the better choice for you. Someone else might choose differently, depending on their own experience and preferences.  Even though there are no absolute rules here, we can make some suggestions. In general:        Traditional algebra is preferable when:      A graphical solution may be preferable when:       The equation takes few algebraic steps.    The equation requires extensive simplification.      The numbers are whole numbers or convenient fractions or decimals.    The numbers are awkward decimals or fractions.      Large numbers make a suitable graphing window difficult to find.    A suitable graphing window is easy to find.      An exact answer is required.    A rounded answer is acceptable.      You know the required algebraic techniques.    The equation requires algebraic techniques you have not learned.       Which solution method would be the better bet for each of the following equations? Why?                             For this, traditional algebra is probably the better bet, since solving this equation would not require too many steps and would probably be less work than setting up and using a graph.     The numbers in this equation are awkward, and solving this using traditional algebra would require quite a few steps. Graphical solution would probably be less work, though it does require being very careful to avoid typos when entering the two sides into the calculator.     Here, the algebra required to solve this would not be terribly demanding. And since the numbers are so large it would be difficult to get an appropriate window setting for the graphs. Traditional algebra is almost certainly the better bet.     This one is really a matter of preference. Because of the fractions and the simplification required, solving this one with traditional algebra will require some effort. But the fractions are not that bad and the amount of simplification required won't be excessive so it is debatable whether that work is more or less effort than graphical solution. Either approach would be a reasonable choice.    Sometimes you might start with one approach, and then decide that maybe it wasn't the best approach after all. Don't be afraid to change tactics!  Suppose you set out to solve this equation graphically:   Doing so, in the standard window you'd end up with the graph:   A very hard to find intersection    Now, the two graphs don't intersect in this window, and it's hard to see which direction we should move if we want to find the intersection. The graphs are not coming together in any obvious way. Now you could spend hours driving yourself crazy trying to find an appropriate window to get the intersection. Or you could just decide that maybe graphical solution won't work so well after all.  Solving with algebra instead we get:   It turns out that this is an inconsistent equation: it has no solutions. You could have spent the rest of your life looking for that intersection, and you never would have found it. Stubbornly sticking with graphical solution here would have condemned you to an eternity of futility with your graphing calculator. The horror!  You might object, saying that you could have seen from the initial graphs that there would never be an intersection. The graphs certainly looked like they were parallel lines, which never intersect. Unfortunately, you can never tell that for sure just by looking at the graph. If you set out to graphically solve: your graphs also look like parallel lines   A very hard to find intersection    But in fact this equation does have a solution:   Just because you can't find an intersection doesn't mean that one doesn't exist. These graphs actually do intersect, but you'd have to extend your window all the way out to include within the window to find it. It would take you a very long time before you'd come up with that window.  If you first try graphical solution and can't find the intersection, it is incorrect to conclude that no intersection exists. It is, though, correct to conclude that maybe graphical solution isn't the way to go.  In the exercises, you will find many problems where you are specifically asked to use graphical solution. If you are specifically asked to solve graphically, make sure to do so, even if you'd rather use traditional algebra. It's important to get enough practice with this method to have it at the ready when you need it. In other exercises, though, you'll have the choice of methods. In these, and in the future, be flexible in your approach. As we've seen, there are times when graphical solution is by far the best approach, and other times where traditional algebra is the way to go. If you are comfortable with both approaches, you'll often be able to save yourself needless exertion by having the option of choosing the easier path.    Exercises   Graphical Solutions  Solve each of the following equations graphically. Some of these equations may have multiple solutions, but all solutions for these equations occur within the standard window. Round your answers to two decimal places if necessary.                                                                                       and               Window Setting for Graphical Solution  Solve each of the following equations graphically. You may need to adjust your window settings. Each of these equations has one and only one solution. Round your answers to two decimal places if necessary.                                                                                                                        When to use graphical solutions  For each of the following questions, decide whether you would rather try to solve using graphical solution or traditional algebra. Do not actually solve the equations. The better method is a matter of opinion, so there are no right or wrong answers, but you should explain your reasoning.          Graphically since the algebra looks lengthy.                  Algebraically, it looks quick to solve.                  Either, algebraically is reasonable and graphical would not take too long.                  Algebraically, as long as fractions are not terrible it is preferable                  Graphically, it is easier to find both solutions visually              Grab Bag  Solve each of these equations either graphically or using traditional algebra. Choose the most efficient solution method – do not work harder than you need to! Unless otherwise noted, each of these equations has only one solution. Round your answers to two decimal places if necessary.                                                                                    (NOTE: This equation has two solutions.)     and                   No Solutions       (This equation has two solutions.)                                                        Suppose is a rule that takes equations as inputs and gives their solutions as outputs. Is is function? Why or why not?       "
 },
 {
   "id": "SolvingEquationsGraphically-3-5",
@@ -12241,83 +12241,83 @@ var ptx_lunr_docs = [
   "body": "     (NOTE: This equation has two solutions.)     and    "
 },
 {
-  "id": "SolvingEquationsGraphically-6-5-4-1",
+  "id": "SolvingEquationsGraphically-6-5-3-10",
   "level": "2",
-  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-4-1",
+  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-3-10",
   "type": "Exercise",
-  "number": "4.3.4.4.1",
+  "number": "4.3.4.4.10",
   "title": "",
   "body": "      "
 },
 {
-  "id": "SolvingEquationsGraphically-6-5-4-2",
+  "id": "SolvingEquationsGraphically-6-5-3-11",
   "level": "2",
-  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-4-2",
+  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-3-11",
   "type": "Exercise",
-  "number": "4.3.4.4.2",
+  "number": "4.3.4.4.11",
   "title": "",
   "body": "       No Solutions   "
 },
 {
-  "id": "SolvingEquationsGraphically-6-5-4-3",
+  "id": "SolvingEquationsGraphically-6-5-3-12",
   "level": "2",
-  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-4-3",
+  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-3-12",
   "type": "Exercise",
-  "number": "4.3.4.4.3",
+  "number": "4.3.4.4.12",
   "title": "",
-  "body": "      "
+  "body": "   (This equation has two solutions.)   "
 },
 {
-  "id": "SolvingEquationsGraphically-6-5-6-1",
+  "id": "SolvingEquationsGraphically-6-5-3-13",
   "level": "2",
-  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-6-1",
+  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-3-13",
   "type": "Exercise",
-  "number": "4.3.4.4.1",
-  "title": "",
-  "body": "           "
-},
-{
-  "id": "SolvingEquationsGraphically-6-5-6-2",
-  "level": "2",
-  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-6-2",
-  "type": "Exercise",
-  "number": "4.3.4.4.2",
-  "title": "",
-  "body": "      "
-},
-{
-  "id": "SolvingEquationsGraphically-6-5-6-3",
-  "level": "2",
-  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-6-3",
-  "type": "Exercise",
-  "number": "4.3.4.4.3",
+  "number": "4.3.4.4.13",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsGraphically-6-5-6-4",
+  "id": "SolvingEquationsGraphically-6-5-3-14",
   "level": "2",
-  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-6-4",
+  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-3-14",
   "type": "Exercise",
-  "number": "4.3.4.4.4",
+  "number": "4.3.4.4.14",
   "title": "",
   "body": "      "
 },
 {
-  "id": "SolvingEquationsGraphically-6-5-6-5",
+  "id": "SolvingEquationsGraphically-6-5-3-15",
   "level": "2",
-  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-6-5",
+  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-3-15",
   "type": "Exercise",
-  "number": "4.3.4.4.5",
+  "number": "4.3.4.4.15",
   "title": "",
   "body": "           "
 },
 {
-  "id": "SolvingEquationsGraphically-6-5-6-6",
+  "id": "SolvingEquationsGraphically-6-5-3-16",
   "level": "2",
-  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-6-6",
+  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-3-16",
   "type": "Exercise",
-  "number": "4.3.4.4.6",
+  "number": "4.3.4.4.16",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "SolvingEquationsGraphically-6-5-3-17",
+  "level": "2",
+  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-3-17",
+  "type": "Exercise",
+  "number": "4.3.4.4.17",
+  "title": "",
+  "body": "           "
+},
+{
+  "id": "SolvingEquationsGraphically-6-5-3-18",
+  "level": "2",
+  "url": "SolvingEquationsGraphically.html#SolvingEquationsGraphically-6-5-3-18",
+  "type": "Exercise",
+  "number": "4.3.4.4.18",
   "title": "",
   "body": "  Suppose is a rule that takes equations as inputs and gives their solutions as outputs. Is is function? Why or why not?   "
 },
@@ -12328,7 +12328,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "4.4",
   "title": "Functions and Mathematical Models",
-  "body": " Functions and Mathematical Models   A function does not have to be useful. If a rule gives one and only one output for each input, it's a function. A useful application is not required. is a perfectly good function because whenever you square a number you get one and only one result. This is true regardless of whether or not we have any useful reason for squaring numbers.  We make no apologies for sometimes doing mathematics with no obvious application to develop and practice ideas, skills and techniques (just as a football coach makes no apologies for running drills and doing exercises that are not themselves actually part of any football game). But we also do want to keep in mind that most people study mathematics because it is useful for something else they want or need to do!    Functions as Mathematical Models  When we use mathematical tools to describe something about the world, we say we are using a mathematical model . Mathematical Model Functions are a natural tool for mathematical modeling.  Suppose, for example, that you are pumping water out to drain a swimming pool. The pool started out full, with a volume of 7200 gallons of water, and the pump is pulling out a steady 20 gallons per minute. There is a relationship here between the time that has passed since the pump started and the remaining volume of the pool, and we would like to be able to set up a mathematical model for this relationship using a function.  To do this we first need to decide which quantity should be the input and which should be the output. The more natural way to do this would be to treat volume as a function of time, since the volume is changing as the time changes. Also, at any given time the pool can only have one volume (i.e. it is impossible for the pool to have two different volumes at the same time!), so we know setting things up this way will meet the requirements of a function. So our mathematical model would be based on a function like this:   Could we do it the other way around? Sometimes we can set up a model with inputs and outputs switched, and which way we do it depends on which approach we find more convenient or useful. Sometimes we can't because the model only works as a function one way, In this example, we would run into some trouble if we tried to set things up with time as a function of volume, like this:   The problem is that the pool actually will have the same volume at two different times. When will the pool be empty? Well, it will be empty at the moment the pump finishes draining it. But it will also be empty a minute after that! So, if you input a volume of zero gallons, you could get more than one output of time when the volume is zero gallons. When is the pool full? Well, it's full when the pump first starts to run, but it also was full a minute before that. So we run into the same problem there as well.  We could work around this if we had to, for example by adding that we only want to know the time while the pump is running that the pool is at the input volume. So, it actually might be possible to set up a function model with time as a function of volume, but this makes things much more complicated. So our original plan of setting up a model with volume as a function of time seems the best bet.    To set up a function to mathematically model each of the following, which quantity is the more natural choice for input and which is the more natural choice for output? Explain your reasoning, and state your answer in the form should be a function of .   You are shooting a model rocket upward, and measuring its height over the course of its flight.    Your monthly electric bill is based on the amount of electricity you use.         The two quantities are time since launch and height. It is probably more natural to think of height as a function of time (i.e. you input time and the model tells you the rocket's height). This also works as a function, because at each time (input) the rocket can only be at one height (output) - the rocket can't be in two different places at once. On the other hand, if we try to use height as the input, we run into trouble, since the rocket will be at the same height at more than one time. If you ask, say, when the rocket will be feet above the ground, there can be two different answers: when it reaches that height on the way up and also on the way down. So we cannot have a function that uses height as the input and gives time as the output. So, we must set this up with time as the input and height as the output. In other words, height should be a function of time.    This could probably be set up either way. If you use a certain amount of electricity, the utility company will send you one and only one bill for that use - they never send you two different bills and let you pick which you want to pay. So if we input electric use, we get one and only one bill amount. On the other hand, if we know your bill for the month, there probably is only one amount of electric use that would give you that bill, since if you use less it would probably be lower and if you use more it will probably be higher. So, we could probably set this up with bill as input and electric use as output. It seems more natural though, to set up the function like this: because this more closely reflects the way you are most likely to look at this relationship. In reality, you use a certain amount of electricity and then the utility uses that information to determine your bill. The other way around - taking the amount of your bill and using it to determine how much electricity you use - could make sense if you were thinking about managing your electric use to fit a budget, but is a less natural way of looking at things. So, we would probably set this model up with the bill amount being a function of electric use.    Once we have determined our input and output, we next need to find a formula or other rule that fits the scenario we are trying to model. Finding formulas to suit mathematical models will be a major topic of the rest of this course and book, so we won't get too deeply into that quite yet. You are not expected to come up with formulas on your own yet. For the swimming pool problem, we will note here that the pool starts with gallons and since it is pumping at a rate of gallons per minute, after minutes gallons will have been pumped out. Putting that together, it turns out that the volume of water in the pool as a function of time since the pump was turned on can be mathematically modeled with the function where is the volume of water after minutes of pumping and is the minutes the pump has been running.  While we are not going to spend much time trying to find formulas yet, we are interested in how a formula can be used to get information about the relationship we are mathematically modeling. Suppose, for example, we want to know how much water will be left in the pool after one hour. We can use this model to answer this question. Time is the input for this function, so we can input into it a time of one hour. Since is the time in minutes, this means we need to input (since an hour is minutes). So, doing this we get:   The output we get from the model is a value of . Since the output is the gallons of water left in the pool, we can conclude that after the pump has been running for an hour, the volume of water in the pool is gallons. Or, phrased a little more naturally, there are gallons of water left in the pool after the pump has been running for one hour.     Suppose that your electric bill in dollars as a function of your monthly electric usage in kilowatt hours is given by . Determine your electric bill if you use kilowatt hours.    Since usage is the input, we need to input into our function model. So:   Interpreting this we would say something like this: if you use kilowatt hours, your bill will be . }    Suppose that the height of a toy rocket in feet seconds after it is launched is given by the function . What is the rocket's height seconds after launch?    Since time is the input, we know we need to input into our function model:   Of course, is not a very good answer to the question asked; if you asked someone what the rocket's height would be and they answered you'd probably find that a weird way of answering your question! Interpreting the function to answer the question in a reasonable way, we would say something like this: the height of the rocket seconds after launch will be feet. }  In both of the examples, we knew the input and used our model to get the output. That is usually the way we want our mathematical models to work. It only makes sense that we would want functions set up to take as input the information we are most likely to start with, and give as output the information we are seeking. However, it doesn't always work that way!  Returning to our pool example, suppose we want to know how long it will take to completely pump the water out of the pool? In other words, we want to know when the volume of the pool reaches zero. So we know the volume (the function's output) and want to know the time (the function's input). Even though this is kind of backwards from the way we set up our function, we can still figure this out. Here, we know the volume (output) needs to be zero, so we plug in for the output: and then solve the equation we get using algebra:   So, the time when we reach a volume of gallons is minutes. So we might say the pool will be empty after minutes of pumping. Even better, since the amount of time is longer than we usually measure in minutes, we might convert this to hours. Since there are 60 minutes per hour, there are 360 = 6 hours here, so an even better answer might be the pool will be emptied after 6 hours of pumping .    Suppose that your electric bill in dollars as a function of your monthly electric usage in kilowatt hours is given by . If your electric bill last month was , how much electricity did you use?    Since we know the bill (output) is , we plug into our model and solve to find :   So, in answer to the original question: if your bill was you must have used kilowatt hours of electricity. }  Since function formulas are set up to give an output when you plug in an input, when we do the opposite we always end up with an equation to solve. Sometimes, as in the preceding example, we can do this effectively with algebra. Other times, as in the following example, we may need to call on graphical solution.    Suppose that the height of a toy rocket in feet seconds after it is launched is given by the function . When is the rocket feet above the ground (rounded to two decimal places if necessary)?    We know the height (output) we want, so we plug in to get the equation:   Now, if we use the standard window, we don't wind up with a very helpful view of this graph. What window should be use? We know something about the equation we are trying to solve here; we know that the input represents time since launch, and the output represents height of the toy rocket. This gives us good hints about how to adjust out window.  For the input values, we are looking at values that might make sense for the time when the rocket is at feet. Now, we don't know when this actually happens, of course, but we do have some sense of what is reasonable. Certainly the rocket can't possibly have been at feet before it was launched, so it makes no sense to look at input values less than zero. How long might it take for the rocket to hit feet? We can make a reasonable guess (knowing that if the graph doesn't look reasonable based on this guess we can always change it.) Let's say we guess 3 seconds.  For the output window, we know we are looking for a height of feet, which tells us we certainly want to have a window that includes . Since we are talking about shooting a rocket off the ground, it seems reasonable to look at heights from to a bit above , say .  So, we set our window to be:   Window Settings    Giving the resulting graph:   Graph for and    Which, using graphical solution, gives us the solution : the rocket reaches feet above the ground seconds after launch.  Now, we are not done! This model represents the flight of a toy rocket. We've found then it hits feet on the way up, but common sense tells us that it will also hit on the way down, which we do not see in our graph. It must be that the rocket falls to feet some time after seconds as well, so we need to extend our input (X) maximum to see this. We can also tell from looking at our graph that the rocket actually goes higher than feet, so we may want to increase the output (Y) maximum as well – though this is not really necessary to solve the equation, doing so may make us feel better about the graph we're using.  So, adjusting out window out a ways, such as:   Adjusting Window Settings    We get a new view of the graph:   Graph for and    And solving for that second intersection we get   So we conclude that the rocket is feet above the ground seconds after launch on the way up, and seconds after launch on the way down. }  Having a mathematical model actually makes graphical solution easier! In this example, it both helped us figure out an appropriate window, and also tipped us off that the one intersection we say in our first window wasn't the only solution.  Don't worry about picking precisely the right window with these types of problems; there is no absolutely right window. Example could have been done just as well with some different window choices. How did we know to try a max of 3 seconds on the first try, as opposed to 5 seconds or 2 seconds? We didn't! It was just a reasonable thing to try as a first attempt. Your goal should be to make a reasonable, educated guess, and if that guess turns out not to fit what the facts should be, to adjust it. But you are not guessing blindly when you have a mathematical model; the meaning of the model can and should give you hints.    Interpreting Function Notation  If you are given information about a function used in a mathematical model, you do not necessarily need to know the formula or rule for that function in order to interpret that information. It is possible, and desirable, to translate between function notation and interpretations, regardless of whether we have a formula.  For example, suppose you are told that the function gives the volume of water (in gallons) in a pool as a function of time in minutes since we began pumping water out of the pool, and suppose you are also told . You do not need the formula to interpret what that means!  You know that volume of water is a function of time, and so that means time is the input and water is the output (because it is always output is a function of input .)  You also know that function notation is always . So:   So in the input and input is time, so that must mean 10 minutes . Likewise, is the output and output is volume of water, so that must mean 7000 gallons . Putting these facts together, we can interpret that as saying when time is 10 minutes, the volume of water is 7000 gallons . Since that's kind of an awkward way of saying it, though, we might want to rephrase that a little more naturally as something like:   after 10 minutes of pumping, 7000 gallons of water is left in the pool .  We can go the other way too. Suppose you know that there are 4800 gallons of water left after 2 hours (120 minutes). Time is the input, so the input is 120. Volume is the output, so the output is 4800 gallons. So, following the format we can write this in function notation as: .    The amount of yeast (in teaspoons) needed for bread dough is a function of the amount of dough being made (in pounds). Interpret      Yeast is a function of dough here, so yeast is the output and dough is the input. Also, so is the output value and is the input value.  Putting this together means we have pounds of dough and teaspoons of yeast. Phrasing this in a reasonable way gives an answer something like you need 6 teaspoons of yeast to make 4 pounds of dough . }    A realtor's commission is a function of the selling price of the real estate sold. Suppose the realtor receives for selling a property for . Express this in function notation. Assume the function's name is .     Commission is a function of selling price so commission is the output and selling price is the input.  Also , so following this format we would write . }    Relevant Domain and Range   Function Relevant Domain  Function Relevant Range We have previously defined domain to be the set of all the inputs for a function. Most of the functions we are interested in for this course involve numerical values, and as we've seen the domain for these functions will usually be all real numbers (except where we need to restrict the domain to avoid dividing by zero or taking the square root of a negative.)  So, for example, the domain of the function would be all real numbers, since we can plug in any real number for , evaluate the result, and get one and only one output. So, for examples, , , , and would all be in the domain of this function, since these are all real numbers which can be substituted into the formula and give one and only one output as a result.  When we are looking at functions as purely abstract things, our only concern is whether or not we get a single output for a given input. When we are using functions as mathematical models, though, that's not all that we care about. The function mentioned above you no doubt will recognize as the pool-draining function we've been using in this chapter. In that model, is not just the value you input – it actually represents something. Plugging in means that we are looking at what happens when no time has passed, when the pump is just first turned on. Plugging in means that we are looking at what happens after minutes.  And so plugging in means that we are looking at what happens after the pump has been running for five billion minutes. This poses no problem with the formula – we can plug that in and evaluate the result just fine – but does that actually make any sense? Does really make any sense? Would we really plug this in to use our model to find how much water was in the pool minutes before the pump is turned on? Again, there's no problem doing the calculation – but do we really expect that calculation to tell us anything worthwhile?  In the context of pumping water out of the pool, it really only makes sense to look at times between when the pump is first switched on and when the pool is completely drained. The pump is switched on at time and, we calculated earlier in this section, the pool is fully drained at time .  So realistically speaking, the domain for the function in this mathematical model would be all real numbers between and inclusive, which we would write as   So, we really have two different domains for this function. The domain in the abstract sense is all real numbers, because any real number can be input into the function and give one and only one output. When we say domain in mathematics, this is what we are talking about.  The domain in the sense of things that we actually would meaningfully input into this model, though, is this more limited one. We call this the relevant domain. So, for the function the domain is all real numbers. For this function within the mathematical model we are discussing, the relevant domain is all real numbers from to inclusive.  We do something similar with range. The range is the set of all outputs for the function. We didn't spend much time finding function's ranges, because that really requires more advanced algebra tools. But the relevant range for a given mathematical model is often easier to determine. In our swimming pool example, the output represents the gallons of water in the pool. We know that the pool starts with gallons and we are draining it, so we would expect that any volume between and gallons would be a reasonable output to get. So the relevant range would be   We won't worry about what the range of this function is in the abstract sense here, other than to note that it would include plenty of values that would make no sense as the volume of water in the pool. For example, if you solve the equation you get an answer, so would be in the range of this function, since solving this equation shows that it is possible to get as an output. But it certainly it makes no sense to ask when there are negative two million gallons of water in the pool.  In the pool-draining example it is pretty clear what the relevant domain and relevant range must be. The action starts when the pump is turned on and ends when the pool is drained, and that determines the relevant domain and relevant range. This is not always so clear cut; sometimes the line between what would be reasonable and what wouldn't is fuzzy, and we have to accept some ambiguity. The following example will illustrate:    The speed limit on the Pennsylvania Turnpike is mph. The fine for speeding as a function of how fast you were going is given by the function    Regarded as an abstract function, what is the domain of ?    What would be a reasonable choice for the relevant domain and relevant range for this function as a mathematical model?         Any real number could be input into this formula to get one and only one output. So the domain is all real numbers.    Since fine is a function of speed, the input is speed and the output is the fine. So, the relevant domain would consist of all possible speeds you could be going when caught speeding. Since the speed limit is mph, you could not be caught speeding unless your speed was at least mph. Realistically, though, you almost certainly wouldn't get a ticket for doing, say or mph. But it's not really possible to say exactly where the cut off is. It might be reasonable to use a lower limit of or mph, or to just keep it simple and use a lower limit of mph anyway, since even though you're not likely to be stopped for speeding going slightly over 65, you could be. We'll use a lower limit of 65. At the upper end, clearly there are some speeds that you could not possibly reach. I think it's pretty clear for example that no one will get a ticket for going mph! Even mph is not a realistic possibility. But is mph possible? Well, not in my car, but yes it is possible that a car could be going that fast. mph? That's pushing it, but is it possible? Sure. mph? Unlikely, but not out of the question. What is the absolute upper limit? It's really not possible to say. Clearly, the relevant domain has some upper limit, and it's probably somewhere in the low 's, but it's impossible to say exactly where it is. We'll use an upper limit of mph. Putting this all together, we get a relevant domain of or . This is a good answer – but it is not the only possible good answer. We did not include 65 since going exactly 65 would not be speeding, but it would still not be entirely unreasonable to include it and give the relevant domain as or . Also, as we discussed, a different lower or upper limit could be used. It would also be reasonable to give an answer of or for example. As long as the lower and upper bounds for the relevant domain make sense as lower and upper bounds for how fast you could be going when stopped for speeding, you've got a reasonable relevant domain. The relevant range has the same issues – there is not a single correct answer for this. But, the fine does depend on speed, so our relevant range should be consistent with the speeds we included in our relevant domain. The fine goes up with higher speeds, so the lowest fine would be the fine based on the lowest speed, and the highest fine would be based on the highest speed. Since we used as the lower limit for speeds, we should use as the lower limit for fines, since would be the fine for that speed. For the upper limit of , the fine would be dollars. So our relevant range would be or . (If we used a different relevant domain, we would set up the relevant range based on that.)    Graphing can also be a useful tool in determining relevant domains and ranges.    A toy rocket is launched from the ground. Suppose that the height of a toy rocket in feet seconds after it is launched is given by the function . What would be reasonable choices for the relevant domain and relevant range of this function?    Time is the input and height is the output. The relevant domain would be all reasonable times to use in this model, which is clearly the time between when the rocket is launched and when it returns to the ground. When the rocket is launched, so that is pretty clearly the lower limit for the relevant domain. The upper limit would be when the rocket returns to the ground. To find this we would need to plug in into the function, and then solve   Solving this equation with algebra is beyond our present abilities, but we can solve this graphically. Doing so, we find that the rocket returns to the ground at time seconds after launch.  So, our relevant domain is or . There is no ambiguity about this – this is really the only reasonable relevant domain to use.  Since height is the output, the relevant range would be based on the heights the rocket actually reaches. In this case we cannot just base this on the upper and lower limits of our domain because the height is not always increasing – the rocket hits its maximum height during its journey.  We can find this maximum using the graphing calculator's built-in programs, following these steps: Calculator:Maximum    Create the graph in an appropriate window, in which the maximum occurs.    Hit 2nd  TRACE (i.e. CALC )  4: maximum  > ENTER     For Left Bound? choose any X-value to the left of the maximum and hit ENTER     For Right Bound? choose any X-value to the right of the maximum and hit ENTER     For Guess? move the blob reasonably close to the maximum if there is more than one place where the graph reaches a peak, otherwise just hit ENTER     The calculator will find the maximum.     Since the maximum height is feet, the relevant range is , or . }    Exercises   Functions as Mathematical Models   1-16: To set up a function to mathematically model each of the following, which quantity is the more natural choice for input and which is the more natural choice for output? Explain your reasoning, and state your answer in the form should be a function of .    The cost to mail a package is calculated based on its weight.    Cost is a function of weight. Weight determines cost; your start with the package weight and from it you determine cost.      The sales tax charged for a purchase is calculated based on its cost.      The interest rate charged for a loan is based on the borrower's credit score.    Interest rate is a function of credit score. Credit score determines the rate charged.      A contractor bases his charge for paving a parking lot on the lot's area.      The air pressure in a tank depends on the mass of the air contained in the tank.    Air pressure is a function of mass. Depends on tells us that the air pressure is a function of the mass.      The amount of air contained in a tank depends on the pressure inside the tank.      A scientist is studying the radiation level measured in the water near a nuclear power plant over time after a leak.    Radiation level is a function of time. You are more likely to give a time and determine what the radiation level was then than you are to go the opposite way.      An online music site uses the number of songs you download to determine your monthly membership charge.      An insurance company uses an employer's total unemployment claims from the prior three years to determine the company's unemployment insurance premium.    Premium is a function of claims. The claims are used to determine the premium.      A publisher is recording the sales of a book over time since it was first published.      The Richter scale rating of an earthquake is calculated from the amount of energy released in the quake.    Richter scale is a function of energy. The problem states that Richter scale is calculated from energy.      The category level of a hurricane is determined by its maximum wind speed.      An entomologist believes that the pitch at which crickets chirp changes as the air temperature changes.    Pitch is a function of temperature. You might be able to do this either way, but it is more natural to think of the function this way since temperature would cause the pitch to change and not vice versa unless you have powerful weather-controlling crickets.      The remaining run time for an iPod changes as the remaining charge on the battery changes.      There is a relationship between the size of a file and the time that your download manager will estimate it will take to download.    Download time is a function of the file size. File size determines the download time.      There is a relationship between your weight and the age to which a life insurance company will predict that you will live.     17-30: Each of the following questions defines a function, and asks you to determine something based on that function. State your answers in ordinary English (i.e. without using function notation or mathematical jargon.) Where necessary round your answers to two decimal places.    A club is planning a field trip to Washington D.C. The total cost of the trip is a function of the number of members who will be going, and is given by the formula . What will the total cost be if members go?           The amount of music (in hours) that you want to be able to store on a digital music player determines the amount of memory capacity (in megabytes) it must have. The needed capacity is given by the formula . How much capacity would be needed to be able to store 750 hours of music?      The amount of music (in hours) that can be stored on an digital music player is a function of the size of its memory capacity (in megabytes), and is given by the formula . How much music can be stored on a player with a megabyte capacity?    588 hours      A club is planning a field trip to Washington D.C. The cost per person for the trip is a function of the number of members who will be going. This function is given by the formula . What will the cost per person be if members go?      The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in feet per second). This function is given by the formula . How long will it take a ball thrown upward with an initial velocity of feet per second to reach its maximum height?    2.5 seconds      The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in meters per second). This function is given by the formula . How long will it take a ball thrown upward with an initial velocity of meters per second to reach its maximum height?      Your total state income tax is a function of your taxable income, and can be calculated from the formula when your taxable income exceeds . Determine your income tax if your taxable income is .           A club is planning a field trip to Washington D.C. The total cost of the trip is a function of the number of members who will be going, and is given by the formula . If the club has budgeted a total cost of , how many people are they expecting will go?      The amount of music (in hours) that you want to be able to store on a digital music player determines the amount of memory capacity (in megabytes) it must have. The needed capacity is given by the formula . How much music could be stored on a player with a megabyte capacity?    588 hours      The amount of music (in hours) that can be stored on an digital music player is a function of the size of its memory capacity (in megabytes), and is given by the formula . How much capacity would be needed to store hours of music?      The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in feet per second). This function is given by the formula . If the ball reaches its maximum height seconds after being thrown, what was its initial upward velocity?    89.6 feet per second      The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in meters per second). This function is given by the formula . If the ball reaches its maximum height seconds after being thrown, what was its initial upward velocity?      A contractor is building a square pool with a foot deck surrounding it. The total area taken up by the pool and its deck (in square feet) is a function of the length of the pool's side (in feet), and is given by the formula . Determine the pool's side if the total area taken up will be square feet.    14 feet (Solve graphically; there actually is a second intersection at , but that cannot possibly be the pool's side length.)      A contractor is building a circular pool with a foot deck surrounding it. The total area taken up by the pool and its deck (in square feet) is a function of the radius of the pool (in feet), and is given by the formula . Determine the pool's radius if the total area taken up will be square feet.      Interpreting Function Notation   31-36: Give an interpretation in ordinary English for the information given in function notation in each of the following questions. Your answer should be phrased in a way that would make sense to someone who has never taken this course.    The time (in hours) that an editor projects will be needed to edit a manuscript is a function of its length (in pages). Interpret .    It takes 40 hours to edit a 200 page manuscript.      The time (in hours) that an online mapping program projects it will take to complete a highway driving trip is a function of distance (in miles). Interpret .      The surface area (in square inches) of a balloon is a function of its volume (in cubic inches). Interpret .    A 900 cubic inch balloon has a surface are of 450 square inches      The volume of a cube (in cubic centimeters) is a function of its surface area (in square centimeters). Interpret .      A refiner determines its price for gasoline (in cents per liter) as a function of the price of West Texas Intermediate grade crude oil (in dollars per barrel). Interpret .    If West Texas crude costs $105 per barrel, the price of gas is 102 cents per liter. (or $1.02 per liter if you prefer.)      On a vacation trip to Australia, you withdraw money from your home bank account at an ATM. The amount that will be deducted from your account (in US dollars) is a function of the amount you withdraw (in Australian dollars). Interpret .     37-42: Express the situation described in each of the following questions in function notation. Assume the name of the function is always .    The dose of a medication a patient requires is a function of her weight. A patient who weighs pounds requires a dose of milligrams.           The percent of a sample of radioactive cesium that remains is a function of time. After years, remains.      The amount of snow that has fallen is a function of time since midnight. 3 inches of snow have fallen at 2 a.m.           A magazine pays short story authors based on story length. An author will be paid for a -word story.      A distiller's price for whiskey is a function of its age. 12-year-old whiskey costs $37.50 per liter.           The boiling point of water is a function of air pressure. Water boils at 236 degrees Fahrenheit if the pressure is 8 PSIG.      Relevant Domain and Range    After a faucet is turned on, water begins to flow into a 40-gallon basin at a steady rate of 2 gallons per minute. Based on this, you determine that the amount of water in the basin (in gallons) as a function of time (in minutes) can be modeled using .   Regarded as an abstract function, what is the domain of ?    For the situation described, what are the relevant domain and relevant range for ?       a. all real numbers  b. Since the water flows in at 2 gallons per minute, the basin with be full in 20 minutes. So the relevant domain is . The relevant range is since the basin can contain between 0 and 40 gallons.      The proof of a one liter bottle of vodka is a function of the amount of ethyl alcohol the bottle contains (in milliliters). (One liter is 1000 milliliters). This can be modeled with the function .   Regarded as an abstract function, what is the domain of ?    Realistically speaking, what are the relevant domain and relevant range for ?         A meteorologist is tracking the amount of snow that has fallen over the course of a blizzard. The amount of snowfall (in inches) is a function of time since the blizzard began (in hours). What would be a reasonable relevant domain and relevant range for this function?    There is no absolutely correct answer for this. The relevant domain should be between the start time of 0 up to a reasonable maximum number of hours for a blizzard to last, and the relevant range should run from 0 inches up to the maximum number of inches that might fall in a blizzard. Since I am from buffalo, I'd say for the relevant domain and for the relevant range.      A labor economist is collecting data on hourly wages for factory workers as a function of their ages. The average hourly wage is a function of worker age. What would be a reasonable relevant domain and relevant range for this function?      The amount I will spend buying gas for my car today is a function of the amount of gas I buy (in gallons). What would be a reasonable relevant domain and relevant range for this function?    There is no absolutely correct answer for this. The domain should range from 0 up to a reasonable maximum number of gallons of gas you can put in a car. Something like might be reasonable, but you might have a larger or smaller upper limit. The relevant range should run from 0 up to what it would cost to buy the upper limit of the relevant domain. When this was written the price of gas was roughly $4 per gallon so I would say       A researcher has developed a model which predicts college students' grade point averages as a function of hours spent studying per day. What would be a reasonable relevant domain and relevant range for this function?      A barber charges $20 for haircuts, so the total revenue he receives (excluding tips) is a function of the number of heads of hair he cuts. He pays $75 per day to the shop owner, so his daily profit after the shop fee, excluding tips, is modeled by the function .   Regarded as an abstract function, what is the domain of ?    Realistically speaking, what would be a reasonable relevant domain and relevant range for this function?       a. All real numbers. b. Assuming at most 40 haircuts per day, the relevant domain is the integers . The corresponding range is , from to dollars in steps of dollars.      The area of lawn (in square yards) watered by a sprinkler is a function of its range (the maximum distance the water shoots from it) in yards. This function is given by the formula . What would be a reasonable relevant domain and relevant range for this function?        What is the domain of the function ?     is used to model the daily production (in therms) of natural gas from a well as a function of the number of days since the well was drilled. What would be a reasonable relevant domain and relevant range for this function?      a. all real numbers  b. looking at the graph to see when the production reaches zero (i.e. the well is completely tapped out) we see the relevant domain should be something like . Looking at how high the graph goes, it seems that the relevant range should be something like: .      Grab Bag    A movie theater operator has hired a business consultant to help determine price strategy. The consultant developed a model which projects the theatre's monthly profits as a function of the regular adult ticket price. Suppose her model uses the function .   Based on this model, what would the theatre's monthly profits be if the regular adult ticket price were ?    Based on this model, what would the theatre's regular adult ticket price need to be in order to achieve a monthly profit of ?    Based on this model, there is another regular adult ticket price which would result in the same monthly profit as setting the price at . What is the other price?    What would be a reasonable relevant domain for the function in this model? What would a reasonable relevant range be?    This model gives projected profits, not actual profits. Would actual profits be a function of regular adult ticket price? Why or why not?       a. Substituting the ticket price gives . The projected monthly profit is .  b. Write the model as . For a profit of , we need . The two prices are dollars, or about and .  c. The profit depends on the square of the distance from . A price of is just as far above as is below it.  d. If the theater considers only prices that avoid a projected loss, the break-even prices are and . Treating prices as continuous gives a domain of and a range of . The maximum occurs at .  e. No. At the same ticket price, different movies can attract different numbers of customers, so actual monthly profits can vary.        A scientist is developing a mathematical model for the relationship between annual radiation exposure (in millisieverts) and the lifetime risk (expressed as a percent change) of developing cancer. Would it be more natural to make radiation exposure a function of lifetime cancer risk or vice versa? Explain your reasoning.    Suppose that he determines that an annual radiation exposure of 5 millisieverts corresponds to a lifetime cancer risk of 37%. Express this information in function notation. (Use as the name of the function.)        A ginseng wholesaler prices shipments in dollars based on their mass in kilograms. His pricing function says that . Interpret this function statement in ordinary English.    The wholesaler charges for a shipment of kilograms of ginseng.      Credit card companies charge retailers a fee for processing payments. Suppose that Nationameribancorp calculates this fee using the function .   I haven't told you whether this function gives the fee based on the amount charged or vice versa. Can you tell whether this formula gives the fee as a function of amount charged, or the amount charged as a function of the fee? Which is it? How do you know?    Determine the fee for processing a $85.73 charge.    If the bank charged a fee of $2.31, use this function to calculate the amount of the charge.    Is there more than one possible amount charged that could have resulted in a fee of $2.31?           An engineer has developed a mathematical model for the relationship between the amount of electricity (in megawatt hours) produced annually by a solar power plant and the number of hours of sunlight received annually at the plant's location. Would it be more natural to make electricity produced a function of the amount of sunlight or vice versa? Explain your reasoning.    Suppose that the plant would be expected to produce 7500 megawatt hours annually at a site that gets 3200 hours of annual sunlight. Express this information in function notation. (Use as the name of the function.)      a. Model the electricity produced as a function of the hours of sunlight. The plant uses sunlight to generate electricity, so the hours of sunlight are the input.  b. . The input is in hours and the output is in megawatt hours.      At the end of the semester, Janelle has figured out the formula for her final average in her chemistry class as a function of the grade she gets on the final. Using this function she determines that . Interpret this function statement in ordinary English.      Gold used in jewelry is usually mixed with other metals. (This is partly because gold is expensive, but also because pure gold is too soft to be used for most jewelry.) The purity of the gold used in a piece of jewelry is often stated in terms of carats. Suppose that a jeweler is combining 20 grams of pure gold with other metals, and that the carats of the combination as a function of the amount of other metals used is given by    If the jeweler adds 10 grams of other metals, what will the carats be?    If the jeweler wants to make 15-carat gold jewelry, how much other metal does he need to add?    What would be a realistic relevant domain and relevant range for this function in this model?    Regarded as an abstract function, what is the domain of ?       a. , so the mixture is 16-carat gold.  b. Solving gives . The jeweler needs to add grams of other metal.  c. Allowing any nonnegative amount of other metal gives the domain and range . Pure gold is 24 carats. Adding more metal lowers the purity, but the mixture always contains gold.  d. The abstract domain is all real numbers except , which makes the denominator zero.      An appliance repairman's charge for a home service call is a function of the time spent working on the call, and is given by the formula , where is the time in minutes.   Determine the charge for a 45 minute service call.    Determine the time of the call if you are charged $147.    What would a reasonable relevant domain for this function be in this model?    What would a reasonable relevant range for this function be in this model?    If we assume that he measures the time for each call to the nearest minute, could we set up a function for time spent on the call as a function of the amount charged?    If we assume that he measures the time for each call to the nearest millisecond (a millisecond is one thousandth of a second), could we set up a function for time spent on the call as a function of the amount charged?         A club is planning a field trip to Washington D.C. The cost per person for the trip is a function of the number of members who will be going. This function is given by the formula . If the cost per person is $549, how many members are going? Solve this problem.    Each member pays plus a share of the fixed cost. Each share is dollars, so members are going.      "
+  "body": " Functions and Mathematical Models   A function does not have to be useful. If a rule gives one and only one output for each input, it's a function. A useful application is not required. is a perfectly good function because whenever you square a number you get one and only one result. This is true regardless of whether or not we have any useful reason for squaring numbers.  We make no apologies for sometimes doing mathematics with no obvious application to develop and practice ideas, skills and techniques (just as a football coach makes no apologies for running drills and doing exercises that are not themselves actually part of any football game). But we also do want to keep in mind that most people study mathematics because it is useful for something else they want or need to do!    Functions as Mathematical Models  When we use mathematical tools to describe something about the world, we say we are using a mathematical model . Mathematical Model Functions are a natural tool for mathematical modeling.  Suppose, for example, that you are pumping water out to drain a swimming pool. The pool started out full, with a volume of 7200 gallons of water, and the pump is pulling out a steady 20 gallons per minute. There is a relationship here between the time that has passed since the pump started and the remaining volume of the pool, and we would like to be able to set up a mathematical model for this relationship using a function.  To do this we first need to decide which quantity should be the input and which should be the output. The more natural way to do this would be to treat volume as a function of time, since the volume is changing as the time changes. Also, at any given time the pool can only have one volume (i.e. it is impossible for the pool to have two different volumes at the same time!), so we know setting things up this way will meet the requirements of a function. So our mathematical model would be based on a function like this:   Could we do it the other way around? Sometimes we can set up a model with inputs and outputs switched, and which way we do it depends on which approach we find more convenient or useful. Sometimes we can't because the model only works as a function one way, In this example, we would run into some trouble if we tried to set things up with time as a function of volume, like this:   The problem is that the pool actually will have the same volume at two different times. When will the pool be empty? Well, it will be empty at the moment the pump finishes draining it. But it will also be empty a minute after that! So, if you input a volume of zero gallons, you could get more than one output of time when the volume is zero gallons. When is the pool full? Well, it's full when the pump first starts to run, but it also was full a minute before that. So we run into the same problem there as well.  We could work around this if we had to, for example by adding that we only want to know the time while the pump is running that the pool is at the input volume. So, it actually might be possible to set up a function model with time as a function of volume, but this makes things much more complicated. So our original plan of setting up a model with volume as a function of time seems the best bet.    To set up a function to mathematically model each of the following, which quantity is the more natural choice for input and which is the more natural choice for output? Explain your reasoning, and state your answer in the form should be a function of .   You are shooting a model rocket upward, and measuring its height over the course of its flight.    Your monthly electric bill is based on the amount of electricity you use.         The two quantities are time since launch and height. It is probably more natural to think of height as a function of time (i.e. you input time and the model tells you the rocket's height). This also works as a function, because at each time (input) the rocket can only be at one height (output) - the rocket can't be in two different places at once. On the other hand, if we try to use height as the input, we run into trouble, since the rocket will be at the same height at more than one time. If you ask, say, when the rocket will be feet above the ground, there can be two different answers: when it reaches that height on the way up and also on the way down. So we cannot have a function that uses height as the input and gives time as the output. So, we must set this up with time as the input and height as the output. In other words, height should be a function of time.    This could probably be set up either way. If you use a certain amount of electricity, the utility company will send you one and only one bill for that use - they never send you two different bills and let you pick which you want to pay. So if we input electric use, we get one and only one bill amount. On the other hand, if we know your bill for the month, there probably is only one amount of electric use that would give you that bill, since if you use less it would probably be lower and if you use more it will probably be higher. So, we could probably set this up with bill as input and electric use as output. It seems more natural though, to set up the function like this: because this more closely reflects the way you are most likely to look at this relationship. In reality, you use a certain amount of electricity and then the utility uses that information to determine your bill. The other way around - taking the amount of your bill and using it to determine how much electricity you use - could make sense if you were thinking about managing your electric use to fit a budget, but is a less natural way of looking at things. So, we would probably set this model up with the bill amount being a function of electric use.    Once we have determined our input and output, we next need to find a formula or other rule that fits the scenario we are trying to model. Finding formulas to suit mathematical models will be a major topic of the rest of this course and book, so we won't get too deeply into that quite yet. You are not expected to come up with formulas on your own yet. For the swimming pool problem, we will note here that the pool starts with gallons and since it is pumping at a rate of gallons per minute, after minutes gallons will have been pumped out. Putting that together, it turns out that the volume of water in the pool as a function of time since the pump was turned on can be mathematically modeled with the function where is the volume of water after minutes of pumping and is the minutes the pump has been running.  While we are not going to spend much time trying to find formulas yet, we are interested in how a formula can be used to get information about the relationship we are mathematically modeling. Suppose, for example, we want to know how much water will be left in the pool after one hour. We can use this model to answer this question. Time is the input for this function, so we can input into it a time of one hour. Since is the time in minutes, this means we need to input (since an hour is minutes). So, doing this we get:   The output we get from the model is a value of . Since the output is the gallons of water left in the pool, we can conclude that after the pump has been running for an hour, the volume of water in the pool is gallons. Or, phrased a little more naturally, there are gallons of water left in the pool after the pump has been running for one hour.     Suppose that your electric bill in dollars as a function of your monthly electric usage in kilowatt hours is given by . Determine your electric bill if you use kilowatt hours.    Since usage is the input, we need to input into our function model. So:   Interpreting this we would say something like this: if you use kilowatt hours, your bill will be . }    Suppose that the height of a toy rocket in feet seconds after it is launched is given by the function . What is the rocket's height seconds after launch?    Since time is the input, we know we need to input into our function model:   Of course, is not a very good answer to the question asked; if you asked someone what the rocket's height would be and they answered you'd probably find that a weird way of answering your question! Interpreting the function to answer the question in a reasonable way, we would say something like this: the height of the rocket seconds after launch will be feet. }  In both of the examples, we knew the input and used our model to get the output. That is usually the way we want our mathematical models to work. It only makes sense that we would want functions set up to take as input the information we are most likely to start with, and give as output the information we are seeking. However, it doesn't always work that way!  Returning to our pool example, suppose we want to know how long it will take to completely pump the water out of the pool? In other words, we want to know when the volume of the pool reaches zero. So we know the volume (the function's output) and want to know the time (the function's input). Even though this is kind of backwards from the way we set up our function, we can still figure this out. Here, we know the volume (output) needs to be zero, so we plug in for the output: and then solve the equation we get using algebra:   So, the time when we reach a volume of gallons is minutes. So we might say the pool will be empty after minutes of pumping. Even better, since the amount of time is longer than we usually measure in minutes, we might convert this to hours. Since there are 60 minutes per hour, there are 360 = 6 hours here, so an even better answer might be the pool will be emptied after 6 hours of pumping .    Suppose that your electric bill in dollars as a function of your monthly electric usage in kilowatt hours is given by . If your electric bill last month was , how much electricity did you use?    Since we know the bill (output) is , we plug into our model and solve to find :   So, in answer to the original question: if your bill was you must have used kilowatt hours of electricity. }  Since function formulas are set up to give an output when you plug in an input, when we do the opposite we always end up with an equation to solve. Sometimes, as in the preceding example, we can do this effectively with algebra. Other times, as in the following example, we may need to call on graphical solution.    Suppose that the height of a toy rocket in feet seconds after it is launched is given by the function . When is the rocket feet above the ground (rounded to two decimal places if necessary)?    We know the height (output) we want, so we plug in to get the equation:   Now, if we use the standard window, we don't wind up with a very helpful view of this graph. What window should be use? We know something about the equation we are trying to solve here; we know that the input represents time since launch, and the output represents height of the toy rocket. This gives us good hints about how to adjust out window.  For the input values, we are looking at values that might make sense for the time when the rocket is at feet. Now, we don't know when this actually happens, of course, but we do have some sense of what is reasonable. Certainly the rocket can't possibly have been at feet before it was launched, so it makes no sense to look at input values less than zero. How long might it take for the rocket to hit feet? We can make a reasonable guess (knowing that if the graph doesn't look reasonable based on this guess we can always change it.) Let's say we guess 3 seconds.  For the output window, we know we are looking for a height of feet, which tells us we certainly want to have a window that includes . Since we are talking about shooting a rocket off the ground, it seems reasonable to look at heights from to a bit above , say .  So, we set our window to be:   Window Settings    Giving the resulting graph:   Graph for and    Which, using graphical solution, gives us the solution : the rocket reaches feet above the ground seconds after launch.  Now, we are not done! This model represents the flight of a toy rocket. We've found then it hits feet on the way up, but common sense tells us that it will also hit on the way down, which we do not see in our graph. It must be that the rocket falls to feet some time after seconds as well, so we need to extend our input (X) maximum to see this. We can also tell from looking at our graph that the rocket actually goes higher than feet, so we may want to increase the output (Y) maximum as well – though this is not really necessary to solve the equation, doing so may make us feel better about the graph we're using.  So, adjusting out window out a ways, such as:   Adjusting Window Settings    We get a new view of the graph:   Graph for and    And solving for that second intersection we get   So we conclude that the rocket is feet above the ground seconds after launch on the way up, and seconds after launch on the way down. }  Having a mathematical model actually makes graphical solution easier! In this example, it both helped us figure out an appropriate window, and also tipped us off that the one intersection we say in our first window wasn't the only solution.  Don't worry about picking precisely the right window with these types of problems; there is no absolutely right window. Example could have been done just as well with some different window choices. How did we know to try a max of 3 seconds on the first try, as opposed to 5 seconds or 2 seconds? We didn't! It was just a reasonable thing to try as a first attempt. Your goal should be to make a reasonable, educated guess, and if that guess turns out not to fit what the facts should be, to adjust it. But you are not guessing blindly when you have a mathematical model; the meaning of the model can and should give you hints.    Interpreting Function Notation  If you are given information about a function used in a mathematical model, you do not necessarily need to know the formula or rule for that function in order to interpret that information. It is possible, and desirable, to translate between function notation and interpretations, regardless of whether we have a formula.  For example, suppose you are told that the function gives the volume of water (in gallons) in a pool as a function of time in minutes since we began pumping water out of the pool, and suppose you are also told . You do not need the formula to interpret what that means!  You know that volume of water is a function of time, and so that means time is the input and water is the output (because it is always output is a function of input .)  You also know that function notation is always . So:   So in the input and input is time, so that must mean 10 minutes . Likewise, is the output and output is volume of water, so that must mean 7000 gallons . Putting these facts together, we can interpret that as saying when time is 10 minutes, the volume of water is 7000 gallons . Since that's kind of an awkward way of saying it, though, we might want to rephrase that a little more naturally as something like:   after 10 minutes of pumping, 7000 gallons of water is left in the pool .  We can go the other way too. Suppose you know that there are 4800 gallons of water left after 2 hours (120 minutes). Time is the input, so the input is 120. Volume is the output, so the output is 4800 gallons. So, following the format we can write this in function notation as: .    The amount of yeast (in teaspoons) needed for bread dough is a function of the amount of dough being made (in pounds). Interpret      Yeast is a function of dough here, so yeast is the output and dough is the input. Also, so is the output value and is the input value.  Putting this together means we have pounds of dough and teaspoons of yeast. Phrasing this in a reasonable way gives an answer something like you need 6 teaspoons of yeast to make 4 pounds of dough . }    A realtor's commission is a function of the selling price of the real estate sold. Suppose the realtor receives for selling a property for . Express this in function notation. Assume the function's name is .     Commission is a function of selling price so commission is the output and selling price is the input.  Also , so following this format we would write . }    Relevant Domain and Range   Function Relevant Domain  Function Relevant Range We have previously defined domain to be the set of all the inputs for a function. Most of the functions we are interested in for this course involve numerical values, and as we've seen the domain for these functions will usually be all real numbers (except where we need to restrict the domain to avoid dividing by zero or taking the square root of a negative.)  So, for example, the domain of the function would be all real numbers, since we can plug in any real number for , evaluate the result, and get one and only one output. So, for examples, , , , and would all be in the domain of this function, since these are all real numbers which can be substituted into the formula and give one and only one output as a result.  When we are looking at functions as purely abstract things, our only concern is whether or not we get a single output for a given input. When we are using functions as mathematical models, though, that's not all that we care about. The function mentioned above you no doubt will recognize as the pool-draining function we've been using in this chapter. In that model, is not just the value you input – it actually represents something. Plugging in means that we are looking at what happens when no time has passed, when the pump is just first turned on. Plugging in means that we are looking at what happens after minutes.  And so plugging in means that we are looking at what happens after the pump has been running for five billion minutes. This poses no problem with the formula – we can plug that in and evaluate the result just fine – but does that actually make any sense? Does really make any sense? Would we really plug this in to use our model to find how much water was in the pool minutes before the pump is turned on? Again, there's no problem doing the calculation – but do we really expect that calculation to tell us anything worthwhile?  In the context of pumping water out of the pool, it really only makes sense to look at times between when the pump is first switched on and when the pool is completely drained. The pump is switched on at time and, we calculated earlier in this section, the pool is fully drained at time .  So realistically speaking, the domain for the function in this mathematical model would be all real numbers between and inclusive, which we would write as   So, we really have two different domains for this function. The domain in the abstract sense is all real numbers, because any real number can be input into the function and give one and only one output. When we say domain in mathematics, this is what we are talking about.  The domain in the sense of things that we actually would meaningfully input into this model, though, is this more limited one. We call this the relevant domain. So, for the function the domain is all real numbers. For this function within the mathematical model we are discussing, the relevant domain is all real numbers from to inclusive.  We do something similar with range. The range is the set of all outputs for the function. We didn't spend much time finding function's ranges, because that really requires more advanced algebra tools. But the relevant range for a given mathematical model is often easier to determine. In our swimming pool example, the output represents the gallons of water in the pool. We know that the pool starts with gallons and we are draining it, so we would expect that any volume between and gallons would be a reasonable output to get. So the relevant range would be   We won't worry about what the range of this function is in the abstract sense here, other than to note that it would include plenty of values that would make no sense as the volume of water in the pool. For example, if you solve the equation you get an answer, so would be in the range of this function, since solving this equation shows that it is possible to get as an output. But it certainly it makes no sense to ask when there are negative two million gallons of water in the pool.  In the pool-draining example it is pretty clear what the relevant domain and relevant range must be. The action starts when the pump is turned on and ends when the pool is drained, and that determines the relevant domain and relevant range. This is not always so clear cut; sometimes the line between what would be reasonable and what wouldn't is fuzzy, and we have to accept some ambiguity. The following example will illustrate:    The speed limit on the Pennsylvania Turnpike is mph. The fine for speeding as a function of how fast you were going is given by the function    Regarded as an abstract function, what is the domain of ?    What would be a reasonable choice for the relevant domain and relevant range for this function as a mathematical model?         Any real number could be input into this formula to get one and only one output. So the domain is all real numbers.    Since fine is a function of speed, the input is speed and the output is the fine. So, the relevant domain would consist of all possible speeds you could be going when caught speeding. Since the speed limit is mph, you could not be caught speeding unless your speed was at least mph. Realistically, though, you almost certainly wouldn't get a ticket for doing, say or mph. But it's not really possible to say exactly where the cut off is. It might be reasonable to use a lower limit of or mph, or to just keep it simple and use a lower limit of mph anyway, since even though you're not likely to be stopped for speeding going slightly over 65, you could be. We'll use a lower limit of 65. At the upper end, clearly there are some speeds that you could not possibly reach. I think it's pretty clear for example that no one will get a ticket for going mph! Even mph is not a realistic possibility. But is mph possible? Well, not in my car, but yes it is possible that a car could be going that fast. mph? That's pushing it, but is it possible? Sure. mph? Unlikely, but not out of the question. What is the absolute upper limit? It's really not possible to say. Clearly, the relevant domain has some upper limit, and it's probably somewhere in the low 's, but it's impossible to say exactly where it is. We'll use an upper limit of mph. Putting this all together, we get a relevant domain of or . This is a good answer – but it is not the only possible good answer. We did not include 65 since going exactly 65 would not be speeding, but it would still not be entirely unreasonable to include it and give the relevant domain as or . Also, as we discussed, a different lower or upper limit could be used. It would also be reasonable to give an answer of or for example. As long as the lower and upper bounds for the relevant domain make sense as lower and upper bounds for how fast you could be going when stopped for speeding, you've got a reasonable relevant domain. The relevant range has the same issues – there is not a single correct answer for this. But, the fine does depend on speed, so our relevant range should be consistent with the speeds we included in our relevant domain. The fine goes up with higher speeds, so the lowest fine would be the fine based on the lowest speed, and the highest fine would be based on the highest speed. Since we used as the lower limit for speeds, we should use as the lower limit for fines, since would be the fine for that speed. For the upper limit of , the fine would be dollars. So our relevant range would be or . (If we used a different relevant domain, we would set up the relevant range based on that.)    Graphing can also be a useful tool in determining relevant domains and ranges.    A toy rocket is launched from the ground. Suppose that the height of a toy rocket in feet seconds after it is launched is given by the function . What would be reasonable choices for the relevant domain and relevant range of this function?    Time is the input and height is the output. The relevant domain would be all reasonable times to use in this model, which is clearly the time between when the rocket is launched and when it returns to the ground. When the rocket is launched, so that is pretty clearly the lower limit for the relevant domain. The upper limit would be when the rocket returns to the ground. To find this we would need to plug in into the function, and then solve   Solving this equation with algebra is beyond our present abilities, but we can solve this graphically. Doing so, we find that the rocket returns to the ground at time seconds after launch.  So, our relevant domain is or . There is no ambiguity about this – this is really the only reasonable relevant domain to use.  Since height is the output, the relevant range would be based on the heights the rocket actually reaches. In this case we cannot just base this on the upper and lower limits of our domain because the height is not always increasing – the rocket hits its maximum height during its journey.  We can find this maximum using the graphing calculator's built-in programs, following these steps: Calculator:Maximum    Create the graph in an appropriate window, in which the maximum occurs.    Hit 2nd  TRACE (i.e. CALC )  4: maximum  > ENTER     For Left Bound? choose any X-value to the left of the maximum and hit ENTER     For Right Bound? choose any X-value to the right of the maximum and hit ENTER     For Guess? move the blob reasonably close to the maximum if there is more than one place where the graph reaches a peak, otherwise just hit ENTER     The calculator will find the maximum.     Since the maximum height is feet, the relevant range is , or . }    Exercises   Functions as Mathematical Models    Choosing inputs and outputs   To set up a function to mathematically model each of the following, which quantity is the more natural choice for input and which is the more natural choice for output? Explain your reasoning, and state your answer in the form should be a function of .     The cost to mail a package is calculated based on its weight.    Cost is a function of weight. Weight determines cost; your start with the package weight and from it you determine cost.      The sales tax charged for a purchase is calculated based on its cost.      The interest rate charged for a loan is based on the borrower's credit score.    Interest rate is a function of credit score. Credit score determines the rate charged.      A contractor bases his charge for paving a parking lot on the lot's area.      The air pressure in a tank depends on the mass of the air contained in the tank.    Air pressure is a function of mass. Depends on tells us that the air pressure is a function of the mass.      The amount of air contained in a tank depends on the pressure inside the tank.      A scientist is studying the radiation level measured in the water near a nuclear power plant over time after a leak.    Radiation level is a function of time. You are more likely to give a time and determine what the radiation level was then than you are to go the opposite way.      An online music site uses the number of songs you download to determine your monthly membership charge.      An insurance company uses an employer's total unemployment claims from the prior three years to determine the company's unemployment insurance premium.    Premium is a function of claims. The claims are used to determine the premium.      A publisher is recording the sales of a book over time since it was first published.      The Richter scale rating of an earthquake is calculated from the amount of energy released in the quake.    Richter scale is a function of energy. The problem states that Richter scale is calculated from energy.      The category level of a hurricane is determined by its maximum wind speed.      An entomologist believes that the pitch at which crickets chirp changes as the air temperature changes.    Pitch is a function of temperature. You might be able to do this either way, but it is more natural to think of the function this way since temperature would cause the pitch to change and not vice versa unless you have powerful weather-controlling crickets.      The remaining run time for an iPod changes as the remaining charge on the battery changes.      There is a relationship between the size of a file and the time that your download manager will estimate it will take to download.    Download time is a function of the file size. File size determines the download time.      There is a relationship between your weight and the age to which a life insurance company will predict that you will live.      Evaluating models   Each of the following questions defines a function, and asks you to determine something based on that function. State your answers in ordinary English (i.e. without using function notation or mathematical jargon.) Where necessary round your answers to two decimal places.     A club is planning a field trip to Washington D.C. The total cost of the trip is a function of the number of members who will be going, and is given by the formula . What will the total cost be if members go?           The amount of music (in hours) that you want to be able to store on a digital music player determines the amount of memory capacity (in megabytes) it must have. The needed capacity is given by the formula . How much capacity would be needed to be able to store 750 hours of music?      The amount of music (in hours) that can be stored on an digital music player is a function of the size of its memory capacity (in megabytes), and is given by the formula . How much music can be stored on a player with a megabyte capacity?    588 hours      A club is planning a field trip to Washington D.C. The cost per person for the trip is a function of the number of members who will be going. This function is given by the formula . What will the cost per person be if members go?      The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in feet per second). This function is given by the formula . How long will it take a ball thrown upward with an initial velocity of feet per second to reach its maximum height?    2.5 seconds      The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in meters per second). This function is given by the formula . How long will it take a ball thrown upward with an initial velocity of meters per second to reach its maximum height?      Your total state income tax is a function of your taxable income, and can be calculated from the formula when your taxable income exceeds . Determine your income tax if your taxable income is .           A club is planning a field trip to Washington D.C. The total cost of the trip is a function of the number of members who will be going, and is given by the formula . If the club has budgeted a total cost of , how many people are they expecting will go?      The amount of music (in hours) that you want to be able to store on a digital music player determines the amount of memory capacity (in megabytes) it must have. The needed capacity is given by the formula . How much music could be stored on a player with a megabyte capacity?    588 hours      The amount of music (in hours) that can be stored on an digital music player is a function of the size of its memory capacity (in megabytes), and is given by the formula . How much capacity would be needed to store hours of music?      The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in feet per second). This function is given by the formula . If the ball reaches its maximum height seconds after being thrown, what was its initial upward velocity?    89.6 feet per second      The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in meters per second). This function is given by the formula . If the ball reaches its maximum height seconds after being thrown, what was its initial upward velocity?      A contractor is building a square pool with a foot deck surrounding it. The total area taken up by the pool and its deck (in square feet) is a function of the length of the pool's side (in feet), and is given by the formula . Determine the pool's side if the total area taken up will be square feet.    14 feet (Solve graphically; there actually is a second intersection at , but that cannot possibly be the pool's side length.)      A contractor is building a circular pool with a foot deck surrounding it. The total area taken up by the pool and its deck (in square feet) is a function of the radius of the pool (in feet), and is given by the formula . Determine the pool's radius if the total area taken up will be square feet.        Interpreting Function Notation    Reading function notation   Give an interpretation in ordinary English for the information given in function notation in each of the following questions. Your answer should be phrased in a way that would make sense to someone who has never taken this course.     The time (in hours) that an editor projects will be needed to edit a manuscript is a function of its length (in pages). Interpret .    It takes 40 hours to edit a 200 page manuscript.      The time (in hours) that an online mapping program projects it will take to complete a highway driving trip is a function of distance (in miles). Interpret .      The surface area (in square inches) of a balloon is a function of its volume (in cubic inches). Interpret .    A 900 cubic inch balloon has a surface are of 450 square inches      The volume of a cube (in cubic centimeters) is a function of its surface area (in square centimeters). Interpret .      A refiner determines its price for gasoline (in cents per liter) as a function of the price of West Texas Intermediate grade crude oil (in dollars per barrel). Interpret .    If West Texas crude costs $105 per barrel, the price of gas is 102 cents per liter. (or $1.02 per liter if you prefer.)      On a vacation trip to Australia, you withdraw money from your home bank account at an ATM. The amount that will be deducted from your account (in US dollars) is a function of the amount you withdraw (in Australian dollars). Interpret .      Writing function notation   Express the situation described in each of the following questions in function notation. Assume the name of the function is always .     The dose of a medication a patient requires is a function of her weight. A patient who weighs pounds requires a dose of milligrams.           The percent of a sample of radioactive cesium that remains is a function of time. After years, remains.      The amount of snow that has fallen is a function of time since midnight. 3 inches of snow have fallen at 2 a.m.           A magazine pays short story authors based on story length. An author will be paid for a -word story.      A distiller's price for whiskey is a function of its age. 12-year-old whiskey costs $37.50 per liter.           The boiling point of water is a function of air pressure. Water boils at 236 degrees Fahrenheit if the pressure is 8 PSIG.        Relevant Domain and Range    After a faucet is turned on, water begins to flow into a 40-gallon basin at a steady rate of 2 gallons per minute. Based on this, you determine that the amount of water in the basin (in gallons) as a function of time (in minutes) can be modeled using .   Regarded as an abstract function, what is the domain of ?    For the situation described, what are the relevant domain and relevant range for ?       a. all real numbers  b. Since the water flows in at 2 gallons per minute, the basin with be full in 20 minutes. So the relevant domain is . The relevant range is since the basin can contain between 0 and 40 gallons.      The proof of a one liter bottle of vodka is a function of the amount of ethyl alcohol the bottle contains (in milliliters). (One liter is 1000 milliliters). This can be modeled with the function .   Regarded as an abstract function, what is the domain of ?    Realistically speaking, what are the relevant domain and relevant range for ?         A meteorologist is tracking the amount of snow that has fallen over the course of a blizzard. The amount of snowfall (in inches) is a function of time since the blizzard began (in hours). What would be a reasonable relevant domain and relevant range for this function?    There is no absolutely correct answer for this. The relevant domain should be between the start time of 0 up to a reasonable maximum number of hours for a blizzard to last, and the relevant range should run from 0 inches up to the maximum number of inches that might fall in a blizzard. Since I am from buffalo, I'd say for the relevant domain and for the relevant range.      A labor economist is collecting data on hourly wages for factory workers as a function of their ages. The average hourly wage is a function of worker age. What would be a reasonable relevant domain and relevant range for this function?      The amount I will spend buying gas for my car today is a function of the amount of gas I buy (in gallons). What would be a reasonable relevant domain and relevant range for this function?    There is no absolutely correct answer for this. The domain should range from 0 up to a reasonable maximum number of gallons of gas you can put in a car. Something like might be reasonable, but you might have a larger or smaller upper limit. The relevant range should run from 0 up to what it would cost to buy the upper limit of the relevant domain. When this was written the price of gas was roughly $4 per gallon so I would say       A researcher has developed a model which predicts college students' grade point averages as a function of hours spent studying per day. What would be a reasonable relevant domain and relevant range for this function?      A barber charges $20 for haircuts, so the total revenue he receives (excluding tips) is a function of the number of heads of hair he cuts. He pays $75 per day to the shop owner, so his daily profit after the shop fee, excluding tips, is modeled by the function .   Regarded as an abstract function, what is the domain of ?    Realistically speaking, what would be a reasonable relevant domain and relevant range for this function?       a. All real numbers. b. Assuming at most 40 haircuts per day, the relevant domain is the integers . The corresponding range is , from to dollars in steps of dollars.      The area of lawn (in square yards) watered by a sprinkler is a function of its range (the maximum distance the water shoots from it) in yards. This function is given by the formula . What would be a reasonable relevant domain and relevant range for this function?        What is the domain of the function ?     is used to model the daily production (in therms) of natural gas from a well as a function of the number of days since the well was drilled. What would be a reasonable relevant domain and relevant range for this function?      a. all real numbers  b. looking at the graph to see when the production reaches zero (i.e. the well is completely tapped out) we see the relevant domain should be something like . Looking at how high the graph goes, it seems that the relevant range should be something like: .      Grab Bag    A movie theater operator has hired a business consultant to help determine price strategy. The consultant developed a model which projects the theatre's monthly profits as a function of the regular adult ticket price. Suppose her model uses the function .   Based on this model, what would the theatre's monthly profits be if the regular adult ticket price were ?    Based on this model, what would the theatre's regular adult ticket price need to be in order to achieve a monthly profit of ?    Based on this model, there is another regular adult ticket price which would result in the same monthly profit as setting the price at . What is the other price?    What would be a reasonable relevant domain for the function in this model? What would a reasonable relevant range be?    This model gives projected profits, not actual profits. Would actual profits be a function of regular adult ticket price? Why or why not?       a. Substituting the ticket price gives . The projected monthly profit is .  b. Write the model as . For a profit of , we need . The two prices are dollars, or about and .  c. The profit depends on the square of the distance from . A price of is just as far above as is below it.  d. If the theater considers only prices that avoid a projected loss, the break-even prices are and . Treating prices as continuous gives a domain of and a range of . The maximum occurs at .  e. No. At the same ticket price, different movies can attract different numbers of customers, so actual monthly profits can vary.        A scientist is developing a mathematical model for the relationship between annual radiation exposure (in millisieverts) and the lifetime risk (expressed as a percent change) of developing cancer. Would it be more natural to make radiation exposure a function of lifetime cancer risk or vice versa? Explain your reasoning.    Suppose that he determines that an annual radiation exposure of 5 millisieverts corresponds to a lifetime cancer risk of 37%. Express this information in function notation. (Use as the name of the function.)        A ginseng wholesaler prices shipments in dollars based on their mass in kilograms. His pricing function says that . Interpret this function statement in ordinary English.    The wholesaler charges for a shipment of kilograms of ginseng.      Credit card companies charge retailers a fee for processing payments. Suppose that Nationameribancorp calculates this fee using the function .   I haven't told you whether this function gives the fee based on the amount charged or vice versa. Can you tell whether this formula gives the fee as a function of amount charged, or the amount charged as a function of the fee? Which is it? How do you know?    Determine the fee for processing a $85.73 charge.    If the bank charged a fee of $2.31, use this function to calculate the amount of the charge.    Is there more than one possible amount charged that could have resulted in a fee of $2.31?           An engineer has developed a mathematical model for the relationship between the amount of electricity (in megawatt hours) produced annually by a solar power plant and the number of hours of sunlight received annually at the plant's location. Would it be more natural to make electricity produced a function of the amount of sunlight or vice versa? Explain your reasoning.    Suppose that the plant would be expected to produce 7500 megawatt hours annually at a site that gets 3200 hours of annual sunlight. Express this information in function notation. (Use as the name of the function.)      a. Model the electricity produced as a function of the hours of sunlight. The plant uses sunlight to generate electricity, so the hours of sunlight are the input.  b. . The input is in hours and the output is in megawatt hours.      At the end of the semester, Janelle has figured out the formula for her final average in her chemistry class as a function of the grade she gets on the final. Using this function she determines that . Interpret this function statement in ordinary English.      Gold used in jewelry is usually mixed with other metals. (This is partly because gold is expensive, but also because pure gold is too soft to be used for most jewelry.) The purity of the gold used in a piece of jewelry is often stated in terms of carats. Suppose that a jeweler is combining 20 grams of pure gold with other metals, and that the carats of the combination as a function of the amount of other metals used is given by    If the jeweler adds 10 grams of other metals, what will the carats be?    If the jeweler wants to make 15-carat gold jewelry, how much other metal does he need to add?    What would be a realistic relevant domain and relevant range for this function in this model?    Regarded as an abstract function, what is the domain of ?       a. , so the mixture is 16-carat gold.  b. Solving gives . The jeweler needs to add grams of other metal.  c. Allowing any nonnegative amount of other metal gives the domain and range . Pure gold is 24 carats. Adding more metal lowers the purity, but the mixture always contains gold.  d. The abstract domain is all real numbers except , which makes the denominator zero.      An appliance repairman's charge for a home service call is a function of the time spent working on the call, and is given by the formula , where is the time in minutes.   Determine the charge for a 45 minute service call.    Determine the time of the call if you are charged $147.    What would a reasonable relevant domain for this function be in this model?    What would a reasonable relevant range for this function be in this model?    If we assume that he measures the time for each call to the nearest minute, could we set up a function for time spent on the call as a function of the amount charged?    If we assume that he measures the time for each call to the nearest millisecond (a millisecond is one thousandth of a second), could we set up a function for time spent on the call as a function of the amount charged?         A club is planning a field trip to Washington D.C. The cost per person for the trip is a function of the number of members who will be going. This function is given by the formula . If the cost per person is $549, how many members are going? Solve this problem.    Each member pays plus a share of the fixed cost. Each share is dollars, so members are going.      "
 },
 {
   "id": "FunctionsasModelsExample1",
@@ -12448,380 +12448,380 @@ var ptx_lunr_docs = [
   "body": "  A toy rocket is launched from the ground. Suppose that the height of a toy rocket in feet seconds after it is launched is given by the function . What would be reasonable choices for the relevant domain and relevant range of this function?   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-1",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-3",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-1",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-3",
   "type": "Exercise",
   "number": "4.4.4.1.1",
   "title": "",
   "body": "  The cost to mail a package is calculated based on its weight.    Cost is a function of weight. Weight determines cost; your start with the package weight and from it you determine cost.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-2",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-4",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-2",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-4",
   "type": "Exercise",
   "number": "4.4.4.1.2",
   "title": "",
   "body": "  The sales tax charged for a purchase is calculated based on its cost.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-3",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-5",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-3",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-5",
   "type": "Exercise",
   "number": "4.4.4.1.3",
   "title": "",
   "body": "  The interest rate charged for a loan is based on the borrower's credit score.    Interest rate is a function of credit score. Credit score determines the rate charged.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-4",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-6",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-4",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-6",
   "type": "Exercise",
   "number": "4.4.4.1.4",
   "title": "",
   "body": "  A contractor bases his charge for paving a parking lot on the lot's area.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-5",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-7",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-5",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-7",
   "type": "Exercise",
   "number": "4.4.4.1.5",
   "title": "",
   "body": "  The air pressure in a tank depends on the mass of the air contained in the tank.    Air pressure is a function of mass. Depends on tells us that the air pressure is a function of the mass.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-6",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-8",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-6",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-8",
   "type": "Exercise",
   "number": "4.4.4.1.6",
   "title": "",
   "body": "  The amount of air contained in a tank depends on the pressure inside the tank.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-7",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-9",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-7",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-9",
   "type": "Exercise",
   "number": "4.4.4.1.7",
   "title": "",
   "body": "  A scientist is studying the radiation level measured in the water near a nuclear power plant over time after a leak.    Radiation level is a function of time. You are more likely to give a time and determine what the radiation level was then than you are to go the opposite way.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-8",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-10",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-8",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-10",
   "type": "Exercise",
   "number": "4.4.4.1.8",
   "title": "",
   "body": "  An online music site uses the number of songs you download to determine your monthly membership charge.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-9",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-11",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-9",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-11",
   "type": "Exercise",
   "number": "4.4.4.1.9",
   "title": "",
   "body": "  An insurance company uses an employer's total unemployment claims from the prior three years to determine the company's unemployment insurance premium.    Premium is a function of claims. The claims are used to determine the premium.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-10",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-12",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-10",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-12",
   "type": "Exercise",
   "number": "4.4.4.1.10",
   "title": "",
   "body": "  A publisher is recording the sales of a book over time since it was first published.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-11",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-13",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-11",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-13",
   "type": "Exercise",
   "number": "4.4.4.1.11",
   "title": "",
   "body": "  The Richter scale rating of an earthquake is calculated from the amount of energy released in the quake.    Richter scale is a function of energy. The problem states that Richter scale is calculated from energy.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-12",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-14",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-12",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-14",
   "type": "Exercise",
   "number": "4.4.4.1.12",
   "title": "",
   "body": "  The category level of a hurricane is determined by its maximum wind speed.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-13",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-15",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-13",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-15",
   "type": "Exercise",
   "number": "4.4.4.1.13",
   "title": "",
   "body": "  An entomologist believes that the pitch at which crickets chirp changes as the air temperature changes.    Pitch is a function of temperature. You might be able to do this either way, but it is more natural to think of the function this way since temperature would cause the pitch to change and not vice versa unless you have powerful weather-controlling crickets.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-14",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-16",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-14",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-16",
   "type": "Exercise",
   "number": "4.4.4.1.14",
   "title": "",
   "body": "  The remaining run time for an iPod changes as the remaining charge on the battery changes.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-15",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-17",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-15",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-17",
   "type": "Exercise",
   "number": "4.4.4.1.15",
   "title": "",
   "body": "  There is a relationship between the size of a file and the time that your download manager will estimate it will take to download.    Download time is a function of the file size. File size determines the download time.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-3-16",
+  "id": "FunctionsAndMathematicalModels-6-2-2-1-18",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-3-16",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-1-18",
   "type": "Exercise",
   "number": "4.4.4.1.16",
   "title": "",
   "body": "  There is a relationship between your weight and the age to which a life insurance company will predict that you will live.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-1",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-3",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-1",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-3",
   "type": "Exercise",
-  "number": "4.4.4.1.1",
+  "number": "4.4.4.1.17",
   "title": "",
   "body": "  A club is planning a field trip to Washington D.C. The total cost of the trip is a function of the number of members who will be going, and is given by the formula . What will the total cost be if members go?        "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-2",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-4",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-2",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-4",
   "type": "Exercise",
-  "number": "4.4.4.1.2",
+  "number": "4.4.4.1.18",
   "title": "",
   "body": "  The amount of music (in hours) that you want to be able to store on a digital music player determines the amount of memory capacity (in megabytes) it must have. The needed capacity is given by the formula . How much capacity would be needed to be able to store 750 hours of music?   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-3",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-5",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-3",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-5",
   "type": "Exercise",
-  "number": "4.4.4.1.3",
+  "number": "4.4.4.1.19",
   "title": "",
   "body": "  The amount of music (in hours) that can be stored on an digital music player is a function of the size of its memory capacity (in megabytes), and is given by the formula . How much music can be stored on a player with a megabyte capacity?    588 hours   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-4",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-6",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-4",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-6",
   "type": "Exercise",
-  "number": "4.4.4.1.4",
+  "number": "4.4.4.1.20",
   "title": "",
   "body": "  A club is planning a field trip to Washington D.C. The cost per person for the trip is a function of the number of members who will be going. This function is given by the formula . What will the cost per person be if members go?   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-5",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-7",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-5",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-7",
   "type": "Exercise",
-  "number": "4.4.4.1.5",
+  "number": "4.4.4.1.21",
   "title": "",
   "body": "  The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in feet per second). This function is given by the formula . How long will it take a ball thrown upward with an initial velocity of feet per second to reach its maximum height?    2.5 seconds   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-6",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-8",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-6",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-8",
   "type": "Exercise",
-  "number": "4.4.4.1.6",
+  "number": "4.4.4.1.22",
   "title": "",
   "body": "  The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in meters per second). This function is given by the formula . How long will it take a ball thrown upward with an initial velocity of meters per second to reach its maximum height?   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-7",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-9",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-7",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-9",
   "type": "Exercise",
-  "number": "4.4.4.1.7",
+  "number": "4.4.4.1.23",
   "title": "",
   "body": "  Your total state income tax is a function of your taxable income, and can be calculated from the formula when your taxable income exceeds . Determine your income tax if your taxable income is .        "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-8",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-10",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-8",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-10",
   "type": "Exercise",
-  "number": "4.4.4.1.8",
+  "number": "4.4.4.1.24",
   "title": "",
   "body": "  A club is planning a field trip to Washington D.C. The total cost of the trip is a function of the number of members who will be going, and is given by the formula . If the club has budgeted a total cost of , how many people are they expecting will go?   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-9",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-11",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-9",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-11",
   "type": "Exercise",
-  "number": "4.4.4.1.9",
+  "number": "4.4.4.1.25",
   "title": "",
   "body": "  The amount of music (in hours) that you want to be able to store on a digital music player determines the amount of memory capacity (in megabytes) it must have. The needed capacity is given by the formula . How much music could be stored on a player with a megabyte capacity?    588 hours   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-10",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-12",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-10",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-12",
   "type": "Exercise",
-  "number": "4.4.4.1.10",
+  "number": "4.4.4.1.26",
   "title": "",
   "body": "  The amount of music (in hours) that can be stored on an digital music player is a function of the size of its memory capacity (in megabytes), and is given by the formula . How much capacity would be needed to store hours of music?   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-11",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-13",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-11",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-13",
   "type": "Exercise",
-  "number": "4.4.4.1.11",
+  "number": "4.4.4.1.27",
   "title": "",
   "body": "  The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in feet per second). This function is given by the formula . If the ball reaches its maximum height seconds after being thrown, what was its initial upward velocity?    89.6 feet per second   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-12",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-14",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-12",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-14",
   "type": "Exercise",
-  "number": "4.4.4.1.12",
+  "number": "4.4.4.1.28",
   "title": "",
   "body": "  The time it takes (in seconds) for a baseball thrown upward to reach its maximum height above the ground is a function of the initial upward velocity with which it is thrown (in meters per second). This function is given by the formula . If the ball reaches its maximum height seconds after being thrown, what was its initial upward velocity?   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-13",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-15",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-13",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-15",
   "type": "Exercise",
-  "number": "4.4.4.1.13",
+  "number": "4.4.4.1.29",
   "title": "",
   "body": "  A contractor is building a square pool with a foot deck surrounding it. The total area taken up by the pool and its deck (in square feet) is a function of the length of the pool's side (in feet), and is given by the formula . Determine the pool's side if the total area taken up will be square feet.    14 feet (Solve graphically; there actually is a second intersection at , but that cannot possibly be the pool's side length.)   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-2-5-14",
+  "id": "FunctionsAndMathematicalModels-6-2-2-2-16",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-5-14",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-2-2-2-16",
   "type": "Exercise",
-  "number": "4.4.4.1.14",
+  "number": "4.4.4.1.30",
   "title": "",
   "body": "  A contractor is building a circular pool with a foot deck surrounding it. The total area taken up by the pool and its deck (in square feet) is a function of the radius of the pool (in feet), and is given by the formula . Determine the pool's radius if the total area taken up will be square feet.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-3-1",
+  "id": "FunctionsAndMathematicalModels-6-3-2-1-3",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-3-1",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-1-3",
   "type": "Exercise",
   "number": "4.4.4.2.1",
   "title": "",
   "body": "  The time (in hours) that an editor projects will be needed to edit a manuscript is a function of its length (in pages). Interpret .    It takes 40 hours to edit a 200 page manuscript.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-3-2",
+  "id": "FunctionsAndMathematicalModels-6-3-2-1-4",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-3-2",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-1-4",
   "type": "Exercise",
   "number": "4.4.4.2.2",
   "title": "",
   "body": "  The time (in hours) that an online mapping program projects it will take to complete a highway driving trip is a function of distance (in miles). Interpret .   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-3-3",
+  "id": "FunctionsAndMathematicalModels-6-3-2-1-5",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-3-3",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-1-5",
   "type": "Exercise",
   "number": "4.4.4.2.3",
   "title": "",
   "body": "  The surface area (in square inches) of a balloon is a function of its volume (in cubic inches). Interpret .    A 900 cubic inch balloon has a surface are of 450 square inches   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-3-4",
+  "id": "FunctionsAndMathematicalModels-6-3-2-1-6",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-3-4",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-1-6",
   "type": "Exercise",
   "number": "4.4.4.2.4",
   "title": "",
   "body": "  The volume of a cube (in cubic centimeters) is a function of its surface area (in square centimeters). Interpret .   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-3-5",
+  "id": "FunctionsAndMathematicalModels-6-3-2-1-7",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-3-5",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-1-7",
   "type": "Exercise",
   "number": "4.4.4.2.5",
   "title": "",
   "body": "  A refiner determines its price for gasoline (in cents per liter) as a function of the price of West Texas Intermediate grade crude oil (in dollars per barrel). Interpret .    If West Texas crude costs $105 per barrel, the price of gas is 102 cents per liter. (or $1.02 per liter if you prefer.)   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-3-6",
+  "id": "FunctionsAndMathematicalModels-6-3-2-1-8",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-3-6",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-1-8",
   "type": "Exercise",
   "number": "4.4.4.2.6",
   "title": "",
   "body": "  On a vacation trip to Australia, you withdraw money from your home bank account at an ATM. The amount that will be deducted from your account (in US dollars) is a function of the amount you withdraw (in Australian dollars). Interpret .   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-5-1",
+  "id": "FunctionsAndMathematicalModels-6-3-2-2-3",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-5-1",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-2-3",
   "type": "Exercise",
-  "number": "4.4.4.2.1",
+  "number": "4.4.4.2.7",
   "title": "",
   "body": "  The dose of a medication a patient requires is a function of her weight. A patient who weighs pounds requires a dose of milligrams.        "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-5-2",
+  "id": "FunctionsAndMathematicalModels-6-3-2-2-4",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-5-2",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-2-4",
   "type": "Exercise",
-  "number": "4.4.4.2.2",
+  "number": "4.4.4.2.8",
   "title": "",
   "body": "  The percent of a sample of radioactive cesium that remains is a function of time. After years, remains.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-5-3",
+  "id": "FunctionsAndMathematicalModels-6-3-2-2-5",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-5-3",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-2-5",
   "type": "Exercise",
-  "number": "4.4.4.2.3",
+  "number": "4.4.4.2.9",
   "title": "",
   "body": "  The amount of snow that has fallen is a function of time since midnight. 3 inches of snow have fallen at 2 a.m.        "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-5-4",
+  "id": "FunctionsAndMathematicalModels-6-3-2-2-6",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-5-4",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-2-6",
   "type": "Exercise",
-  "number": "4.4.4.2.4",
+  "number": "4.4.4.2.10",
   "title": "",
   "body": "  A magazine pays short story authors based on story length. An author will be paid for a -word story.   "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-5-5",
+  "id": "FunctionsAndMathematicalModels-6-3-2-2-7",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-5-5",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-2-7",
   "type": "Exercise",
-  "number": "4.4.4.2.5",
+  "number": "4.4.4.2.11",
   "title": "",
   "body": "  A distiller's price for whiskey is a function of its age. 12-year-old whiskey costs $37.50 per liter.        "
 },
 {
-  "id": "FunctionsAndMathematicalModels-6-3-5-6",
+  "id": "FunctionsAndMathematicalModels-6-3-2-2-8",
   "level": "2",
-  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-5-6",
+  "url": "FunctionsAndMathematicalModels.html#FunctionsAndMathematicalModels-6-3-2-2-8",
   "type": "Exercise",
-  "number": "4.4.4.2.6",
+  "number": "4.4.4.2.12",
   "title": "",
   "body": "  The boiling point of water is a function of air pressure. Water boils at 236 degrees Fahrenheit if the pressure is 8 PSIG.   "
 },
@@ -13336,7 +13336,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "4.6",
   "title": "Rates of Change",
-  "body": " Rates of Change   The ancient Greek philosopher Heraclitus is best known for saying the only constant is change . This is a quote that gets used a lot, mainly because it applies to so many situations. There aren't many things in this world that aren't in some way changing, and so change is an important consideration in the mathematical models we use to describe this world.  In the functions we've looked at so far, it's almost always been true that when you change the input value, the output value also changes. This is not a requirement for a function; a constant function like (which always give the exact same output no matter what you input) is a perfectly good function. But constant functions aren't really all that useful or interesting. Change is everywhere in the world, and so the functions we are likely to find useful to mathematically model the world will naturally be functions which reflect those changes.  In this section, we'll discuss rates of change in mathematical models.    Average Rates of Change  Suppose you are driving down the highway in a car. We can look at the distance you've travelled as a function of the time you've been driving. Let's also suppose we know the following:        Time (Hours)  Distance Traveled (miles)        0  0        1  58        It's no surprise that the distance you've traveled has changed as time goes by; that's kind of the point of driving down the highway in a car! You're moving.  We know from experience that moving can happen at different rates. Sometimes you move fast, sometimes you move slow. How fast were you moving in the first hour of your trip? Well, common sense says that you traveled 58 miles in one hour, so that means that your speed was 58 miles per hour.  Now, common sense also tells us that this 58 miles per hour is not the exact speed you were traveling at every single moment of that hour. When you're driving, of course you sometimes are going faster and sometimes going slower. You may have sped up to pass or going down hill, and may have slowed down in a construction zone, going up hill, or when you noticed that police car with a radar gun pointed at you. Even if you had the cruise control set at 58 for the entire hour, there would still be some variation in your speed (since cruise control does not maintain a perfectly constant speed). So, when we say you were going 58 miles per hour, we understand that this is an average speed.  Being a little more formal about this, we could write:   Now, this was an average speed we could calculate in our heads just using common sense. If we weren't looking at just the first hour or the trip we might not be able to do the calculation quite so simply, but we can adapt. Suppose we want to calculate an average speed based on this portion of your trip:        Time (Hours)  Distance Traveled (miles)        1  58        2.5  149.5        The distance traveled over this portion of the trip can be calculated by subtracting miles. The time elapsed could also be found by subtraction - - this portion of the trip took hours. Then:   So, the average speed for this portion of the trip was 61 miles per hour. Not surprisingly, this is a different average speed that what we calculated for the first hour. It stands to reason that since your speed varies, your average speed also will vary depending on what portion of your trip we are looking at.  Notice that in both cases, we essentially did the same thing. To find the average speed (that is, the average rate of change in the distance traveled as a function of time), we found the distance traveled (the change in the output) by subtracting and divided it by the time elapsed (the change in the input) which we also found by subtracting.  We can generalize this as follows:     Average Rate of Change  The Average Rate of Change ( AROC ) Formula   The average rate of change of between and is   (The symbol means the change in .)    This formula just generalizes the speed example we were discussing above (where the output was distance and input was time.) But it applies to lots of other things other than speed - it can be used to find the average rate of change for any function at all.    The official temperature at the Rochester International Airport (in degrees Fahrenheit) as a function of time (in hours) since midnight is shown in the following table:        Time (hours)  Temperature ( )        0  48        6  39        10  48        Find the average rate of change in the temperature   between midnight and 6 a.m.,    between 6 a.m. and 10 a.m., and    between midnight and 10 a.m.         Following the formula, using the temperatures at midnight (i.e. at time = 0) and 6 a.m. (i.e. at time = 6): So, between midnight and 6 a.m. the temperature was changing at an average rate of per hour. Equivalently, we could say it was dropping at average rate of per hour (saying dropping indicates direction and so eliminates the need for the negative sign.)    Following the same approach: So, between 6 a.m. and 10 a.m. the temperature was increasing at an average rate of per hour.    Again: So between midnight and 10 a.m. the average rate of change of the temperature was per hour. Note that this does not mean that the temperature was not changing! This average rate of change means that when you average out all the changes the overall increases and decreases balance each other out.    The notion of average rate of change can be applied to any function, regardless of whether or not we have any particular mathematical model in mind.    Find the average rate of change in between and     To find the average rate of change we need both inputs and outputs. We are given the two inputs, but we need to use the function formula to find the corresponding outputs.   Using these in the AROC formula we get:   So the average rate of change of this function between and is . }    Interpreting Average Rates of Change  When we are talking about a car traveling down the highway, it's not much of a stretch to realize that the rate of change we are talking about is a speed, and if the distance is in miles and time is in hours, it's fairly obvious that this speed would be measured in miles per hour. Likewise, if temperature is in and time is in hours, it's not hard to see that this functions average rate of change would be measure in per hour.  But sometimes we are looking at models where common sense isn't so reliable a guide, either because the model could be set up to work in more than one way and we're not sure about how it actually is set up, or because what we are modeling is unfamiliar. How do we interpret and put units on average rates of change then?  Fortunately, there is always a clear pattern to the units, which can help with interpretation. When we calculated that first speed, we took and got an average speed of 58 miles per hour. Now, our attention was mainly focused on the numbers. That 58 came from dividing , but now notice the units. We are dividing and the units we end up with were miles per hour, which can also be written as miles\/hour . The fact that this looks like just another way of writing the fraction is not a coincidence. Units for average rates of change always work out this way!  When we found the average rate of temperature change between midnight and 6 a.m. we ended up with to get the number , but the units per hour came from the fact that the numerator was a change of temperature in degrees Fahrenheit and the denominator was a change of time in hours. It was this that made the average rate of change be measured in \/hour or per hour .  In general:     Average Rate of Change Units  Units of Average Rate of Change   The units of an average rate of change are always output units\/input units   which can also be expressed as   output units per input unit .      As I drive down the highway, the distance I've traveled is a function of the amount of gasoline I've used. Some data for this function is given in the table below:        Gasoline (gallons)  Distance (miles)        3.2  108.6        7.5  255.8        What is the average rate of change in this function between the two points given in this table (rounded to one decimal place)? What are the units? What does this average rate of change tell you in practical terms?    We are treating distance as a function of gasoline, so distance is the output and gasoline is the input. So, using the AROC formula we get:   The units are always output units per input unit so this means the average rate of change is actually 34.2 miles per gallon .  The average rate of change tells us the rate at which distance is changing as the amount of gas used changes. In other words, how far you go versus how much gas you burn. It might not be easy to see what the practical meaning is based just on that description though. The units give us a clue though. Just saying 34.2 miles per gallon gives a huge hint that we are talking about my average gas mileage for this portion of the trip. }  As in this example, the units of the average rate of change often give us a big hint about what the average rate of change actually means.    Mobile phones contain small amounts of valuable metals, and increasingly phones are being recycled to reclaim these materials. Suppose that the amount of silver (in kilograms) that a recycler expects can be recovered is a function of the phones' weight (in tons).  The recycler expects to recover 16.1 kilograms of silver from 5 tons of used phones and 32.7 kilograms from 10 tons. Find the average rate of change of this function (rounded to one decimal place) including the appropriate units. What does this average rate of change tell you in a practical sense?    Silver is a function of phones, the units are output units per input unit , so using this and rounding we conclude that the average rate of change is 3.3 kilograms of silver per ton of recycled phones .  To interpret this, we know that the amount of expected silver to be recovered changes relative to the amount of phones, so this rate should tell us on average how quickly we expect the amount of recovered silver to be changing as more phones are processed. More helpfully, the units give us a huge hint: The recycler expects, on average, that they will recover 3.3 kilograms of silver per ton of recycled phones. }    Constant vs. Nonconstant Rates of Change  As we've emphasized already, what we are after here is the average rate of change for functions. We need to always be clear that what we have is only an average. If your average speed over the first hour of a trip is 58 miles per hour, we all understand that this gives an indication of how fast you were driving over the course of that hour overall, but we all also understand that this does not mean that you were driving 58 miles per hour the whole time, or even at any specific time.  It's possible that your speed stayed pretty close to 58 mph the whole time, but it's also possible that you drove 95 mph for part of the hour and were not moving at all during other parts of the hour (presumably when you got pulled over for doing 95.) Either way, you could have ended up with a 58 mph average speed. Likewise, it's possible that, say, 17 minutes into the trip you were going 58, but it's not at all unlikely that at that specific time you were going faster or slower. All we know is the average.  Likewise, knowing that the average rate of change in temperature was per hour from midnight till 10 a.m. tells us something valuable about the overall change in temperature, but it tells us nothing about whether the temperature stayed fairly stable or bounced around a lot, and it tells us nothing about the temperature at 3 a.m. or 7 a.m. or any other particular time.  It makes sense that our mathematical models can't give us this information. Finding an average speed or rate of temperature change only requires us to know where things stood at the start and at the end of period we're looking at. We don't need to know about how things varied along the way. To know what was going on at some point in between requires us to have a lot more information. Can you imagine how complicated it would be to create a mathematical model to precisely match up with everything that happens along the course of an hour's driving?  In some special cases, though, we can know more. If the rate of change is itself not changing (that is, if the rate of change is constant) then we know what the rate of change was at any given time - it's always the same. This is a very special situation that certainly can't be relied on to happen with things like driving or temperatures, but when it does occur, it certainly is a nice trait to have. We'll close this chapter by noting this and offering an example where this happens. We'll have a lot more to say about functions with constant rates of change in the following chapter!    The amount of a residential electric bill (in dollars) is a function of the electricity used (in kilowatt hours). The function is given by the formula . If my electric usage changes from 720 to 860 kilowatt hours, what will the average rate of change of my electric bill be as that usage increases? What if it then decreases from 860 kilowatt hours to 585 kilowatt hours? Does it seem likely that the rate of change will always be the same?    To determine the change in usage from to kilowatt hours, we need to know the amount of the bills for those usage levels.   So the average rate of change is   So we would conclude that as usage changes from 720 to 860 kilowatt hours, the bill changes at an average rate of per kilowatt hour.  Calculating the bill for 585 kilowatt hours we get:   And then:   So as the usage goes from 860 to 585 kilowatt hours the average rate of change is again per kilowatt hour. }  The fact that these two average rates of change are the same could be a coincidence, but there is reason to think something more might be going on here. The rate of change is giving us a rate per kilowatt hour, and it seems reasonable to suppose that the electric bill might be based on some set price per kilowatt hour. (Of course, it might not be, too, since there might be a discount or a surcharge for higher or lower usage amounts.)  Adding to this suspicion, though, is the fact that the average rate of change appears in the function formula. In fact, if you think through how you would go about calculating an electric bill if there were a set price per kilowatt hour, the given formula seems to match up with that pretty nicely.  While we are not yet able to say for certain that this average rate of change is in fact a constant rate of change, there seems to be good reason to think it might be.    Exercises   Average Rate of Change    Dahlia is running in a marathon. The distance she's covered (in miles) as a function of time since the race started (in hours) is shown in the table below:        Time  Distance        0.0  0.0        0.5  4.9        1.0  9.6        1.5  14.2        2.0  18.1        Find her average speed (rounded to two decimal places):   For the first hour of the race.    For the second hour of the race.    From one half hour into the race to the end of the second hour.    Over the entire two hours shown in the table.       a. 9.6 miles per hour  b. 8.5 miles per hour  c. 8.8 miles per hour  d. 9.05 miles per hour      Julia is absorbed in a really good book. The number of pages she's read as a function of time since she started reading (in hours) is shown in the table below:        Time  Pages        0.0  0        0.5  27        1.0  58        1.5  83        2.0  110        Find her average reading rate:   For the first hour.    For the second hour.    From one half hour in to the end of the second hour.    Over the entire two hours shown in the table.         The Dow Jones Industrial Average ( DJIA ) is a commonly used measure for the performance of the U.S. stock market. End-of-day values of the DJIA as a function of days from the start of June 2001 are given in the table below:        Days  DJIA        11  10922        12  10948        13  10872        14  10690        15  10624          What was the average rate of change (points per day) from June 11 (i.e., day 11) to June 13 (i.e., day 13)?    What was the average rate of change from June 13 to June 15?    What was the average rate of change from June 11 to June 14?      a. points per day  b. points per day  c. points per day.      I track the number of followers I have on Twitter as of the end of each week. My numbers for the last five weeks are included in the table below:        Week  Followers        1  922        2  1948        3  2872        4  4690        5  4124          What was the average rate of change (followers per week) from week 1 to week 4?    What was the average rate of change from week 4 to week 5?    What was the average rate of change from week 3 to week 5?        Find the average rate of change in the function between and .           Find the average rate of change in the function between and .      Find the average rate of change in the function between and .           Find the average rate of change in the function between and .      Find the average rate of change in the function between and .           Find the average rate of change in the function between and .      Find the average rate of change in the function between and .           Find the average rate of change in the function between and .      Interpreting Average Rate of Change    The amount of uranium fuel consumed by a nuclear reactor (in kg) to produce electricity (in megawatt hours) is given in the following table:        Uranium (kg)  Electricity (MWh)        70  26,885        120  49,660        What is the average rate of change in this function between the two points given in this table (rounded to one decimal place)? What are the units? What does this average rate of change tell you in practical terms?     megawatt-hours per kilogram. You can get megawatt-hours per kilogram on average for each kilogram of uranium between and kilograms      Uranium (used for as a fuel for nuclear reactors) is found in phosphate rock, which is normally mined for fertilizer. The amount of uranium that can be recovered (in kilograms) as a function of the amount of phosphate (in tons) produced by a mine in Namibia is given in the following table:        Phosphate (tons)  Uranium (kg)        30,000  6,200        50,000  10,400        What is the average rate of change in this function between the two input-output pairs given in this table? What are the units? What does this average rate of change tell you in practical terms?      Toby's predicted weight following a diet is function of how long he has been on the diet. After 3 months his predicted weight is 190 pounds, and after 9 months his predicted weight is 172 pounds. Find the average rate of change in this function between 3 and 9 months, and explain its practical meaning. Make sure to include appropriate units in your answer.     (predicted) pounds per months. Between 3 and 9 months on the diet, Toby is predicted to lose an average of 3 pounds per month.      Jessica is working on a weight-training program. The amount she can bench press is a function of time on the program. After 3 months on the program, she can bench 85 pounds. After 7 months, she can bench 105 pounds. Find the average rate of change in this function between 3 and 7 months, and explain its practical meaning, including units.      Tony's predicted weight after one year on a diet is a function of how many daily calories he consumes. If he consumes 2400 calories each day, his predicted weight is 210 pounds. If he consumes 2100 calories per day, his predicted weight is 198 pounds. Find the average rate of change in this function between these two pieces of information, and explain its practical meaning. Make sure to include appropriate units in your answer.     (predicted) pounds per daily Calorie. Going between 2400 and 2100 Calories per day, Tony is predicted to lose on average 0.04 pounds over the course of the year for each Calorie he cuts from his daily total.      Jessica is working on a cardio program to get into better shape. She has found that her maximum heart rate while working on an elliptical trainer is a function of the resistance setting. If she sets resistance at level 5, her maximum heart rate is 150. At level 8, her heart rate maxes out at 165. Find the average rate of change in this function between level 5 and level 8, and explain what it means in every day terms.      Constant vs. Nonconstant Rates of Change    After operating for 40 days, a wind turbine had produced 504 megawatt hours of electricity. After operating for 75 days the same turbine had produced 864 megawatt hours. Find the average rate of change in electricity produced during this time interval as a function of time, including units in your answer. Is it likely that this rate of change would always be the same?    10.29 megawatt-hours per day. It is unlikely that this would always be the same, because the electricity produced by the wind turbine each day depends on how much the wind is blowing and that is certainly not constant each day.      After following a strict diet for 5 weeks, Lou weighed 275 pounds. After 10 weeks her weight was down to 260 pounds. Find the average rate of change in Lou's weight as a function of time on the diet, including units. Does it seem likely that this rate of change would be constant?      A caterer's fee for a wedding depends on the number of invited guests. She uses the formula to set her prices, where is the number of guests.   Laurie and Mike originally planned to invite 80 guests to their wedding, and then decided to have a larger wedding, inviting 115 instead. Find the average rate of change in the caterer's charges resulting from this change. Include units in your answer.    After seeing how much it would cost to invite that many people, they trimmed their guest list down to 90. Find the average rate of change in the caterer's charges resulting from this change of plans. Include units in your answer.    Would it be reasonable to think that this average rate of change would always come out the same? Why or why not?       a. per guest  b. per guest  c. It is reasonable to expect that it would be, because it makes sense that the caterer would charge a certain set amount per guest, and also because the formula shows that she multiplies 35 times the number of guests and then adds an additional charge that doesn't depend on the number of guests.      A pharmacist's charge to prepare a topical skin cream is a function of the amount of active ingredient in the cream He uses the formula where is the amount of active ingredient in milligrams.   A patient was originally prescribed a 1000 milligram does, but the next month was increased to 1500 milligrams. Find the average rate of change of the cream's cost between these two doses.    The following month the prescription was increased again, to 1800 milligrams. Find the average rate of change in the cream's cost between these two doses.    Would it be reasonable to expect that this average rate of change will always come out to be the same, regardless of how the dosage changes? Why or why not?         The amount of gasoline (in gallons) that a refiner can produce from crude oil (in barrels) is given in the table below:        Crude Oil (barrels)  Gasoline (gallons)        1200  21,900        800  14,600          Find the average rate of change of this function between the two production levels given in the table.    What are the units of the average rate of change you found in (a)? What is the practical meaning of this average rate of change?    Does is seem likely that this rate of change would always be the same?      a. 18.25 gallons per barrel  b. gallons per barrel; the refiner is getting an average of 18.25 gallons of gas for each barrel of crude.  c. It seems likely that it would always be the same or very close to the same value, since the amount of gas you can extract from each barrel of crude oil is probably the same.      The amount of synthetic crude oil (in barrels) that a refiner can produce from lignite coal (in tons) is given in the table below:        Coal (tons)  Crude Oil (barrels)        750  2150        500  1400          Find the average rate of change of this function between the two production levels given in the table.    What are the units of the average rate of change you found in (a)? What is the practical meaning of this average rate of change?    Does is seem likely that this rate of change would always be the same?        Grab Bag    I'm driving down the thruway with my cruise control set. After 15 minutes I've traveled 18 miles. After 25 minutes I've traveled 30 miles.   Find the average rate of change in distance traveled as a function of time over this time interval, including units in your answer.    The units of your answer to (a) are not the units we usually would use for this rate of change. Change the units of time for this function and then recalculate the average rate of change with the more commonly used units.    Does it seem reasonable that this rate of change would always be the same?       a. 1.2 miles per minute  72 miles per hour  yes, because the cruise control is set. (in reality cruise control doesn't keep the speed at a constant, so the average rate of change will not always be exactly the same, but it is reasonable to treat it as constant since it maintains pretty much the same speed. So in reality the answer is no, but in a mathematical model it is reasonable to treat the situation as though the speed is constant).      Find the average rate of change in the function between and .      Find the average rate of change in the function between and .           On the planet Zoloft, the main food crop is cymbalta. A zoloftian farmer produced 1600 lexapros of cymbalta from a plot measuring 300 wellbutrins last year. This year he expanded his farm, and was able to produce 2800 lexapros from its 500 wellbutrins of land. Find the average rate of change in his production of cymbalta as a function of his farm size. Include units in your answer.      Thingmies (in gross) are a function of doohickeys (in litres). 300 litres of doohickeys results in 8500 gross of thingmies, while 11,000 gross of thingmies would result from 250 litres of doohickeys. Find the average rate of change of this function between these two pieces of data, including units in your answer.     gross per liter.      I'm riding my bike on a long distance ride. After 15 minutes I've traveled 3.8 miles. After 25 minutes I've traveled 6.2 miles.   Find the average rate of change in distance traveled as a function of time over this time interval, including units in your answer.    The units of your answer to (a) are not the units we usually would use for this rate of change. Change the units of time for this function and then recalculate the average rate of change with the more commonly used units.    Does it seem reasonable that this rate of change would always be the same?         The population of Ulcer Gulch, Colorado, as a function of years since 2000, is given by the formula . Find the average rate of change in the town's population between 2005 and 2011. Include units in your answer. Does it seem likely that this average rate of change would always be the same? Why or why not?    152 people per year. It is probably not always the same since the population of the town will not always be changing at the same rate. Also, in the formula there is one term which appears to add 200 people per year, but then there is a squared term which would not change at a steady rate.      A political consultant has produced a mathematical model which predicts the number of votes a candidate will receive in the election for West Macedon dogcatcher as a function of money spent on political consulting fees. He predicts that the candidate will receive 430 votes if he spends $500, but 700 votes if he spends $850.   What is the average rate of change in this function between these two prediction levels?    Explain the practical meaning of the average rate of change.    If the average rate of change were always the same, how many votes would the consultant predict she would receive if he spent $2000?    Does it seem reasonable that this rate of change would always be the same? Why or why not?         Find the average rate of change in on the interval .           The number of members of Eastonboro YMCA as a function of years since 2000, is given by the formula . Find the average rate of change in the Y's memberships between 2003 and 2011. Include units in your answer. Does it seem likely that this average rate of change would always be the same? Why or why not?      A political consultant has produced a mathematical model which predicts the number of votes a candidate will receive in the South Dakota primary as a function of days spent campaigning in the state. He predicts that the candidate will receive 80,000 votes if she spends 12 days campaigning, but only 50,000 votes if she spends 7 days campaigning.   What is the average rate of change in this function between the two prediction levels?    Explain the practical meaning of the average rate of change.    If the average rate of change were always the same, how many votes would the consultant predict she would receive if she spent 10 days campaigning?    Does it seem reasonable that this average rate of change would always be the same? Why or why not?       a. 6000 votes per day.  b. Between 7 and 12 days, the candidate is gaining on average 6000 votes per day for each day she spends campaigning in the state.  c. 68,000 votes  d. probably not, since it does not seem likely that there would be a perfectly fixed number of votes you'd always gain each day spent campaigning, but it is possible that the consultant's model does assume it is always the same, since it is only intended to make a prediction, not determine the actual exact number of votes.      Find the average rate of change in on the interval .      (This question is a continuation of question #21.) A caterer's fee for a wedding depends on the number of invited guests. She uses the formula to set her prices, where is the number of guests.   Calculate the caterer's fee for 80 guests. What is the average cost per guest if Laurie and Mike invite 80 guests?    Calculate the fee for 115 guests. What is the average cost per guest if they invite 115 guests?    Calculate the fee for 90 guests. What is the average cost per guest if they invite 90 guests?    Both these average costs you calculated here and the average rates of change you calculated in #21 can be thought of as the cost per guest invited. Yet the amounts are different. Explain the difference in practical terms between the cost-per-guest values you calculated in #21 and the cost-per-guest you calculated here.         "
+  "body": " Rates of Change   The ancient Greek philosopher Heraclitus is best known for saying the only constant is change . This is a quote that gets used a lot, mainly because it applies to so many situations. There aren't many things in this world that aren't in some way changing, and so change is an important consideration in the mathematical models we use to describe this world.  In the functions we've looked at so far, it's almost always been true that when you change the input value, the output value also changes. This is not a requirement for a function; a constant function like (which always give the exact same output no matter what you input) is a perfectly good function. But constant functions aren't really all that useful or interesting. Change is everywhere in the world, and so the functions we are likely to find useful to mathematically model the world will naturally be functions which reflect those changes.  In this section, we'll discuss rates of change in mathematical models.    Average Rates of Change  Suppose you are driving down the highway in a car. We can look at the distance you've travelled as a function of the time you've been driving. Let's also suppose we know the following:        Time (Hours)  Distance Traveled (miles)        0  0        1  58        It's no surprise that the distance you've traveled has changed as time goes by; that's kind of the point of driving down the highway in a car! You're moving.  We know from experience that moving can happen at different rates. Sometimes you move fast, sometimes you move slow. How fast were you moving in the first hour of your trip? Well, common sense says that you traveled 58 miles in one hour, so that means that your speed was 58 miles per hour.  Now, common sense also tells us that this 58 miles per hour is not the exact speed you were traveling at every single moment of that hour. When you're driving, of course you sometimes are going faster and sometimes going slower. You may have sped up to pass or going down hill, and may have slowed down in a construction zone, going up hill, or when you noticed that police car with a radar gun pointed at you. Even if you had the cruise control set at 58 for the entire hour, there would still be some variation in your speed (since cruise control does not maintain a perfectly constant speed). So, when we say you were going 58 miles per hour, we understand that this is an average speed.  Being a little more formal about this, we could write:   Now, this was an average speed we could calculate in our heads just using common sense. If we weren't looking at just the first hour or the trip we might not be able to do the calculation quite so simply, but we can adapt. Suppose we want to calculate an average speed based on this portion of your trip:        Time (Hours)  Distance Traveled (miles)        1  58        2.5  149.5        The distance traveled over this portion of the trip can be calculated by subtracting miles. The time elapsed could also be found by subtraction - - this portion of the trip took hours. Then:   So, the average speed for this portion of the trip was 61 miles per hour. Not surprisingly, this is a different average speed that what we calculated for the first hour. It stands to reason that since your speed varies, your average speed also will vary depending on what portion of your trip we are looking at.  Notice that in both cases, we essentially did the same thing. To find the average speed (that is, the average rate of change in the distance traveled as a function of time), we found the distance traveled (the change in the output) by subtracting and divided it by the time elapsed (the change in the input) which we also found by subtracting.  We can generalize this as follows:     Average Rate of Change  The Average Rate of Change ( AROC ) Formula   The average rate of change of between and is   (The symbol means the change in .)    This formula just generalizes the speed example we were discussing above (where the output was distance and input was time.) But it applies to lots of other things other than speed - it can be used to find the average rate of change for any function at all.    The official temperature at the Rochester International Airport (in degrees Fahrenheit) as a function of time (in hours) since midnight is shown in the following table:        Time (hours)  Temperature ( )        0  48        6  39        10  48        Find the average rate of change in the temperature   between midnight and 6 a.m.,    between 6 a.m. and 10 a.m., and    between midnight and 10 a.m.         Following the formula, using the temperatures at midnight (i.e. at time = 0) and 6 a.m. (i.e. at time = 6): So, between midnight and 6 a.m. the temperature was changing at an average rate of per hour. Equivalently, we could say it was dropping at average rate of per hour (saying dropping indicates direction and so eliminates the need for the negative sign.)    Following the same approach: So, between 6 a.m. and 10 a.m. the temperature was increasing at an average rate of per hour.    Again: So between midnight and 10 a.m. the average rate of change of the temperature was per hour. Note that this does not mean that the temperature was not changing! This average rate of change means that when you average out all the changes the overall increases and decreases balance each other out.    The notion of average rate of change can be applied to any function, regardless of whether or not we have any particular mathematical model in mind.    Find the average rate of change in between and     To find the average rate of change we need both inputs and outputs. We are given the two inputs, but we need to use the function formula to find the corresponding outputs.   Using these in the AROC formula we get:   So the average rate of change of this function between and is . }    Interpreting Average Rates of Change  When we are talking about a car traveling down the highway, it's not much of a stretch to realize that the rate of change we are talking about is a speed, and if the distance is in miles and time is in hours, it's fairly obvious that this speed would be measured in miles per hour. Likewise, if temperature is in and time is in hours, it's not hard to see that this functions average rate of change would be measure in per hour.  But sometimes we are looking at models where common sense isn't so reliable a guide, either because the model could be set up to work in more than one way and we're not sure about how it actually is set up, or because what we are modeling is unfamiliar. How do we interpret and put units on average rates of change then?  Fortunately, there is always a clear pattern to the units, which can help with interpretation. When we calculated that first speed, we took and got an average speed of 58 miles per hour. Now, our attention was mainly focused on the numbers. That 58 came from dividing , but now notice the units. We are dividing and the units we end up with were miles per hour, which can also be written as miles\/hour . The fact that this looks like just another way of writing the fraction is not a coincidence. Units for average rates of change always work out this way!  When we found the average rate of temperature change between midnight and 6 a.m. we ended up with to get the number , but the units per hour came from the fact that the numerator was a change of temperature in degrees Fahrenheit and the denominator was a change of time in hours. It was this that made the average rate of change be measured in \/hour or per hour .  In general:     Average Rate of Change Units  Units of Average Rate of Change   The units of an average rate of change are always output units\/input units   which can also be expressed as   output units per input unit .      As I drive down the highway, the distance I've traveled is a function of the amount of gasoline I've used. Some data for this function is given in the table below:        Gasoline (gallons)  Distance (miles)        3.2  108.6        7.5  255.8        What is the average rate of change in this function between the two points given in this table (rounded to one decimal place)? What are the units? What does this average rate of change tell you in practical terms?    We are treating distance as a function of gasoline, so distance is the output and gasoline is the input. So, using the AROC formula we get:   The units are always output units per input unit so this means the average rate of change is actually 34.2 miles per gallon .  The average rate of change tells us the rate at which distance is changing as the amount of gas used changes. In other words, how far you go versus how much gas you burn. It might not be easy to see what the practical meaning is based just on that description though. The units give us a clue though. Just saying 34.2 miles per gallon gives a huge hint that we are talking about my average gas mileage for this portion of the trip. }  As in this example, the units of the average rate of change often give us a big hint about what the average rate of change actually means.    Mobile phones contain small amounts of valuable metals, and increasingly phones are being recycled to reclaim these materials. Suppose that the amount of silver (in kilograms) that a recycler expects can be recovered is a function of the phones' weight (in tons).  The recycler expects to recover 16.1 kilograms of silver from 5 tons of used phones and 32.7 kilograms from 10 tons. Find the average rate of change of this function (rounded to one decimal place) including the appropriate units. What does this average rate of change tell you in a practical sense?    Silver is a function of phones, the units are output units per input unit , so using this and rounding we conclude that the average rate of change is 3.3 kilograms of silver per ton of recycled phones .  To interpret this, we know that the amount of expected silver to be recovered changes relative to the amount of phones, so this rate should tell us on average how quickly we expect the amount of recovered silver to be changing as more phones are processed. More helpfully, the units give us a huge hint: The recycler expects, on average, that they will recover 3.3 kilograms of silver per ton of recycled phones. }    Constant vs. Nonconstant Rates of Change  As we've emphasized already, what we are after here is the average rate of change for functions. We need to always be clear that what we have is only an average. If your average speed over the first hour of a trip is 58 miles per hour, we all understand that this gives an indication of how fast you were driving over the course of that hour overall, but we all also understand that this does not mean that you were driving 58 miles per hour the whole time, or even at any specific time.  It's possible that your speed stayed pretty close to 58 mph the whole time, but it's also possible that you drove 95 mph for part of the hour and were not moving at all during other parts of the hour (presumably when you got pulled over for doing 95.) Either way, you could have ended up with a 58 mph average speed. Likewise, it's possible that, say, 17 minutes into the trip you were going 58, but it's not at all unlikely that at that specific time you were going faster or slower. All we know is the average.  Likewise, knowing that the average rate of change in temperature was per hour from midnight till 10 a.m. tells us something valuable about the overall change in temperature, but it tells us nothing about whether the temperature stayed fairly stable or bounced around a lot, and it tells us nothing about the temperature at 3 a.m. or 7 a.m. or any other particular time.  It makes sense that our mathematical models can't give us this information. Finding an average speed or rate of temperature change only requires us to know where things stood at the start and at the end of period we're looking at. We don't need to know about how things varied along the way. To know what was going on at some point in between requires us to have a lot more information. Can you imagine how complicated it would be to create a mathematical model to precisely match up with everything that happens along the course of an hour's driving?  In some special cases, though, we can know more. If the rate of change is itself not changing (that is, if the rate of change is constant) then we know what the rate of change was at any given time - it's always the same. This is a very special situation that certainly can't be relied on to happen with things like driving or temperatures, but when it does occur, it certainly is a nice trait to have. We'll close this chapter by noting this and offering an example where this happens. We'll have a lot more to say about functions with constant rates of change in the following chapter!    The amount of a residential electric bill (in dollars) is a function of the electricity used (in kilowatt hours). The function is given by the formula . If my electric usage changes from 720 to 860 kilowatt hours, what will the average rate of change of my electric bill be as that usage increases? What if it then decreases from 860 kilowatt hours to 585 kilowatt hours? Does it seem likely that the rate of change will always be the same?    To determine the change in usage from to kilowatt hours, we need to know the amount of the bills for those usage levels.   So the average rate of change is   So we would conclude that as usage changes from 720 to 860 kilowatt hours, the bill changes at an average rate of per kilowatt hour.  Calculating the bill for 585 kilowatt hours we get:   And then:   So as the usage goes from 860 to 585 kilowatt hours the average rate of change is again per kilowatt hour. }  The fact that these two average rates of change are the same could be a coincidence, but there is reason to think something more might be going on here. The rate of change is giving us a rate per kilowatt hour, and it seems reasonable to suppose that the electric bill might be based on some set price per kilowatt hour. (Of course, it might not be, too, since there might be a discount or a surcharge for higher or lower usage amounts.)  Adding to this suspicion, though, is the fact that the average rate of change appears in the function formula. In fact, if you think through how you would go about calculating an electric bill if there were a set price per kilowatt hour, the given formula seems to match up with that pretty nicely.  While we are not yet able to say for certain that this average rate of change is in fact a constant rate of change, there seems to be good reason to think it might be.    Exercises   Average Rate of Change    Dahlia is running in a marathon. The distance she's covered (in miles) as a function of time since the race started (in hours) is shown in the table below:        Time  Distance        0.0  0.0        0.5  4.9        1.0  9.6        1.5  14.2        2.0  18.1        Find her average speed (rounded to two decimal places):   For the first hour of the race.    For the second hour of the race.    From one half hour into the race to the end of the second hour.    Over the entire two hours shown in the table.       a. 9.6 miles per hour  b. 8.5 miles per hour  c. 8.8 miles per hour  d. 9.05 miles per hour      Julia is absorbed in a really good book. The number of pages she's read as a function of time since she started reading (in hours) is shown in the table below:        Time  Pages        0.0  0        0.5  27        1.0  58        1.5  83        2.0  110        Find her average reading rate:   For the first hour.    For the second hour.    From one half hour in to the end of the second hour.    Over the entire two hours shown in the table.         The Dow Jones Industrial Average ( DJIA ) is a commonly used measure for the performance of the U.S. stock market. End-of-day values of the DJIA as a function of days from the start of June 2001 are given in the table below:        Days  DJIA        11  10922        12  10948        13  10872        14  10690        15  10624          What was the average rate of change (points per day) from June 11 (i.e., day 11) to June 13 (i.e., day 13)?    What was the average rate of change from June 13 to June 15?    What was the average rate of change from June 11 to June 14?      a. points per day  b. points per day  c. points per day.      I track the number of followers I have on Twitter as of the end of each week. My numbers for the last five weeks are included in the table below:        Week  Followers        1  922        2  1948        3  2872        4  4690        5  4124          What was the average rate of change (followers per week) from week 1 to week 4?    What was the average rate of change from week 4 to week 5?    What was the average rate of change from week 3 to week 5?        Find the average rate of change in the function between and .           Find the average rate of change in the function between and .      Find the average rate of change in the function between and .           Find the average rate of change in the function between and .      Find the average rate of change in the function between and .           Find the average rate of change in the function between and .      Find the average rate of change in the function between and .           Find the average rate of change in the function between and .      Interpreting Average Rate of Change    The amount of uranium fuel consumed by a nuclear reactor (in kg) to produce electricity (in megawatt hours) is given in the following table:        Uranium (kg)  Electricity (MWh)        70  26,885        120  49,660        What is the average rate of change in this function between the two points given in this table (rounded to one decimal place)? What are the units? What does this average rate of change tell you in practical terms?     megawatt-hours per kilogram. You can get megawatt-hours per kilogram on average for each kilogram of uranium between and kilograms      Uranium (used for as a fuel for nuclear reactors) is found in phosphate rock, which is normally mined for fertilizer. The amount of uranium that can be recovered (in kilograms) as a function of the amount of phosphate (in tons) produced by a mine in Namibia is given in the following table:        Phosphate (tons)  Uranium (kg)        30,000  6,200        50,000  10,400        What is the average rate of change in this function between the two input-output pairs given in this table? What are the units? What does this average rate of change tell you in practical terms?      Toby's predicted weight following a diet is function of how long he has been on the diet. After 3 months his predicted weight is 190 pounds, and after 9 months his predicted weight is 172 pounds. Find the average rate of change in this function between 3 and 9 months, and explain its practical meaning. Make sure to include appropriate units in your answer.     (predicted) pounds per months. Between 3 and 9 months on the diet, Toby is predicted to lose an average of 3 pounds per month.      Jessica is working on a weight-training program. The amount she can bench press is a function of time on the program. After 3 months on the program, she can bench 85 pounds. After 7 months, she can bench 105 pounds. Find the average rate of change in this function between 3 and 7 months, and explain its practical meaning, including units.      Tony's predicted weight after one year on a diet is a function of how many daily calories he consumes. If he consumes 2400 calories each day, his predicted weight is 210 pounds. If he consumes 2100 calories per day, his predicted weight is 198 pounds. Find the average rate of change in this function between these two pieces of information, and explain its practical meaning. Make sure to include appropriate units in your answer.     (predicted) pounds per daily Calorie. Going between 2400 and 2100 Calories per day, Tony is predicted to lose on average 0.04 pounds over the course of the year for each Calorie he cuts from his daily total.      Jessica is working on a cardio program to get into better shape. She has found that her maximum heart rate while working on an elliptical trainer is a function of the resistance setting. If she sets resistance at level 5, her maximum heart rate is 150. At level 8, her heart rate maxes out at 165. Find the average rate of change in this function between level 5 and level 8, and explain what it means in every day terms.      Constant vs. Nonconstant Rates of Change    After operating for 40 days, a wind turbine had produced 504 megawatt hours of electricity. After operating for 75 days the same turbine had produced 864 megawatt hours. Find the average rate of change in electricity produced during this time interval as a function of time, including units in your answer. Is it likely that this rate of change would always be the same?    10.29 megawatt-hours per day. It is unlikely that this would always be the same, because the electricity produced by the wind turbine each day depends on how much the wind is blowing and that is certainly not constant each day.      After following a strict diet for 5 weeks, Lou weighed 275 pounds. After 10 weeks her weight was down to 260 pounds. Find the average rate of change in Lou's weight as a function of time on the diet, including units. Does it seem likely that this rate of change would be constant?      A caterer's fee for a wedding depends on the number of invited guests. She uses the formula to set her prices, where is the number of guests.   Laurie and Mike originally planned to invite 80 guests to their wedding, and then decided to have a larger wedding, inviting 115 instead. Find the average rate of change in the caterer's charges resulting from this change. Include units in your answer.    After seeing how much it would cost to invite that many people, they trimmed their guest list down to 90. Find the average rate of change in the caterer's charges resulting from this change of plans. Include units in your answer.    Would it be reasonable to think that this average rate of change would always come out the same? Why or why not?       a. per guest  b. per guest  c. It is reasonable to expect that it would be, because it makes sense that the caterer would charge a certain set amount per guest, and also because the formula shows that she multiplies 35 times the number of guests and then adds an additional charge that doesn't depend on the number of guests.      A pharmacist's charge to prepare a topical skin cream is a function of the amount of active ingredient in the cream He uses the formula where is the amount of active ingredient in milligrams.   A patient was originally prescribed a 1000 milligram does, but the next month was increased to 1500 milligrams. Find the average rate of change of the cream's cost between these two doses.    The following month the prescription was increased again, to 1800 milligrams. Find the average rate of change in the cream's cost between these two doses.    Would it be reasonable to expect that this average rate of change will always come out to be the same, regardless of how the dosage changes? Why or why not?         The amount of gasoline (in gallons) that a refiner can produce from crude oil (in barrels) is given in the table below:        Crude Oil (barrels)  Gasoline (gallons)        1200  21,900        800  14,600          Find the average rate of change of this function between the two production levels given in the table.    What are the units of the average rate of change you found in (a)? What is the practical meaning of this average rate of change?    Does is seem likely that this rate of change would always be the same?      a. 18.25 gallons per barrel  b. gallons per barrel; the refiner is getting an average of 18.25 gallons of gas for each barrel of crude.  c. It seems likely that it would always be the same or very close to the same value, since the amount of gas you can extract from each barrel of crude oil is probably the same.      The amount of synthetic crude oil (in barrels) that a refiner can produce from lignite coal (in tons) is given in the table below:        Coal (tons)  Crude Oil (barrels)        750  2150        500  1400          Find the average rate of change of this function between the two production levels given in the table.    What are the units of the average rate of change you found in (a)? What is the practical meaning of this average rate of change?    Does is seem likely that this rate of change would always be the same?        Grab Bag    I'm driving down the thruway with my cruise control set. After 15 minutes I've traveled 18 miles. After 25 minutes I've traveled 30 miles.   Find the average rate of change in distance traveled as a function of time over this time interval, including units in your answer.    The units of your answer to (a) are not the units we usually would use for this rate of change. Change the units of time for this function and then recalculate the average rate of change with the more commonly used units.    Does it seem reasonable that this rate of change would always be the same?       a. 1.2 miles per minute  72 miles per hour  yes, because the cruise control is set. (in reality cruise control doesn't keep the speed at a constant, so the average rate of change will not always be exactly the same, but it is reasonable to treat it as constant since it maintains pretty much the same speed. So in reality the answer is no, but in a mathematical model it is reasonable to treat the situation as though the speed is constant).      Find the average rate of change in the function between and .      Find the average rate of change in the function between and .           On the planet Zoloft, the main food crop is cymbalta. A zoloftian farmer produced 1600 lexapros of cymbalta from a plot measuring 300 wellbutrins last year. This year he expanded his farm, and was able to produce 2800 lexapros from its 500 wellbutrins of land. Find the average rate of change in his production of cymbalta as a function of his farm size. Include units in your answer.      Thingmies (in gross) are a function of doohickeys (in litres). 300 litres of doohickeys results in 8500 gross of thingmies, while 11,000 gross of thingmies would result from 250 litres of doohickeys. Find the average rate of change of this function between these two pieces of data, including units in your answer.     gross per liter.      I'm riding my bike on a long distance ride. After 15 minutes I've traveled 3.8 miles. After 25 minutes I've traveled 6.2 miles.   Find the average rate of change in distance traveled as a function of time over this time interval, including units in your answer.    The units of your answer to (a) are not the units we usually would use for this rate of change. Change the units of time for this function and then recalculate the average rate of change with the more commonly used units.    Does it seem reasonable that this rate of change would always be the same?         The population of Ulcer Gulch, Colorado, as a function of years since 2000, is given by the formula . Find the average rate of change in the town's population between 2005 and 2011. Include units in your answer. Does it seem likely that this average rate of change would always be the same? Why or why not?    152 people per year. It is probably not always the same since the population of the town will not always be changing at the same rate. Also, in the formula there is one term which appears to add 200 people per year, but then there is a squared term which would not change at a steady rate.      A political consultant has produced a mathematical model which predicts the number of votes a candidate will receive in the election for West Macedon dogcatcher as a function of money spent on political consulting fees. He predicts that the candidate will receive 430 votes if he spends $500, but 700 votes if he spends $850.   What is the average rate of change in this function between these two prediction levels?    Explain the practical meaning of the average rate of change.    If the average rate of change were always the same, how many votes would the consultant predict she would receive if he spent $2000?    Does it seem reasonable that this rate of change would always be the same? Why or why not?         Find the average rate of change in on the interval .           The number of members of Eastonboro YMCA as a function of years since 2000, is given by the formula . Find the average rate of change in the Y's memberships between 2003 and 2011. Include units in your answer. Does it seem likely that this average rate of change would always be the same? Why or why not?      A political consultant has produced a mathematical model which predicts the number of votes a candidate will receive in the South Dakota primary as a function of days spent campaigning in the state. He predicts that the candidate will receive 80,000 votes if she spends 12 days campaigning, but only 50,000 votes if she spends 7 days campaigning.   What is the average rate of change in this function between the two prediction levels?    Explain the practical meaning of the average rate of change.    If the average rate of change were always the same, how many votes would the consultant predict she would receive if she spent 10 days campaigning?    Does it seem reasonable that this average rate of change would always be the same? Why or why not?       a. 6000 votes per day.  b. Between 7 and 12 days, the candidate is gaining on average 6000 votes per day for each day she spends campaigning in the state.  c. 68,000 votes  d. probably not, since it does not seem likely that there would be a perfectly fixed number of votes you'd always gain each day spent campaigning, but it is possible that the consultant's model does assume it is always the same, since it is only intended to make a prediction, not determine the actual exact number of votes.      Find the average rate of change in on the interval .      This question continues . A caterer's fee for a wedding depends on the number of invited guests. She uses the formula to set her prices, where is the number of guests.   Calculate the caterer's fee for 80 guests. What is the average cost per guest if Laurie and Mike invite 80 guests?    Calculate the fee for 115 guests. What is the average cost per guest if they invite 115 guests?    Calculate the fee for 90 guests. What is the average cost per guest if they invite 90 guests?    Compare the average costs per guest in parts (a) through (c) with the average rates of change in . What does each measure tell you about the cost of inviting guests?       a. , or per guest.  b. , or about per guest.  c. , or about per guest.  d. Each additional guest increases the fee by . The average cost per guest, , also includes each guest’s share of the fixed fee.      "
 },
 {
   "id": "RatesofChange-3-14",
@@ -13582,9 +13582,9 @@ var ptx_lunr_docs = [
   "body": "  After following a strict diet for 5 weeks, Lou weighed 275 pounds. After 10 weeks her weight was down to 260 pounds. Find the average rate of change in Lou's weight as a function of time on the diet, including units. Does it seem likely that this rate of change would be constant?   "
 },
 {
-  "id": "RatesofChange-6-4-2-3",
+  "id": "catering-rate",
   "level": "2",
-  "url": "RatesofChange.html#RatesofChange-6-4-2-3",
+  "url": "RatesofChange.html#catering-rate",
   "type": "Exercise",
   "number": "4.6.4.3.3",
   "title": "",
@@ -13732,7 +13732,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "4.6.4.4.13",
   "title": "",
-  "body": "  (This question is a continuation of question #21.) A caterer's fee for a wedding depends on the number of invited guests. She uses the formula to set her prices, where is the number of guests.   Calculate the caterer's fee for 80 guests. What is the average cost per guest if Laurie and Mike invite 80 guests?    Calculate the fee for 115 guests. What is the average cost per guest if they invite 115 guests?    Calculate the fee for 90 guests. What is the average cost per guest if they invite 90 guests?    Both these average costs you calculated here and the average rates of change you calculated in #21 can be thought of as the cost per guest invited. Yet the amounts are different. Explain the difference in practical terms between the cost-per-guest values you calculated in #21 and the cost-per-guest you calculated here.      "
+  "body": "  This question continues . A caterer's fee for a wedding depends on the number of invited guests. She uses the formula to set her prices, where is the number of guests.   Calculate the caterer's fee for 80 guests. What is the average cost per guest if Laurie and Mike invite 80 guests?    Calculate the fee for 115 guests. What is the average cost per guest if they invite 115 guests?    Calculate the fee for 90 guests. What is the average cost per guest if they invite 90 guests?    Compare the average costs per guest in parts (a) through (c) with the average rates of change in . What does each measure tell you about the cost of inviting guests?       a. , or per guest.  b. , or about per guest.  c. , or about per guest.  d. Each additional guest increases the fee by . The average cost per guest, , also includes each guest’s share of the fixed fee.   "
 },
 {
   "id": "FoundationsOfFunctionsReviewQuestions",
@@ -13741,95 +13741,95 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "4.7",
   "title": "Foundations of Functions Review Questions",
-  "body": " Foundations of Functions Review Questions   Function Terminology  Each of the following relationships can be represented by a function. For each relationship   state the input variable and quantity,    state the output variable and quantity,    describe the relationship as a function using the phrasing  is a function of  using both the variables and the quantities they represent, and    write an equation which relates the variables and the function.     You may find it helpful to draw a function diagram.     The price for a gallon of gas can be determined by the number of days since a significant world event, . The function used to determine this is called .       Input: Number of days since significant world event,     Output: Price of a gallon of gas,     Relationship: The price of a gallon of gas is a function of the number of days since a significant world event; is a function of     Equation:          The number of hours of sleep, , a new parent gets per night is determined by the age of a newborn, , measured in weeks. The function used to determine this is called .       Input: Age of newborn in weeks,     Output: Hours of sleep per night,     Relationship: The number of hours of sleep a new parent gets is a function of the age of a newborn; is a function of     Equation:          The function outputs the number of new positive covid cases per day, , as a result of days since a new variant first emerges, .       Input: Days since new variant emerges,     Output: Number of new positive covid cases per day,     Relationship: The number of new positive covid cases per day is a function of the number of days since a new varient emerges; is a function of     Equation:          The total profit, , a company earns is determined by how many products it sells, , using the function .       Input: Number of products sold,     Output: Total profit earned,     Relationship: The total profit earned by a company is a function of how many products it sells; is a function of     Equation:          The amount of yarn, , needed to knit a scarf is based on the size, , using the function .       Input: Size of scarf,     Output: Amount of yarn needed,     Relationship: The amount of yarn you need for a scarf is a function of the size of the scarf; is a function of     Equation:          The amount time, , needed to get to your destination depends on the distance you are driving, , using the function .       Input: Distance you are driving,     Output: Time needed to get to destination,     Relationship: The time needed to get to your destination is a function of the distance you are driving; is a function of     Equation:         In each of the following problems, two variables and the quantities they represent are given, and an equation relating these variables with a function is also given.   State the input variable and quantity,    State the output variable and quantity, and    describe the relationship using both the variables and the quantities they represent using the phrasing  a function of  .         is the number of minutes needed to commute to campus, is the distance to campus in miles, and .       Input: Distance to campus in miles,     Output: Number of minutes needed to commute to campus,     Relationship: The number of minutes needed to commute to campus is a function of the distance in miles to campus; is a function of           is the number of years needed to save dollars. .       Input: Amount of money needed in dollars,     Output: Number of years needed to save,     Relationship: The number of years needed to save is a function of the amount of money needed; is a function of          The interest rate for an auto loan, , an individual qualifies for is dependent on their credit score, . .       Input: Credit score,     Output: Interest rate for auto loan,     Relationship: The interest rate for any auto loan is a function of their credit score; is a function of           is the wind chill resulting from the speed of the wind, . .       Input: Wind speed,     Output: Wind chill,     Relationship: The wind chill is a function of the wind speed; is a function of           Functions and Formulas     If , find .           If , find .           If , find .           If , find .           If , find .           If , find .           If , find .           The height (in meters) of a diver jumping off a 10-meter platform seconds after jumping is given by . Evaluate and write a sentence interpreting the result.    At seconds, the diver is at meters.      The amount of federal income tax an individual making less than pays can be calculated by the function . Use the function to determine the federal income tax for someone who made .            Determining Whether or Not a Rule is a Function  Each of the following exercises describes a rule which could be used to process information. Determine whether or not the given rule is a function. Clearly justify your answer.     Let be the rule that assigns the UPC code to each item for sale in Wegmans.    Yes      Let be the rule that assigns the item being sold to the store 5 Below.    No      Let be the rule that gives the current GPA of each student at FLCC.    Yes       is the rule that gives the menu item for a specific restaurant.    No       is the rule that gives the eye color for each person getting an eye exam.    Yes       is the rule that assigns a textbook its length, in pages.    Yes           Yes           Yes       Domain and Range     Let be the rule that gives the birthday of each living person born in the United States. What is the domain of ? What is the range of ?    Domain: All living people born in the United States. Range: The month-and-day birthdays attained by those people, including February 29 when applicable.      Let be the rule that gives the shoe size of each person renting bowling shoes on a given day. What is the domain of ? What is the range of ?    Domain: Bowlers. Range: Possible shoe sizes.       is the rule that assigns a Social Security number to each citizen of the United States. What is the domain of ? What is the range of ?    Domain: All US citizens. Range: All possible 9-digit combinations.      What is the domain of ?    Domain: All real numbers      What is the domain of ?    Domain: All real numbers      What is the domain of ?    Domain: All real numbers except ,       What is the domain of ?           What is the domain of ?    Domain: All real numbers except ,       What is the domain of ?            Functions and Graphs     Rewrite the function given below as a set of coordinate pairs.      , , ,       For the following function notation, rewrite as a coordinate pair:                          a. b. c. d.       For the following coordinate pairs, rewrite using function notation, assume :                               a. b. c. d. e.       Use your calculator to create a table of values for the function for . Sketch a coordinate plane and plot the points on your graph.                                                                                         Use your calculator to create a table of values of the function for , or create the table yourself by hand. Then sketch a coordinate plane and plot these points on it. Use the points you plotted to sketch what the graph of appears to be.                                                                 In which quadrant do each of the following coordinate pairs lie:                          a. II b. IV c. III d. None (between I and IV)      Is a function? Why or why not?    Yes      Is a function? Why or why not?    No      Use your calculator to obtain a graph for the function in the standard window. Use your graph to find , , and .     , ,       Use your calculator to obtain a graph for the function in the window , . Use your graph to find and .     ,       Sketch a possible graph for the following scenarios, labeling axes and any other important information:   The amount of snowfall as a function of time during a blizzard.    The sales of sunscreen as a function of time since the start of the year in New York State.    The amount of food a caterer plans to make as a function of how many people are attending a wedding.       Answers will vary. a. The graph should be generally increasing at potentially variable rates leveling off at the end of the blizzard. b. The graph should increase through the spring and summer and decrease into the fall and winter. c. The graph should increase at a constant rate.      Are the following graphs of possible functions?        a.     b.     c.        a. Yes b. Yes c. No       Solve Graphically  Solve each of the following equations graphically. You may need to adjust your window settings. Equations many have more than one solution. Round your answers to two decimal places if necessary.                       or            No solution                                                                               Function Models  For the following, evaluate and state your answers in ordinary English.     The cost to print a textbook is a function of the length (number of pages) and can be calculated using the function . What will be the total cost if the textbook is pages long?     ; The total cost to print a page textbook is .      You are on salary and get paid a set amount per week for working hours, and on top of that get paid a certain dollar amount for each hour you work over hours. Your weekly take home pay can be calculated using the function . How many hours did you work if your weekly take home pay was ?     ; If you got paid dollars, then you worked hours that week.      A batter hits a baseball and the ball's height, in feet, after seconds is given by the function . What is the ball's height seconds after the batter hits it?     ; The height of the ball was feet seconds after being hit.     Give an interpretation in ordinary English for the following information given in function notation:     The cost to host my child's birthday party at a bowling alley is a function of the number of children she invites. Interpret .    If children are invited, then the cost is       A student's score on a unit exam is a function of the number of points they earned out of fifty. Interpret .    On the unit exam, points earned out of , yields a .      The temperature in degrees Fahrenheit is a function of the temperature in degrees Celsius. Interpret .     C= F     Express the following information using function notation.     The amount due for this monthly cell phone plan is a function of the number of minutes the customer used. was due when minutes were used.           The distance a runner has traveled is a function of the time, in minutes, she has been running. A runner has traveled miles after running minutes.           The cost to purchase a large pizza is a function of how many toppings you add. I added toppings and my pizza cost .          For the following scenarios give the relevant domain and relevant range:     The amount of rain in my rain barrel, in inches, is a function of the number of hours in a day it has been raining.    Domain: , Range:       The amount of people that are allowed to attend a church service is a function of the number of seats available.    Domain: , Range:       A girl scout is selling cookies for a box. Her profits for selling number of boxes can be calculated using the function . Give a reasonable relevant domain and relevant range for this function.    A reasonable domain is the whole numbers . Its corresponding range is , from to dollars in steps of dollars.       Implicit Functions     Solve the equation explicitly for .           Solve the equation explicitly for .           Rewrite the equation so is a function of : .           Rewrite the equation so is a function of : .           Rewrite the equation so is a function of : .           Solve the equation for : .            Rates of Change     The table below gives average price of a gallon of gas in NYS in January of each year.    What is the average rate of change (AROC) from 2015 to 2022?    What is the average rate of change (AROC) from 2015 to 2021?    What is the average rate of change (AROC) from 2019 to 2021?    Write a sentence interpreting the AROC from part (b).       a. dollars per gallon per year.  b. dollars per gallon per year.  c. dollars per gallon per year.  d. The price fell by about dollars per gallon per year, on average, from 2015 to 2021.      The table below gives the number of kilotons of emitted by the United States.   Calculate the AROC and write a sentence interpreting the result.     ; The amount of has dropped an average of kilotons per year.      Rachel is driving to visit her mother and her distance from home is a function of how many hours she has been driving. After hours she is miles from her house. After hours she is miles from her house. Find the average rate of change in her distance from home between hours and hours of her driving. Do you expect this rate to remain constant over the course of her entire trip?           When Ben was 5-years old he was inches tall. Ben is now 8-years old and is inches tall. Find the average rate of change in Ben's height as a function of his age. Do you expect this rate to remain constant over time?     ins\/year; No.      A pizza place offers a special on a large cheese pizza plus extra per topping added. I ordered a large pizza with toppings and the total (before tax) was . My sister ordered a large pizza with toppings and her total (before tax) was . Find the average rate of change in cost as a function of the number of toppings ordered on the pizza. Do you expect this rate to remain constant?     \/topping; yes      Find the AROC of the function between and .           Find the AROC of the function between and .           Find the average rate of change in the function between and .           Find the average rate of change in the function between and .           Find the average rate of change in the function between and .           "
+  "body": " Foundations of Functions Review Questions   Function Terminology    Writing functions from descriptions   Each of the following relationships can be represented by a function. For each relationship   state the input variable and quantity,    state the output variable and quantity,    describe the relationship as a function using the phrasing  is a function of  using both the variables and the quantities they represent, and    write an equation which relates the variables and the function.     You may find it helpful to draw a function diagram.     The price for a gallon of gas can be determined by the number of days since a significant world event, . The function used to determine this is called .       Input: Number of days since significant world event,     Output: Price of a gallon of gas,     Relationship: The price of a gallon of gas is a function of the number of days since a significant world event; is a function of     Equation:          The number of hours of sleep, , a new parent gets per night is determined by the age of a newborn, , measured in weeks. The function used to determine this is called .       Input: Age of newborn in weeks,     Output: Hours of sleep per night,     Relationship: The number of hours of sleep a new parent gets is a function of the age of a newborn; is a function of     Equation:          The function outputs the number of new positive covid cases per day, , as a result of days since a new variant first emerges, .       Input: Days since new variant emerges,     Output: Number of new positive covid cases per day,     Relationship: The number of new positive covid cases per day is a function of the number of days since a new varient emerges; is a function of     Equation:          The total profit, , a company earns is determined by how many products it sells, , using the function .       Input: Number of products sold,     Output: Total profit earned,     Relationship: The total profit earned by a company is a function of how many products it sells; is a function of     Equation:          The amount of yarn, , needed to knit a scarf is based on the size, , using the function .       Input: Size of scarf,     Output: Amount of yarn needed,     Relationship: The amount of yarn you need for a scarf is a function of the size of the scarf; is a function of     Equation:          The amount time, , needed to get to your destination depends on the distance you are driving, , using the function .       Input: Distance you are driving,     Output: Time needed to get to destination,     Relationship: The time needed to get to your destination is a function of the distance you are driving; is a function of     Equation:          Identifying inputs and outputs   In each of the following problems, two variables and the quantities they represent are given, and an equation relating these variables with a function is also given.   State the input variable and quantity,    State the output variable and quantity, and    describe the relationship using both the variables and the quantities they represent using the phrasing  a function of  .         is the number of minutes needed to commute to campus, is the distance to campus in miles, and .       Input: Distance to campus in miles,     Output: Number of minutes needed to commute to campus,     Relationship: The number of minutes needed to commute to campus is a function of the distance in miles to campus; is a function of           is the number of years needed to save dollars. .       Input: Amount of money needed in dollars,     Output: Number of years needed to save,     Relationship: The number of years needed to save is a function of the amount of money needed; is a function of          The interest rate for an auto loan, , an individual qualifies for is dependent on their credit score, . .       Input: Credit score,     Output: Interest rate for auto loan,     Relationship: The interest rate for any auto loan is a function of their credit score; is a function of           is the wind chill resulting from the speed of the wind, . .       Input: Wind speed,     Output: Wind chill,     Relationship: The wind chill is a function of the wind speed; is a function of            Functions and Formulas     If , find .           If , find .           If , find .           If , find .           If , find .           If , find .           If , find .           The height (in meters) of a diver jumping off a 10-meter platform seconds after jumping is given by . Evaluate and write a sentence interpreting the result.    At seconds, the diver is at meters.      The amount of federal income tax an individual making less than pays can be calculated by the function . Use the function to determine the federal income tax for someone who made .            Determining Whether or Not a Rule is a Function  Each of the following exercises describes a rule which could be used to process information. Determine whether or not the given rule is a function. Clearly justify your answer.     Let be the rule that assigns the UPC code to each item for sale in Wegmans.    Yes      Let be the rule that assigns the item being sold to the store 5 Below.    No      Let be the rule that gives the current GPA of each student at FLCC.    Yes       is the rule that gives the menu item for a specific restaurant.    No       is the rule that gives the eye color for each person getting an eye exam.    Yes       is the rule that assigns a textbook its length, in pages.    Yes           Yes           Yes       Domain and Range     Let be the rule that gives the birthday of each living person born in the United States. What is the domain of ? What is the range of ?    Domain: All living people born in the United States. Range: The month-and-day birthdays attained by those people, including February 29 when applicable.      Let be the rule that gives the shoe size of each person renting bowling shoes on a given day. What is the domain of ? What is the range of ?    Domain: Bowlers. Range: Possible shoe sizes.       is the rule that assigns a Social Security number to each citizen of the United States. What is the domain of ? What is the range of ?    Domain: All US citizens. Range: All possible 9-digit combinations.      What is the domain of ?    Domain: All real numbers      What is the domain of ?    Domain: All real numbers      What is the domain of ?    Domain: All real numbers except ,       What is the domain of ?           What is the domain of ?    Domain: All real numbers except ,       What is the domain of ?            Functions and Graphs     Rewrite the function given below as a set of coordinate pairs.      , , ,       For the following function notation, rewrite as a coordinate pair:                          a. b. c. d.       For the following coordinate pairs, rewrite using function notation, assume :                               a. b. c. d. e.       Use your calculator to create a table of values for the function for . Sketch a coordinate plane and plot the points on your graph.                                                                                         Use your calculator to create a table of values of the function for , or create the table yourself by hand. Then sketch a coordinate plane and plot these points on it. Use the points you plotted to sketch what the graph of appears to be.                                                                 In which quadrant do each of the following coordinate pairs lie:                          a. II b. IV c. III d. None (between I and IV)      Is a function? Why or why not?    Yes      Is a function? Why or why not?    No      Use your calculator to obtain a graph for the function in the standard window. Use your graph to find , , and .     , ,       Use your calculator to obtain a graph for the function in the window , . Use your graph to find and .     ,       Sketch a possible graph for the following scenarios, labeling axes and any other important information:   The amount of snowfall as a function of time during a blizzard.    The sales of sunscreen as a function of time since the start of the year in New York State.    The amount of food a caterer plans to make as a function of how many people are attending a wedding.       Answers will vary. a. The graph should be generally increasing at potentially variable rates leveling off at the end of the blizzard. b. The graph should increase through the spring and summer and decrease into the fall and winter. c. The graph should increase at a constant rate.      Are the following graphs of possible functions?        a.     b.     c.        a. Yes b. Yes c. No       Solve Graphically  Solve each of the following equations graphically. You may need to adjust your window settings. Equations many have more than one solution. Round your answers to two decimal places if necessary.                       or            No solution                                                                               Function Models    Evaluating models   For the following, evaluate and state your answers in ordinary English.     The cost to print a textbook is a function of the length (number of pages) and can be calculated using the function . What will be the total cost if the textbook is pages long?     ; The total cost to print a page textbook is .      You are on salary and get paid a set amount per week for working hours, and on top of that get paid a certain dollar amount for each hour you work over hours. Your weekly take home pay can be calculated using the function . How many hours did you work if your weekly take home pay was ?     ; If you got paid dollars, then you worked hours that week.      A batter hits a baseball and the ball's height, in feet, after seconds is given by the function . What is the ball's height seconds after the batter hits it?     ; The height of the ball was feet seconds after being hit.      Reading function notation   Give an interpretation in ordinary English for the following information given in function notation:     The cost to host my child's birthday party at a bowling alley is a function of the number of children she invites. Interpret .    If children are invited, then the cost is       A student's score on a unit exam is a function of the number of points they earned out of fifty. Interpret .    On the unit exam, points earned out of , yields a .      The temperature in degrees Fahrenheit is a function of the temperature in degrees Celsius. Interpret .     C= F      Writing function notation   Express the following information using function notation.     The amount due for this monthly cell phone plan is a function of the number of minutes the customer used. was due when minutes were used.           The distance a runner has traveled is a function of the time, in minutes, she has been running. A runner has traveled miles after running minutes.           The cost to purchase a large pizza is a function of how many toppings you add. I added toppings and my pizza cost .           Domain and range   For the following scenarios give the relevant domain and relevant range:     The amount of rain in my rain barrel, in inches, is a function of the number of hours in a day it has been raining.    Domain: , Range:       The amount of people that are allowed to attend a church service is a function of the number of seats available.    Domain: , Range:       A girl scout is selling cookies for a box. Her profits for selling number of boxes can be calculated using the function . Give a reasonable relevant domain and relevant range for this function.    A reasonable domain is the whole numbers . Its corresponding range is , from to dollars in steps of dollars.        Implicit Functions     Solve the equation explicitly for .           Solve the equation explicitly for .           Rewrite the equation so is a function of : .           Rewrite the equation so is a function of : .           Rewrite the equation so is a function of : .           Solve the equation for : .            Rates of Change     The table below gives average price of a gallon of gas in NYS in January of each year.    What is the average rate of change (AROC) from 2015 to 2022?    What is the average rate of change (AROC) from 2015 to 2021?    What is the average rate of change (AROC) from 2019 to 2021?    Write a sentence interpreting the AROC from part (b).       a. dollars per gallon per year.  b. dollars per gallon per year.  c. dollars per gallon per year.  d. The price fell by about dollars per gallon per year, on average, from 2015 to 2021.      The table below gives the number of kilotons of emitted by the United States.   Calculate the AROC and write a sentence interpreting the result.     ; The amount of has dropped an average of kilotons per year.      Rachel is driving to visit her mother and her distance from home is a function of how many hours she has been driving. After hours she is miles from her house. After hours she is miles from her house. Find the average rate of change in her distance from home between hours and hours of her driving. Do you expect this rate to remain constant over the course of her entire trip?           When Ben was 5-years old he was inches tall. Ben is now 8-years old and is inches tall. Find the average rate of change in Ben's height as a function of his age. Do you expect this rate to remain constant over time?     ins\/year; No.      A pizza place offers a special on a large cheese pizza plus extra per topping added. I ordered a large pizza with toppings and the total (before tax) was . My sister ordered a large pizza with toppings and her total (before tax) was . Find the average rate of change in cost as a function of the number of toppings ordered on the pizza. Do you expect this rate to remain constant?     \/topping; yes      Find the AROC of the function between and .           Find the AROC of the function between and .           Find the average rate of change in the function between and .           Find the average rate of change in the function between and .           Find the average rate of change in the function between and .           "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-4-1",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-1-3",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-4-1",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-1-3",
   "type": "Exercise",
   "number": "4.7.1.1",
   "title": "",
   "body": "  The price for a gallon of gas can be determined by the number of days since a significant world event, . The function used to determine this is called .       Input: Number of days since significant world event,     Output: Price of a gallon of gas,     Relationship: The price of a gallon of gas is a function of the number of days since a significant world event; is a function of     Equation:       "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-4-2",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-1-4",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-4-2",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-1-4",
   "type": "Exercise",
   "number": "4.7.1.2",
   "title": "",
   "body": "  The number of hours of sleep, , a new parent gets per night is determined by the age of a newborn, , measured in weeks. The function used to determine this is called .       Input: Age of newborn in weeks,     Output: Hours of sleep per night,     Relationship: The number of hours of sleep a new parent gets is a function of the age of a newborn; is a function of     Equation:       "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-4-3",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-1-5",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-4-3",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-1-5",
   "type": "Exercise",
   "number": "4.7.1.3",
   "title": "",
   "body": "  The function outputs the number of new positive covid cases per day, , as a result of days since a new variant first emerges, .       Input: Days since new variant emerges,     Output: Number of new positive covid cases per day,     Relationship: The number of new positive covid cases per day is a function of the number of days since a new varient emerges; is a function of     Equation:       "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-4-4",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-1-6",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-4-4",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-1-6",
   "type": "Exercise",
   "number": "4.7.1.4",
   "title": "",
   "body": "  The total profit, , a company earns is determined by how many products it sells, , using the function .       Input: Number of products sold,     Output: Total profit earned,     Relationship: The total profit earned by a company is a function of how many products it sells; is a function of     Equation:       "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-4-5",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-1-7",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-4-5",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-1-7",
   "type": "Exercise",
   "number": "4.7.1.5",
   "title": "",
   "body": "  The amount of yarn, , needed to knit a scarf is based on the size, , using the function .       Input: Size of scarf,     Output: Amount of yarn needed,     Relationship: The amount of yarn you need for a scarf is a function of the size of the scarf; is a function of     Equation:       "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-4-6",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-1-8",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-4-6",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-1-8",
   "type": "Exercise",
   "number": "4.7.1.6",
   "title": "",
   "body": "  The amount time, , needed to get to your destination depends on the distance you are driving, , using the function .       Input: Distance you are driving,     Output: Time needed to get to destination,     Relationship: The time needed to get to your destination is a function of the distance you are driving; is a function of     Equation:       "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-6-1",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-2-3",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-6-1",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-2-3",
   "type": "Exercise",
-  "number": "4.7.1.1",
+  "number": "4.7.1.7",
   "title": "",
   "body": "   is the number of minutes needed to commute to campus, is the distance to campus in miles, and .       Input: Distance to campus in miles,     Output: Number of minutes needed to commute to campus,     Relationship: The number of minutes needed to commute to campus is a function of the distance in miles to campus; is a function of       "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-6-2",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-2-4",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-6-2",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-2-4",
   "type": "Exercise",
-  "number": "4.7.1.2",
+  "number": "4.7.1.8",
   "title": "",
   "body": "   is the number of years needed to save dollars. .       Input: Amount of money needed in dollars,     Output: Number of years needed to save,     Relationship: The number of years needed to save is a function of the amount of money needed; is a function of       "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-6-3",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-2-5",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-6-3",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-2-5",
   "type": "Exercise",
-  "number": "4.7.1.3",
+  "number": "4.7.1.9",
   "title": "",
   "body": "  The interest rate for an auto loan, , an individual qualifies for is dependent on their credit score, . .       Input: Credit score,     Output: Interest rate for auto loan,     Relationship: The interest rate for any auto loan is a function of their credit score; is a function of       "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-2-6-4",
+  "id": "FoundationsOfFunctionsReviewQuestions-2-2-2-6",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-6-4",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-2-2-2-6",
   "type": "Exercise",
-  "number": "4.7.1.4",
+  "number": "4.7.1.10",
   "title": "",
   "body": "   is the wind chill resulting from the speed of the wind, . .       Input: Wind speed,     Output: Wind chill,     Relationship: The wind chill is a function of the wind speed; is a function of       "
 },
@@ -14257,110 +14257,110 @@ var ptx_lunr_docs = [
   "body": "           "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-3-1",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-1-3",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-3-1",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-1-3",
   "type": "Exercise",
   "number": "4.7.7.1",
   "title": "",
   "body": "  The cost to print a textbook is a function of the length (number of pages) and can be calculated using the function . What will be the total cost if the textbook is pages long?     ; The total cost to print a page textbook is .   "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-3-2",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-1-4",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-3-2",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-1-4",
   "type": "Exercise",
   "number": "4.7.7.2",
   "title": "",
   "body": "  You are on salary and get paid a set amount per week for working hours, and on top of that get paid a certain dollar amount for each hour you work over hours. Your weekly take home pay can be calculated using the function . How many hours did you work if your weekly take home pay was ?     ; If you got paid dollars, then you worked hours that week.   "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-3-3",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-1-5",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-3-3",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-1-5",
   "type": "Exercise",
   "number": "4.7.7.3",
   "title": "",
   "body": "  A batter hits a baseball and the ball's height, in feet, after seconds is given by the function . What is the ball's height seconds after the batter hits it?     ; The height of the ball was feet seconds after being hit.   "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-5-1",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-2-3",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-5-1",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-2-3",
   "type": "Exercise",
-  "number": "4.7.7.1",
+  "number": "4.7.7.4",
   "title": "",
   "body": "  The cost to host my child's birthday party at a bowling alley is a function of the number of children she invites. Interpret .    If children are invited, then the cost is    "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-5-2",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-2-4",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-5-2",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-2-4",
   "type": "Exercise",
-  "number": "4.7.7.2",
+  "number": "4.7.7.5",
   "title": "",
   "body": "  A student's score on a unit exam is a function of the number of points they earned out of fifty. Interpret .    On the unit exam, points earned out of , yields a .   "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-5-3",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-2-5",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-5-3",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-2-5",
   "type": "Exercise",
-  "number": "4.7.7.3",
+  "number": "4.7.7.6",
   "title": "",
   "body": "  The temperature in degrees Fahrenheit is a function of the temperature in degrees Celsius. Interpret .     C= F   "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-7-1",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-3-3",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-7-1",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-3-3",
   "type": "Exercise",
-  "number": "4.7.7.1",
+  "number": "4.7.7.7",
   "title": "",
   "body": "  The amount due for this monthly cell phone plan is a function of the number of minutes the customer used. was due when minutes were used.        "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-7-2",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-3-4",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-7-2",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-3-4",
   "type": "Exercise",
-  "number": "4.7.7.2",
+  "number": "4.7.7.8",
   "title": "",
   "body": "  The distance a runner has traveled is a function of the time, in minutes, she has been running. A runner has traveled miles after running minutes.        "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-7-3",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-3-5",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-7-3",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-3-5",
   "type": "Exercise",
-  "number": "4.7.7.3",
+  "number": "4.7.7.9",
   "title": "",
   "body": "  The cost to purchase a large pizza is a function of how many toppings you add. I added toppings and my pizza cost .        "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-9-1",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-4-3",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-9-1",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-4-3",
   "type": "Exercise",
-  "number": "4.7.7.1",
+  "number": "4.7.7.10",
   "title": "",
   "body": "  The amount of rain in my rain barrel, in inches, is a function of the number of hours in a day it has been raining.    Domain: , Range:    "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-9-2",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-4-4",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-9-2",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-4-4",
   "type": "Exercise",
-  "number": "4.7.7.2",
+  "number": "4.7.7.11",
   "title": "",
   "body": "  The amount of people that are allowed to attend a church service is a function of the number of seats available.    Domain: , Range:    "
 },
 {
-  "id": "FoundationsOfFunctionsReviewQuestions-8-9-3",
+  "id": "FoundationsOfFunctionsReviewQuestions-8-2-4-5",
   "level": "2",
-  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-9-3",
+  "url": "FoundationsOfFunctionsReviewQuestions.html#FoundationsOfFunctionsReviewQuestions-8-2-4-5",
   "type": "Exercise",
-  "number": "4.7.7.3",
+  "number": "4.7.7.12",
   "title": "",
   "body": "  A girl scout is selling cookies for a box. Her profits for selling number of boxes can be calculated using the function . Give a reasonable relevant domain and relevant range for this function.    A reasonable domain is the whole numbers . Its corresponding range is , from to dollars in steps of dollars.   "
 },
@@ -15208,7 +15208,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "5.2",
   "title": "Linear Functions and Their Intercepts",
-  "body": " Linear Functions and Their Intercepts   Let's start this section by considering a linear function similar to some others we've looked at already.  Suppose you have a pool that you are filling by pumping water into it. The pool starts out completely dry, and once the pump is switched on the water flows into the pool at a constant rate of 20 gallons per minute.  The amount of water in the pool is a function of the time since the pump is switched on. Furthermore, since the water is pumped in at a constant rate, the water in the pool is a linear function of the time since the pump is switched on. The slope of this linear function would be 20 gallons per minute.  Now, based on this, can we come up with a formula for this linear function? Well, if one minute has passed, it stands to reason that the water in the pool would be:   If three minutes have passed, it likewise stands to reason that the water in the pool would be:   And it should be clear that if 15 minutes pass, the water in the pool would amount to:   The pattern is clear. To determine the amount of water in the pool at any time, we multiply the pumping rate by the number of minutes the pump has been running. Or, in other words, after minutes the pool will contain gallons of water. So, the formula for the amount of water in the pool as a function of time the pump has run is given by the formula     A landscaper sells firewood for per face cord A face cord is a unit of volume commonly used for firewood; one face cord is a stacked wood pile measuring 4 feet high, 8 feet wide, and 16 inches in depth. . Find a formula for the price for a load of firewood as a function of the number of face cords.    Since the price changes at a constant rate, this is a linear function with slope per face cord. Applying the same logic we used in the water pumping discussion above, it stands to reason that the cost of a load of firewood will be calculated by multiplying this slope by the number of face cords, so the function's formula will be where is the number of face cords and is the price. }    The Vertical Intercept  Now, let's return to our water pumping discussion. We assumed in that discussion that the pool was empty when the pump was switched on. Now, let's consider a slightly different scenario.  Suppose that a pool already has 800 gallons of water in it, and then a pump is switched on which pumps water into the pool at a constant rate of 20 gallons per minute. This obviously differs from our original discussion because of the water that was in the pool at the start.  Now, the water in the pool is still a function of time since the pump is switched on (there is only one amount of water in the pool at any given moment), and it also is still a linear function (since the amount of water in the pool is changing at a constant rate) with slope 20 gallons per minute. But the reasoning we used before does not quite work.  After one minute, the pump will still have added (20 gallons\/minute)(1 minute) = 20 gallons of water to the pool, but that is not the total amount the pool contains. These 20 pumped-in gallons are in addition to the original 800 gallons. So, the amount of water in the pool would be:   Similarly, after 3 minutes the pool would contain:   And it should be clear that after 15 minutes the pool has:   So, the impact of the original 800 gallons is that we need to add it to whatever we would have gotten just from looking at the water pumped in. Following this, it seems that we can now arrive at a formula. After minutes, the pool will contain pumped in gallons plus the original gallons, and so the function can be given by the formula:     A landscaper sells firewood delivered to your home for per face cord plus a delivery charge. Find a formula for the price for a load of firewood as a function of the number of face cords.    Following the reasoning we used in the pool-filling example above we can see that the price would be calculated by multiplying the slope of per face cord by the number of face cords, and then adding the delivery charge. So a formula for this function would be: where is the number of face cords and is the total cost of the order. }  From these examples we can see that, in addition to their constant rates of change, linear functions may also include a starting point from which all that changing begins. This starting point for a linear function is called its vertical intercept . Linear Function Vertical Intercept   We can see why it is called the vertical intercept by taking a look at the graph of one of these linear functions. Let's return to the second pool-filling function, . In the previous section we discussed how to interpret a linear function's slope in its graph, as the line's steepness or its rise over run . Now let's consider the vertical intercept of .  Recall that the 800 got involved in this formula because in the scenario we were considering the pool started out with 800 gallons of water. So 800 gallons is indeed the starting point . Now, how long had the pump been running when the pool contained this 800 gallons? Well, it hadn't been running at all – this was the pool volume right before the pump was switched on. So, this output value of 800 gallons goes along with the input value of 0 minutes. In other words, . Which means that the point lies on this function's graph.  Let's locate that point in the plane. To plot we would not move at all to the left of right of the origin, since the input coordinate value is 0. And then we would move up 800 units to reach the output coordinate value of 800. So our point would be located right here (using the window setting and :   Graph showing    Notice that this point lies on the output axis (which you should recall is the vertical axis). And that is where the name comes from. If we look at the function's graph in this window:   Graph of    we can see that this point can be thought of as the place where the graph intersects the vertical axis (i.e. the output axis). And so we call it the vertical intercept.    A landscaper sells firewood delivered to your home. The price is based on the number of face cords ordered. The formula for the price is given by the function . What is the vertical intercept of this function?    The vertical intercept is the starting point for the function, and we know from looking at this example before that the price starts at for delivery and then we add on the cost for the amount of firewood ordered. Using that logic, we know that the vertical intercept is 60.  We could also see this from the function itself. We know the vertical intercept is the value you get when your graph hits the vertical (output) axis, which happens when the input value is . So, plugging in we would get: which means that the point is on the graph, and that the vertical intercept is therefore 60. }  The term vertical intercept is used a little inconsistently. Sometimes when we say vertical intercept we mean the output value of the function itself, and so in Example we would say that the vertical intercept is 60. Sometimes, though, when we say vertical intercept we actually mean the point itself where the graph intersects the vertical (output) axis, and so we would say in that case that the vertical intercept is . Either usage is correct, and it is almost always clear what is meant whichever way you use the term. For Example , we would have considered either or a correct answer.    What is the vertical intercept for the linear function ?    Here we don't know the intended meaning of the function, so we can't rely on that to tell us the starting point . But we do know that the -intercept happens where the input value is . So, substituting in we get:   And so we conclude that the vertical intercept is . Or, we could equally correctly say that the vertical intercept is . }    The daily dose of insulin required by a diabetic is a linear function of the grams of carbohydrate consumed. For a particular patient, the daily dose (in units) as required for grams of carbohydrate is given by the function . What is the starting amount of insulin needed before even considering any carbohydrates consumed?    This starting amount is the vertical intercept. This would be the amount of insulin needed even if the patient consumed grams. Substituting in we get:   So the vertical intercept is , which we would interpret here as units of insulin. }  It is often very helpful to think of the vertical intercept as the starting point , but sometimes this interpretation is not completely clear, as the following example shows. If a starting point interpretation does not make sense, remember where it comes from. The vertical intercept is the output value of the function when the input is zero. This will be useful in the following example.    The temperature in degrees Fahrenheit is a linear function of the temperature in degrees Celsius, and is given by the formula . What is the vertical intercept of this function, and what does it mean in terms of Fahrenheit and Celsius temperatures?    The vertical intercept is clearly , but it's not immediately clear what a starting point of would mean. Remember, though, that this is the output (in degrees Fahrenheit) that you get when the input (in degrees Celsius) is . So, when the input temperature is , the output temperature is . This doesn't really lend itself well to a starting point interpretation, but it does make sense - the vertical intercept here is based on the freezing point of water, which happens to be .  Because it is traditional (though as we've repeatedly seen certainly not necessary) to call the input variable of a function and the output variable , the vertical axis can often be called the -axis, and likewise the vertical intercept is often called the -intercept. This is so ingrained that this name is often used even if the output variable has a different name! For example, if we were looking at the linear relationship given by the formula: the natural way to look at this would be as defining as a linear function of . The vertical intercept of this function is 12. Since the output variable is the vertical (output) axis could also be called the -axis, and it would be reasonable to also call 12 the -intercept. And in fact this is correct usage. Calling it either the vertical intercept or the -intercept would be equally correct, and we will feel free to use either term.  It really is not correct to call 12 the -intercept - there is no in this relationship! But it still would not be unusual to hear someone call it the -intercept anyway. We will avoid using the term -intercept unless the output variable actually is named , and you should too! But you also should not be confused, surprised, shocked, or too deeply offended if you run into this mostly harmless misuse of terminology.    Slope-Intercept Form  Let's revisit now the examples we've considered. Look at the functions' formulas and the vertical intercepts:         Example  Function Formula  Vertical Intercept         Second pool filling example   800         Delivered Firewood ( Example )   60         Example   -17         Insulin Dose ( Example   18         The pattern is not hard to see. The vertical intercept seems to always show up in a fairly obvious place in the formula. This is not a coincidence! Think of the logic we used to find the formulas for the pool-filling and firewood-pricing examples. We saw that to figure out the formula, the pattern we needed was:   It is not hard to imagine that this would be the case for every linear function, and in fact it is. This leads us to the following conclusion:     Linear Function Slope-Intercept Form  Slope-Intercept Form   A function is linear if and only if its formula can be written in the form where is the slope and is the vertical intercept.  A formula written in this way is said to be in slope-intercept form .    (Naturally the names of the function and variable can be different; is also considered to be slope-intercept form.)  It is traditional to use the letter for slope; so much so that usually when you see used anywhere in math you can usually assume it is meant to be a slope. No one really knows why we use for slope. At this point it's just a matter of tradition!  Using for the vertical intercept is also very common. No one really knows why we use the letter as opposed to some other letter either, but since the vertical intercept is often interpreted as a starting point you can think of it as standing for base or beginning . (That's not really where it comes from, but it's a handy thing to remember anyway.)    the function linear? If so, what is its slope, and what is its vertical intercept?    The formula for this function is recognizable as being in the form, and so we know it is indeed a linear function. We can see that is 8 so the slope is 8, and we can see that is 5 and so the vertical intercept is 5.  Combining this slope-intercept form with what we already know about the interpretation of slope and vertical intercept can give us insights into the interpretation of a function from its formula.    An equipment company rents power equipment by the day. The charge to rent a vibrating tamper for days is calculated by the function . Is this function linear? If so, what are the slope and vertical intercept? What do they mean in terms of this equipment rental?    The formula for the function fits the slope-intercept ( ) form, with the slope being and the vertical intercept being . (The input variable here is instead of , but the name of the variable doesn't matter.)  The slope is the rate of change, with units in output units per input unit. So, since the output is cost in dollars and the input is days, the slope is per day. The company charges per day to rent the tamper.  The vertical intercept is the base, or starting point, and since it is added in as part of the formula to get the output, it must be in the output units. So the vertical intercept is . The company starts with a basic charge of to rent the tamper, regardless of how long it is kept out. }  It is important to note that a function is linear if and only if it's output can be written in slope-intercept ( ) form. A function that is not written in this form may still be linear, so long as we can put it into this form by simplification.    Is the function linear? If so, what is its slope and vertical intercept? If not, how do you know it is not?    The function is clearly not currently in slope-intercept ( ) form. But, with some algebraic simplification, we see that it can be rewritten:   Which is very close to slope-intercept form, except that it is a minus sign ( ) between the terms instead of a addition sign . But we can rewrite this as which does fit the form with slope and vertical intercept . So the function is linear. }  NOTE: Most of the time, we don't bother rewriting the subtraction as addition of a negative as we did here. From this point forward, we will just recognize that is in fact in slope intercept form with a negative vertical intercept without actually bothering to rewrite it as .    Is the function linear? If so, what is its slope and vertical intercept? If not, how do you know it is not?    It certainly is not in slope-intercept form now, but perhaps with some simplification we can get it there:   Here we have reached an impasse. The first term, contains an exponent, something not allowed in the slope-intercept form. If there were other like terms to combine it with there might be some hope of getting rid of this squared term, but there is none. We cannot simplify this any further, and so we know it cannot be put into slope-intercept form. Therefore this function is not linear. }    The Horizontal Intercept  Just as graphs of linear functions intersect the vertical axis, almost every linear function's graph will intersect the horizontal axis as well. The point where this happens is (not surprisingly) called the horizontal intercept . Linear Function Horizontal Intercept Just as the vertical intercept may also be referred to using the name of the output variable, the horizontal intercept may also be referred to using the name of the input variable. And just as the vertical intercept is often incorrectly referred to as the -intercept when the output variable's name is not , the horizontal intercept is often incorrectly referred to as the -intercept when the input variable's name is not .  The horizontal intercept gets less attention than its vertical cousin. One reason is that, while the very useful slope-intercept form of a linear function's formula uses the vertical intercept, there is no corresponding useful form using the horizontal intercept. The other reason is that while the vertical intercept is often interpretable as a starting point for the function, the horizontal intercept usually does not lend itself to any natural interpretation.  If we do have reason to want to know a linear function's horizontal intercept, though, it is not all that difficult to find. When we are on the horizontal axis, while we may have moved to the right or left of the origin, we have not moved either up or down. And so the output variable has a value of zero.  So, to find the horizontal intercept, we set the output value to zero and determine the input value which makes that happen.  The following example will illustrate.    What is the horizontal intercept for the linear function ?    Setting the output value equal to we get: an equation we can now solve for :   And so we conclude that the horizontal intercept is . Or, equally correctly, we could say that the horizontal intercept is . (Note that it is the output value, not the input value, that is .)  It would also be correct to call this the -intercept in this context, since the horizontal (input) axis can be called the -axis since the input variable is . }  As far as interpretation of the horizontal intercept is concerned, the important thing is to remember that the horizontal intercept is the input value that makes the output variable equal . Whether or not this is of much interest really depends on whether or not the output variable being equal to is of much interest. The following example will illustrate.    Jaye's electric bill is a function of his electric usage (in kilowatt-hours). The formula used to determine his bill is . Find and interpret   the slope,    the vertical intercept, and    the horizontal intercept of this linear function.         The slope can be seen from the fact that the formula is in slope-intercept form. Its units are, as always, output units per input unit. So the slope is per kilowatt hour. The slope represents how much he pays for each additional kilowatt hour of electricity used.    The vertical intercept can also be seen from the slope-intercept form. It is . This would be his bill is his usage were 0 kilowatt hours. So this is a flat rate charged regardless of usage, which he pays just to have electric service to his house.    To find the horizontal intercept, we set the output value to and solve: Since the input to this function is electricity usage measured in kilowatt-hours, this horizontal intercept would be interpreted to be kilowatt hours. This would happen if his bill were . So, the horizontal intercept is telling us that in order for Jaye to have a electric bill, he would have to use negative 125 kilowatt-hours of electricity. For most people, this makes no sense at all. You cannot use negative electricity! And probably the horizontal intercept is not of much interest to Jaye. In this situation we would simply say that there is no practical interpretation of the horizontal intercept in this context. But, on the other hand, maybe not. If Jaye was mistakenly overbilled last month, it actually might be possible for his electric use to show up as a negative number - to reflect the prior month's overbilling. Or, if Jaye has solar panels on his roof which generate electricity, it is possible that the panels could generate 125 kilowatt-hours more electricity than he actually uses, resulting in a bill for negative kilowatt-hours.    This example illustrates the horizontal intercept often is not of much interest, but sometimes might be. Jaye probably didn't get overbilled and probably doesn't have solar panels that produce more electricity than he uses. But, while unlikely, neither of these situations is impossible or absurd. To decide whether or not the horizontal intercept is of any interest, you really need to answer the question is it reasonable that the output variable could be zero . Answering this question will tell you all you need to know about interpreting the horizontal intercept!    Exercises   Vertical Intercept    Determine the vertical intercept for each of the following linear functions:                               a. b. c. d. e       Find the vertical intercept for each of the following linear functions:                                 The groundskeeper for a football field is cutting the grass at a steady rate. The total area he has cut (in square yards) minutes after returning from his morning break is given by the function . What is the vertical intercept of this function, and what does it tell you about the groundskeeper and the field?    The vertical intercept is . When he returned from his morning break, he had already cut square yards.      A landscaper is producing mulch by loading trimmings into a shredder, which shoots the newly-shredded mulch onto an existing pile. The mulch is being produced at a steady rate. The amount of mulch (in cubic feet) in the pile after minutes is given by the function . What is the vertical intercept of this function, and what does it tell you about the amount of mulch in the pile?      Driving down the road in my car, I hit my brakes to stop. I slow down at a steady rate and my speed (in miles per hour) as a function of time (in seconds) since I first apply the brakes is given by the formula . What is the vertical intercept of this function and what does it mean in this scenario?     ; when I first hit the brakes I was traveling 30 mph.      A motorcycle is accelerating at a constant rate. The speed (in kilometers per hour) as a function of time since the rider hit the gas (in seconds) is given by the formula . What is the vertical intercept of this function and what does it tell you about the motorcycle and its speed?      A wine reviewer is changing the scale she uses for wine ratings. Previously she used a scale where wines were rated on a points scale from 0 to 100 points (though wines were almost never rated below 80 points). In the new scale, wines will be rated from 1 to 5 stars. The new star ratings will correlate to the old points ratings by a linear function. The formula gives the new stars rating as a function of the old points rating. What is the vertical intercept of this function? What does it tell you about her wine ratings?     ; a wine that would have rate 0 points on the old scale would rate stars on the new scale. A rating of stars would be weird, but since wines were almost never rated below 80 points, this would actually never happen. In formal terms, 0 points is in the domain, but not in the relevant domain.      Shoe sizes in different parts of the world use different scales. Men's shoe sizes on the European scale are a linear function of U.S. shoe sizes, and this function is given by the formula . What is the vertical intercept of this function? What does the vertical intercept tell you about shoe sizes?      The equation naturally defines as a function of . Which of the following statements are true and which are false?   The vertical intercept is 5.    The vertical intercept is .    The vertical intercept is .    The -intercept is 5.    The -intercept is 5.    The -intercept is 5.       a. true b. true c. false d. true e. false f. false      The equation defines as a function of . Which statements are true and which are false?   The vertical intercept is 7.    The vertical intercept is -7.    The vertical intercept is .    The vertical intercept is .    The -intercept is -7.    The -intercept is -7.    The -intercept is -7.         Slope-Intercept Form    Find the slope and vertical intercept for each of the following linear functions:                               a. slope: ,vertical intercept:   b. slope: ,vertical intercept:   c. slope: ,vertical intercept:   d. slope: ,vertical intercept:   e. slope: ,vertical intercept:       Each of the functions given below is linear. Determine each function's slope and vertical intercept.                                 Some of the functions given below are linear, and some are not. For the linear ones, find the slope and vertical intercept. For the non-linear ones, explain how you know that the function is not linear.                                    a. slope: ,vertical intercept:   b. slope: ,vertical intercept:   c. not a linear function  d. slope: ,vertical intercept:   e. slope: ,vertical intercept:   f. not a linear function      Determine whether or not each of the following functions is linear. If the function is linear, find the slope and vertical intercept. If the function is not linear, explain how you know that it is not.                                 A scanning machine is processing a stack of standardized test answer sheets at a constant rate. The number of papers left to process as a function of seconds since the machine began working is given by the function . Find and interpret the slope and vertical intercept of this function.    Slope: ; The machine is processing three answer sheets per second (the number of sheets left to be processed is changing at -3 sheets per second).  Vertical Intercept: ; There were 240 papers to be processed when the machine began working.      Paul has a coffee shop gift card he uses every time he stops at his favorite coffee shop. He always orders the same thing and the prices do not change. The amount of money left on a coffee shop gift card is a function of how many times he has visited using this card, and is given by the formula . Find and interpret the slope and vertical intercept of this function.      Suppose the cost to rent a kayak for hours is given by . Is this a linear function? If so, find and interpret its slope and vertical intercept. If not, explain why it is not linear.    Yes, it is a linear function  Slope: ; The cost to rent the kayak is increasing at per hour. Or, in simpler terms, there is a charge of per hour to rent the kayak.  Vertical Intercept: ; When you first rent the kayak, there is a charge. Or, in simpler terms, there is a flat fee charge of in addition to the hourly rate.      A hotel reviewer is changing the scale he uses for hotel ratings. Previously he used a scale where hotels were rated on a scale from 0 to 5 stars. On the new scale, hotels will be rated from 0 to 100 points. The new point ratings can be related to the old star ratings using the formula . Does this formula define a linear function? If so, find and interpret the slope and vertical intercept. If not, explain how you know the function is not linear.      Horizontal Intercept    Find the horizontal intercept for .     or       Find the horizontal intercept for .      What is the horizontal intercept of ?     or       What is the horizontal intercept of ?      Driving down the road in my car, I hit my brakes to stop. I slow down at a steady rate and my speed (in miles per hour) as a function of time (in seconds) since I first apply the brakes is given by the formula . What is the horizontal intercept of this function and what does it mean in this scenario?     ; The speed of the car reaches zero (that is; the car comes to a stop) 10 seconds after I hit the brakes.      A scanning machine is processing a stack of standardized test answer sheets at a constant rate. The number of papers left to process as a function of seconds since the machine began working is given by the function . Find and interpret the horizontal intercept of this function.      A wine reviewer is changing the scale she uses for wine ratings. Previously she used a scale where wines were rated on a points scale from 0 to 100 points (though wines were almost never rated below 80 points). In the new scale, wines will be rated from 1 to 5 stars. The new star ratings will correlate to the old points ratings by a linear function. The formula gives the new stars rating as a function of the old points rating. What is the horizontal intercept of this function? What does it tell you about her wine ratings?     ; a wine that would rate 0 stars under the new system would have been rated at 80 points under the old system.      Grab Bag    Find the (a) slope, (b) vertical intercept, and (c) horizontal intercept for the linear function .      Paul has a coffee shop gift card he uses every time he stops at his favorite coffee shop. He always orders the same thing and the prices do not change. The amount of money left on a coffee shop gift card is a function of how many times he has visited using this card, and is given by the formula . Find and interpret the horizontal intercept of this function.     ; This would be the number of visits after which his card balance would reach . Since he cannot make a fractional visit, we would interpret this to mean that his card will allow him 14 visits before it is exhausted.      Is linear? If so, determine its slope and vertical intercept. If not, explain how you know it is not.      Until it hits the ground below, the speed (in feet per second) of a rock dropped off a bridge is a linear function of the time (in seconds) since it was dropped. The function's formula is . Find and interpret the vertical intercept of this function.     ; The rocks speed when it was dropped was feet per second. In other words, the rock was at rest when it began to fall it was dropped rather than thrown downward.      At the Tastee Lard Bakery, the price of an order for dozen donuts is .   What is the slope of this function, and what does it tell you about donut prices?    What is the vertical intercept of this function, and what does it tell you about donut prices?    What is the horizontal intercept of this function, and what does it tell you about donut prices?         Find the (a) slope, (b) vertical intercept, and (c) horizontal intercept for the linear function .    a. b. c.       If the function is linear, find its slope and vertical intercept. If it isn't, explain how you know that it is not.      According to an exercise science textbook, the ideal heart rate for a cardio workout is a linear function of your age. The formula for ideal heart rate as a function of age is .   Find and interpret the vertical intercept of this function.    Find and interpret the horizontal intercept of this function.    Neither of these intercepts has a realistically useful meaning. Which do you think is the more useless and why?       a. ; The ideal heart rate for a newborn (age 0) would be 176. This age probably falls outside of the relevant domain of the function since I almost never see newborns using the cardio equipment at the gym, but it can be interpreted as the starting point from which ideal cardio rates decline with age.  b. ; This is the age at which the ideal heart rate reaches zero using this function. While it is true that most 220 year old people have a heart rate of zero, this probably falls outside of the relevant domain as well.  c. The horizontal intercept.      Boyan Sea Cruises normally charges for a 7 day Caribbean cruise, but it offers a discount for customers who refer other people to the cruise line. If you refer people who also take the cruise, you will pay dollars for your own cruise. Find and interpret   the slope,    the vertical intercept, and    the horizontal intercept for this function.         Rachel does face-painting for kids at fairs and street festivals. The amount of profit she makes as a function of how any face paintings she does in a day is given by the equation . If this function is linear, find and explain the meaning of (a) its slope, (b) its vertical intercept, and (c) its horizontal intercept. If it is not linear, explain how you know it is not.    Slope: ; Her profits increase by for each face painting that she does.  Vertical Intercept: ; Her profits would be , or in other words she would have a loss of if she did no face painting. This probably represents how much it costs her for the booth rental, travel, supplies, etc.  c. Horizontal Intercept: ; When she does 25 face paintings her profit is . In plainer terms this means that she needs to do 25 face paintings to break even.      Sid and Nancy are trying to make sense of their electric bill. The electric company charges them each month for providing electric service, regardless of how much electricity they use, and then per kilowatt hour used.  Nancy says that their electric bill is a linear function of their electric usage, because the rate per kilowatt-hour is always the same . Since the rate per kilowatt-hour is always the same, the function is linear.  Sid disagrees. Sid calculates that if they use 100 kilowatt-hours they would pay , and divided by 100 kilowatt hours is per kilowatt-hour. But if they use, say, 400 kilowatt-hours, their bill would be , and divided by 400 kilowatt-hours works out to per kilowatt-hour. So the rate per kilowatt hour is not always the same, and so it's not a linear function after all.  Who is right, who is wrong, and where is the mistake in the reasoning of the person who is wrong?       . What is the -intercept of this function?    Since the input variable is , the -intercept in this context is the horizontal intercept of the function which is or       "
+  "body": " Linear Functions and Their Intercepts   Let's start this section by considering a linear function similar to some others we've looked at already.  Suppose you have a pool that you are filling by pumping water into it. The pool starts out completely dry, and once the pump is switched on the water flows into the pool at a constant rate of 20 gallons per minute.  The amount of water in the pool is a function of the time since the pump is switched on. Furthermore, since the water is pumped in at a constant rate, the water in the pool is a linear function of the time since the pump is switched on. The slope of this linear function would be 20 gallons per minute.  Now, based on this, can we come up with a formula for this linear function? Well, if one minute has passed, it stands to reason that the water in the pool would be:   If three minutes have passed, it likewise stands to reason that the water in the pool would be:   And it should be clear that if 15 minutes pass, the water in the pool would amount to:   The pattern is clear. To determine the amount of water in the pool at any time, we multiply the pumping rate by the number of minutes the pump has been running. Or, in other words, after minutes the pool will contain gallons of water. So, the formula for the amount of water in the pool as a function of time the pump has run is given by the formula     A landscaper sells firewood for per face cord A face cord is a unit of volume commonly used for firewood; one face cord is a stacked wood pile measuring 4 feet high, 8 feet wide, and 16 inches in depth. . Find a formula for the price for a load of firewood as a function of the number of face cords.    Since the price changes at a constant rate, this is a linear function with slope per face cord. Applying the same logic we used in the water pumping discussion above, it stands to reason that the cost of a load of firewood will be calculated by multiplying this slope by the number of face cords, so the function's formula will be where is the number of face cords and is the price. }    The Vertical Intercept  Now, let's return to our water pumping discussion. We assumed in that discussion that the pool was empty when the pump was switched on. Now, let's consider a slightly different scenario.  Suppose that a pool already has 800 gallons of water in it, and then a pump is switched on which pumps water into the pool at a constant rate of 20 gallons per minute. This obviously differs from our original discussion because of the water that was in the pool at the start.  Now, the water in the pool is still a function of time since the pump is switched on (there is only one amount of water in the pool at any given moment), and it also is still a linear function (since the amount of water in the pool is changing at a constant rate) with slope 20 gallons per minute. But the reasoning we used before does not quite work.  After one minute, the pump will still have added (20 gallons\/minute)(1 minute) = 20 gallons of water to the pool, but that is not the total amount the pool contains. These 20 pumped-in gallons are in addition to the original 800 gallons. So, the amount of water in the pool would be:   Similarly, after 3 minutes the pool would contain:   And it should be clear that after 15 minutes the pool has:   So, the impact of the original 800 gallons is that we need to add it to whatever we would have gotten just from looking at the water pumped in. Following this, it seems that we can now arrive at a formula. After minutes, the pool will contain pumped in gallons plus the original gallons, and so the function can be given by the formula:     A landscaper sells firewood delivered to your home for per face cord plus a delivery charge. Find a formula for the price for a load of firewood as a function of the number of face cords.    Following the reasoning we used in the pool-filling example above we can see that the price would be calculated by multiplying the slope of per face cord by the number of face cords, and then adding the delivery charge. So a formula for this function would be: where is the number of face cords and is the total cost of the order. }  From these examples we can see that, in addition to their constant rates of change, linear functions may also include a starting point from which all that changing begins. This starting point for a linear function is called its vertical intercept . Linear Function Vertical Intercept   We can see why it is called the vertical intercept by taking a look at the graph of one of these linear functions. Let's return to the second pool-filling function, . In the previous section we discussed how to interpret a linear function's slope in its graph, as the line's steepness or its rise over run . Now let's consider the vertical intercept of .  Recall that the 800 got involved in this formula because in the scenario we were considering the pool started out with 800 gallons of water. So 800 gallons is indeed the starting point . Now, how long had the pump been running when the pool contained this 800 gallons? Well, it hadn't been running at all – this was the pool volume right before the pump was switched on. So, this output value of 800 gallons goes along with the input value of 0 minutes. In other words, . Which means that the point lies on this function's graph.  Let's locate that point in the plane. To plot we would not move at all to the left of right of the origin, since the input coordinate value is 0. And then we would move up 800 units to reach the output coordinate value of 800. So our point would be located right here (using the window setting and :   Graph showing    Notice that this point lies on the output axis (which you should recall is the vertical axis). And that is where the name comes from. If we look at the function's graph in this window:   Graph of    we can see that this point can be thought of as the place where the graph intersects the vertical axis (i.e. the output axis). And so we call it the vertical intercept.    A landscaper sells firewood delivered to your home. The price is based on the number of face cords ordered. The formula for the price is given by the function . What is the vertical intercept of this function?    The vertical intercept is the starting point for the function, and we know from looking at this example before that the price starts at for delivery and then we add on the cost for the amount of firewood ordered. Using that logic, we know that the vertical intercept is 60.  We could also see this from the function itself. We know the vertical intercept is the value you get when your graph hits the vertical (output) axis, which happens when the input value is . So, plugging in we would get: which means that the point is on the graph, and that the vertical intercept is therefore 60. }  The term vertical intercept is used a little inconsistently. Sometimes when we say vertical intercept we mean the output value of the function itself, and so in Example we would say that the vertical intercept is 60. Sometimes, though, when we say vertical intercept we actually mean the point itself where the graph intersects the vertical (output) axis, and so we would say in that case that the vertical intercept is . Either usage is correct, and it is almost always clear what is meant whichever way you use the term. For Example , we would have considered either or a correct answer.    What is the vertical intercept for the linear function ?    Here we don't know the intended meaning of the function, so we can't rely on that to tell us the starting point . But we do know that the -intercept happens where the input value is . So, substituting in we get:   And so we conclude that the vertical intercept is . Or, we could equally correctly say that the vertical intercept is . }    The daily dose of insulin required by a diabetic is a linear function of the grams of carbohydrate consumed. For a particular patient, the daily dose (in units) as required for grams of carbohydrate is given by the function . What is the starting amount of insulin needed before even considering any carbohydrates consumed?    This starting amount is the vertical intercept. This would be the amount of insulin needed even if the patient consumed grams. Substituting in we get:   So the vertical intercept is , which we would interpret here as units of insulin. }  It is often very helpful to think of the vertical intercept as the starting point , but sometimes this interpretation is not completely clear, as the following example shows. If a starting point interpretation does not make sense, remember where it comes from. The vertical intercept is the output value of the function when the input is zero. This will be useful in the following example.    The temperature in degrees Fahrenheit is a linear function of the temperature in degrees Celsius, and is given by the formula . What is the vertical intercept of this function, and what does it mean in terms of Fahrenheit and Celsius temperatures?    The vertical intercept is clearly , but it's not immediately clear what a starting point of would mean. Remember, though, that this is the output (in degrees Fahrenheit) that you get when the input (in degrees Celsius) is . So, when the input temperature is , the output temperature is . This doesn't really lend itself well to a starting point interpretation, but it does make sense - the vertical intercept here is based on the freezing point of water, which happens to be .  Because it is traditional (though as we've repeatedly seen certainly not necessary) to call the input variable of a function and the output variable , the vertical axis can often be called the -axis, and likewise the vertical intercept is often called the -intercept. This is so ingrained that this name is often used even if the output variable has a different name! For example, if we were looking at the linear relationship given by the formula: the natural way to look at this would be as defining as a linear function of . The vertical intercept of this function is 12. Since the output variable is the vertical (output) axis could also be called the -axis, and it would be reasonable to also call 12 the -intercept. And in fact this is correct usage. Calling it either the vertical intercept or the -intercept would be equally correct, and we will feel free to use either term.  It really is not correct to call 12 the -intercept - there is no in this relationship! But it still would not be unusual to hear someone call it the -intercept anyway. We will avoid using the term -intercept unless the output variable actually is named , and you should too! But you also should not be confused, surprised, shocked, or too deeply offended if you run into this mostly harmless misuse of terminology.    Slope-Intercept Form  Let's revisit now the examples we've considered. Look at the functions' formulas and the vertical intercepts:         Example  Function Formula  Vertical Intercept         Second pool filling example   800         Delivered Firewood ( Example )   60         Example   -17         Insulin Dose ( Example   18         The pattern is not hard to see. The vertical intercept seems to always show up in a fairly obvious place in the formula. This is not a coincidence! Think of the logic we used to find the formulas for the pool-filling and firewood-pricing examples. We saw that to figure out the formula, the pattern we needed was:   It is not hard to imagine that this would be the case for every linear function, and in fact it is. This leads us to the following conclusion:     Linear Function Slope-Intercept Form  Slope-Intercept Form   A function is linear if and only if its formula can be written in the form where is the slope and is the vertical intercept.  A formula written in this way is said to be in slope-intercept form .    (Naturally the names of the function and variable can be different; is also considered to be slope-intercept form.)  It is traditional to use the letter for slope; so much so that usually when you see used anywhere in math you can usually assume it is meant to be a slope. No one really knows why we use for slope. At this point it's just a matter of tradition!  Using for the vertical intercept is also very common. No one really knows why we use the letter as opposed to some other letter either, but since the vertical intercept is often interpreted as a starting point you can think of it as standing for base or beginning . (That's not really where it comes from, but it's a handy thing to remember anyway.)    the function linear? If so, what is its slope, and what is its vertical intercept?    The formula for this function is recognizable as being in the form, and so we know it is indeed a linear function. We can see that is 8 so the slope is 8, and we can see that is 5 and so the vertical intercept is 5.  Combining this slope-intercept form with what we already know about the interpretation of slope and vertical intercept can give us insights into the interpretation of a function from its formula.    An equipment company rents power equipment by the day. The charge to rent a vibrating tamper for days is calculated by the function . Is this function linear? If so, what are the slope and vertical intercept? What do they mean in terms of this equipment rental?    The formula for the function fits the slope-intercept ( ) form, with the slope being and the vertical intercept being . (The input variable here is instead of , but the name of the variable doesn't matter.)  The slope is the rate of change, with units in output units per input unit. So, since the output is cost in dollars and the input is days, the slope is per day. The company charges per day to rent the tamper.  The vertical intercept is the base, or starting point, and since it is added in as part of the formula to get the output, it must be in the output units. So the vertical intercept is . The company starts with a basic charge of to rent the tamper, regardless of how long it is kept out. }  It is important to note that a function is linear if and only if it's output can be written in slope-intercept ( ) form. A function that is not written in this form may still be linear, so long as we can put it into this form by simplification.    Is the function linear? If so, what is its slope and vertical intercept? If not, how do you know it is not?    The function is clearly not currently in slope-intercept ( ) form. But, with some algebraic simplification, we see that it can be rewritten:   Which is very close to slope-intercept form, except that it is a minus sign ( ) between the terms instead of a addition sign . But we can rewrite this as which does fit the form with slope and vertical intercept . So the function is linear. }  NOTE: Most of the time, we don't bother rewriting the subtraction as addition of a negative as we did here. From this point forward, we will just recognize that is in fact in slope intercept form with a negative vertical intercept without actually bothering to rewrite it as .    Is the function linear? If so, what is its slope and vertical intercept? If not, how do you know it is not?    It certainly is not in slope-intercept form now, but perhaps with some simplification we can get it there:   Here we have reached an impasse. The first term, contains an exponent, something not allowed in the slope-intercept form. If there were other like terms to combine it with there might be some hope of getting rid of this squared term, but there is none. We cannot simplify this any further, and so we know it cannot be put into slope-intercept form. Therefore this function is not linear. }    The Horizontal Intercept  Just as graphs of linear functions intersect the vertical axis, almost every linear function's graph will intersect the horizontal axis as well. The point where this happens is (not surprisingly) called the horizontal intercept . Linear Function Horizontal Intercept Just as the vertical intercept may also be referred to using the name of the output variable, the horizontal intercept may also be referred to using the name of the input variable. And just as the vertical intercept is often incorrectly referred to as the -intercept when the output variable's name is not , the horizontal intercept is often incorrectly referred to as the -intercept when the input variable's name is not .  The horizontal intercept gets less attention than its vertical cousin. One reason is that, while the very useful slope-intercept form of a linear function's formula uses the vertical intercept, there is no corresponding useful form using the horizontal intercept. The other reason is that while the vertical intercept is often interpretable as a starting point for the function, the horizontal intercept usually does not lend itself to any natural interpretation.  If we do have reason to want to know a linear function's horizontal intercept, though, it is not all that difficult to find. When we are on the horizontal axis, while we may have moved to the right or left of the origin, we have not moved either up or down. And so the output variable has a value of zero.  So, to find the horizontal intercept, we set the output value to zero and determine the input value which makes that happen.  The following example will illustrate.    What is the horizontal intercept for the linear function ?    Setting the output value equal to we get: an equation we can now solve for :   And so we conclude that the horizontal intercept is . Or, equally correctly, we could say that the horizontal intercept is . (Note that it is the output value, not the input value, that is .)  It would also be correct to call this the -intercept in this context, since the horizontal (input) axis can be called the -axis since the input variable is . }  As far as interpretation of the horizontal intercept is concerned, the important thing is to remember that the horizontal intercept is the input value that makes the output variable equal . Whether or not this is of much interest really depends on whether or not the output variable being equal to is of much interest. The following example will illustrate.    Jaye's electric bill is a function of his electric usage (in kilowatt-hours). The formula used to determine his bill is . Find and interpret   the slope,    the vertical intercept, and    the horizontal intercept of this linear function.         The slope can be seen from the fact that the formula is in slope-intercept form. Its units are, as always, output units per input unit. So the slope is per kilowatt hour. The slope represents how much he pays for each additional kilowatt hour of electricity used.    The vertical intercept can also be seen from the slope-intercept form. It is . This would be his bill is his usage were 0 kilowatt hours. So this is a flat rate charged regardless of usage, which he pays just to have electric service to his house.    To find the horizontal intercept, we set the output value to and solve: Since the input to this function is electricity usage measured in kilowatt-hours, this horizontal intercept would be interpreted to be kilowatt hours. This would happen if his bill were . So, the horizontal intercept is telling us that in order for Jaye to have a electric bill, he would have to use negative 125 kilowatt-hours of electricity. For most people, this makes no sense at all. You cannot use negative electricity! And probably the horizontal intercept is not of much interest to Jaye. In this situation we would simply say that there is no practical interpretation of the horizontal intercept in this context. But, on the other hand, maybe not. If Jaye was mistakenly overbilled last month, it actually might be possible for his electric use to show up as a negative number - to reflect the prior month's overbilling. Or, if Jaye has solar panels on his roof which generate electricity, it is possible that the panels could generate 125 kilowatt-hours more electricity than he actually uses, resulting in a bill for negative kilowatt-hours.    This example illustrates the horizontal intercept often is not of much interest, but sometimes might be. Jaye probably didn't get overbilled and probably doesn't have solar panels that produce more electricity than he uses. But, while unlikely, neither of these situations is impossible or absurd. To decide whether or not the horizontal intercept is of any interest, you really need to answer the question is it reasonable that the output variable could be zero . Answering this question will tell you all you need to know about interpreting the horizontal intercept!    Exercises   Vertical Intercept    Determine the vertical intercept for each of the following linear functions:                               a. b. c. d. e       Find the vertical intercept for each of the following linear functions:                                 The groundskeeper for a football field is cutting the grass at a steady rate. The total area he has cut (in square yards) minutes after returning from his morning break is given by the function . What is the vertical intercept of this function, and what does it tell you about the groundskeeper and the field?    The vertical intercept is . When he returned from his morning break, he had already cut square yards.      A landscaper is producing mulch by loading trimmings into a shredder, which shoots the newly-shredded mulch onto an existing pile. The mulch is being produced at a steady rate. The amount of mulch (in cubic feet) in the pile after minutes is given by the function . What is the vertical intercept of this function, and what does it tell you about the amount of mulch in the pile?      Driving down the road in my car, I hit my brakes to stop. I slow down at a steady rate and my speed (in miles per hour) as a function of time (in seconds) since I first apply the brakes is given by the formula . What is the vertical intercept of this function and what does it mean in this scenario?     ; when I first hit the brakes I was traveling 30 mph.      A motorcycle is accelerating at a constant rate. The speed (in kilometers per hour) as a function of time since the rider hit the gas (in seconds) is given by the formula . What is the vertical intercept of this function and what does it tell you about the motorcycle and its speed?      A wine reviewer is changing the scale she uses for wine ratings. Previously she used a scale where wines were rated on a points scale from 0 to 100 points (though wines were almost never rated below 80 points). In the new scale, wines will be rated from 1 to 5 stars. The new star ratings will correlate to the old points ratings by a linear function. The formula gives the new stars rating as a function of the old points rating. What is the vertical intercept of this function? What does it tell you about her wine ratings?     ; a wine that would have rate 0 points on the old scale would rate stars on the new scale. A rating of stars would be weird, but since wines were almost never rated below 80 points, this would actually never happen. In formal terms, 0 points is in the domain, but not in the relevant domain.      Shoe sizes in different parts of the world use different scales. Men's shoe sizes on the European scale are a linear function of U.S. shoe sizes, and this function is given by the formula . What is the vertical intercept of this function? What does the vertical intercept tell you about shoe sizes?      The equation naturally defines as a function of . Which of the following statements are true and which are false?   The vertical intercept is 5.    The vertical intercept is .    The vertical intercept is .    The -intercept is 5.    The -intercept is 5.    The -intercept is 5.       a. true b. true c. false d. true e. false f. false      The equation defines as a function of . Which statements are true and which are false?   The vertical intercept is 7.    The vertical intercept is -7.    The vertical intercept is .    The vertical intercept is .    The -intercept is -7.    The -intercept is -7.    The -intercept is -7.         Slope-Intercept Form    Find the slope and vertical intercept for each of the following linear functions:                               a. slope: ,vertical intercept:   b. slope: ,vertical intercept:   c. slope: ,vertical intercept:   d. slope: ,vertical intercept:   e. slope: ,vertical intercept:       Each of the functions given below is linear. Determine each function's slope and vertical intercept.                                 Some of the functions given below are linear, and some are not. For the linear ones, find the slope and vertical intercept. For the non-linear ones, explain how you know that the function is not linear.                                    a. slope: ,vertical intercept:   b. slope: ,vertical intercept:   c. not a linear function  d. slope: ,vertical intercept:   e. slope: ,vertical intercept:   f. not a linear function      Determine whether or not each of the following functions is linear. If the function is linear, find the slope and vertical intercept. If the function is not linear, explain how you know that it is not.                                 A scanning machine is processing a stack of standardized test answer sheets at a constant rate. The number of papers left to process as a function of seconds since the machine began working is given by the function . Find and interpret the slope and vertical intercept of this function.    Slope: ; The machine is processing three answer sheets per second (the number of sheets left to be processed is changing at -3 sheets per second).  Vertical Intercept: ; There were 240 papers to be processed when the machine began working.      Paul has a coffee shop gift card he uses every time he stops at his favorite coffee shop. He always orders the same thing and the prices do not change. The amount of money left on a coffee shop gift card is a function of how many times he has visited using this card, and is given by the formula . Find and interpret the slope and vertical intercept of this function.      Suppose the cost to rent a kayak for hours is given by . Is this a linear function? If so, find and interpret its slope and vertical intercept. If not, explain why it is not linear.    Yes, it is a linear function  Slope: ; The cost to rent the kayak is increasing at per hour. Or, in simpler terms, there is a charge of per hour to rent the kayak.  Vertical Intercept: ; When you first rent the kayak, there is a charge. Or, in simpler terms, there is a flat fee charge of in addition to the hourly rate.      A hotel reviewer is changing the scale he uses for hotel ratings. Previously he used a scale where hotels were rated on a scale from 0 to 5 stars. On the new scale, hotels will be rated from 0 to 100 points. The new point ratings can be related to the old star ratings using the formula . Does this formula define a linear function? If so, find and interpret the slope and vertical intercept. If not, explain how you know the function is not linear.      Horizontal Intercept    Find the horizontal intercept for .     or       Find the horizontal intercept for .      What is the horizontal intercept of ?     or       What is the horizontal intercept of ?      Driving down the road in my car, I hit my brakes to stop. I slow down at a steady rate and my speed (in miles per hour) as a function of time (in seconds) since I first apply the brakes is given by the formula . What is the horizontal intercept of this function and what does it mean in this scenario?     ; The speed of the car reaches zero (that is; the car comes to a stop) 10 seconds after I hit the brakes.      A scanning machine is processing a stack of standardized test answer sheets at a constant rate. The number of papers left to process as a function of seconds since the machine began working is given by the function . Find and interpret the horizontal intercept of this function.      A wine reviewer is changing the scale she uses for wine ratings. Previously she used a scale where wines were rated on a points scale from 0 to 100 points (though wines were almost never rated below 80 points). In the new scale, wines will be rated from 1 to 5 stars. The new star ratings will correlate to the old points ratings by a linear function. The formula gives the new stars rating as a function of the old points rating. What is the horizontal intercept of this function? What does it tell you about her wine ratings?     ; a wine that would rate 0 stars under the new system would have been rated at 80 points under the old system.      Grab Bag    Find the (a) slope, (b) vertical intercept, and (c) horizontal intercept for the linear function .    a. The slope is . b. The vertical intercept is . c. Solving gives the horizontal intercept .      Paul has a coffee shop gift card he uses every time he stops at his favorite coffee shop. He always orders the same thing and the prices do not change. The amount of money left on a coffee shop gift card is a function of how many times he has visited using this card, and is given by the formula . Find and interpret the horizontal intercept of this function.      Is linear? If so, determine its slope and vertical intercept. If not, explain how you know it is not.    Yes. Distributing gives . The slope is and the vertical intercept is .      Until it hits the ground below, the speed (in feet per second) of a rock dropped off a bridge is a linear function of the time (in seconds) since it was dropped. The function's formula is . Find and interpret the vertical intercept of this function.      At the Tastee Lard Bakery, the price of an order for dozen donuts is .   What is the slope of this function, and what does it tell you about donut prices?    What is the vertical intercept of this function, and what does it tell you about donut prices?    What is the horizontal intercept of this function, and what does it tell you about donut prices?       a. The slope is . Each additional dozen costs .  b. The vertical intercept represents a fixed charge of per order.  c. Solving gives . A negative number of dozens has no practical meaning here.      Find the (a) slope, (b) vertical intercept, and (c) horizontal intercept for the linear function .      If the function is linear, find its slope and vertical intercept. If it isn't, explain how you know that it is not.    Yes. Simplifying gives . The slope is and the vertical intercept is .      According to an exercise science textbook, the ideal heart rate for a cardio workout is a linear function of your age. The formula for ideal heart rate as a function of age is .   Find and interpret the vertical intercept of this function.    Find and interpret the horizontal intercept of this function.    Neither of these intercepts has a realistically useful meaning. Which do you think is the more useless and why?         Boyan Sea Cruises normally charges for a 7 day Caribbean cruise, but it offers a discount for customers who refer other people to the cruise line. If you refer people who also take the cruise, you will pay dollars for your own cruise. Find and interpret   the slope,    the vertical intercept, and    the horizontal intercept for this function.       a. The slope is . Each referral who takes the cruise reduces your fare by .  b. The vertical intercept gives the fare of with no referrals.  c. The horizontal intercept means that your cruise is free if ten people you refer take the cruise.      Rachel does face-painting for kids at fairs and street festivals. The amount of profit she makes as a function of how any face paintings she does in a day is given by the equation . If this function is linear, find and explain the meaning of (a) its slope, (b) its vertical intercept, and (c) its horizontal intercept. If it is not linear, explain how you know it is not.      Sid and Nancy are trying to make sense of their electric bill. The electric company charges them each month for providing electric service, regardless of how much electricity they use, and then per kilowatt hour used.  Nancy says that their electric bill is a linear function of their electric usage, because the rate per kilowatt-hour is always the same . Since the rate per kilowatt-hour is always the same, the function is linear.  Sid disagrees. Sid calculates that if they use 100 kilowatt-hours they would pay , and divided by 100 kilowatt hours is per kilowatt-hour. But if they use, say, 400 kilowatt-hours, their bill would be , and divided by 400 kilowatt-hours works out to per kilowatt-hour. So the rate per kilowatt hour is not always the same, and so it's not a linear function after all.  Who is right, who is wrong, and where is the mistake in the reasoning of the person who is wrong?    Nancy is right. The bill in dollars for kilowatt-hours is . Each additional kilowatt-hour adds to the bill. Sid calculates the average cost per kilowatt-hour, , which falls as the fixed charge is spread over more kilowatt-hours.       . What is the -intercept of this function?      "
 },
 {
   "id": "LinearFunctionsandInterceptsExample1",
@@ -15577,7 +15577,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.1",
   "title": "",
-  "body": "  Find the (a) slope, (b) vertical intercept, and (c) horizontal intercept for the linear function .   "
+  "body": "  Find the (a) slope, (b) vertical intercept, and (c) horizontal intercept for the linear function .    a. The slope is . b. The vertical intercept is . c. Solving gives the horizontal intercept .   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-2",
@@ -15586,7 +15586,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.2",
   "title": "",
-  "body": "  Paul has a coffee shop gift card he uses every time he stops at his favorite coffee shop. He always orders the same thing and the prices do not change. The amount of money left on a coffee shop gift card is a function of how many times he has visited using this card, and is given by the formula . Find and interpret the horizontal intercept of this function.     ; This would be the number of visits after which his card balance would reach . Since he cannot make a fractional visit, we would interpret this to mean that his card will allow him 14 visits before it is exhausted.   "
+  "body": "  Paul has a coffee shop gift card he uses every time he stops at his favorite coffee shop. He always orders the same thing and the prices do not change. The amount of money left on a coffee shop gift card is a function of how many times he has visited using this card, and is given by the formula . Find and interpret the horizontal intercept of this function.   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-3",
@@ -15595,7 +15595,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.3",
   "title": "",
-  "body": "  Is linear? If so, determine its slope and vertical intercept. If not, explain how you know it is not.   "
+  "body": "  Is linear? If so, determine its slope and vertical intercept. If not, explain how you know it is not.    Yes. Distributing gives . The slope is and the vertical intercept is .   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-4",
@@ -15604,7 +15604,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.4",
   "title": "",
-  "body": "  Until it hits the ground below, the speed (in feet per second) of a rock dropped off a bridge is a linear function of the time (in seconds) since it was dropped. The function's formula is . Find and interpret the vertical intercept of this function.     ; The rocks speed when it was dropped was feet per second. In other words, the rock was at rest when it began to fall it was dropped rather than thrown downward.   "
+  "body": "  Until it hits the ground below, the speed (in feet per second) of a rock dropped off a bridge is a linear function of the time (in seconds) since it was dropped. The function's formula is . Find and interpret the vertical intercept of this function.   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-5",
@@ -15613,7 +15613,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.5",
   "title": "",
-  "body": "  At the Tastee Lard Bakery, the price of an order for dozen donuts is .   What is the slope of this function, and what does it tell you about donut prices?    What is the vertical intercept of this function, and what does it tell you about donut prices?    What is the horizontal intercept of this function, and what does it tell you about donut prices?      "
+  "body": "  At the Tastee Lard Bakery, the price of an order for dozen donuts is .   What is the slope of this function, and what does it tell you about donut prices?    What is the vertical intercept of this function, and what does it tell you about donut prices?    What is the horizontal intercept of this function, and what does it tell you about donut prices?       a. The slope is . Each additional dozen costs .  b. The vertical intercept represents a fixed charge of per order.  c. Solving gives . A negative number of dozens has no practical meaning here.   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-6",
@@ -15622,7 +15622,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.6",
   "title": "",
-  "body": "  Find the (a) slope, (b) vertical intercept, and (c) horizontal intercept for the linear function .    a. b. c.    "
+  "body": "  Find the (a) slope, (b) vertical intercept, and (c) horizontal intercept for the linear function .   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-7",
@@ -15631,7 +15631,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.7",
   "title": "",
-  "body": "  If the function is linear, find its slope and vertical intercept. If it isn't, explain how you know that it is not.   "
+  "body": "  If the function is linear, find its slope and vertical intercept. If it isn't, explain how you know that it is not.    Yes. Simplifying gives . The slope is and the vertical intercept is .   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-8",
@@ -15640,7 +15640,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.8",
   "title": "",
-  "body": "  According to an exercise science textbook, the ideal heart rate for a cardio workout is a linear function of your age. The formula for ideal heart rate as a function of age is .   Find and interpret the vertical intercept of this function.    Find and interpret the horizontal intercept of this function.    Neither of these intercepts has a realistically useful meaning. Which do you think is the more useless and why?       a. ; The ideal heart rate for a newborn (age 0) would be 176. This age probably falls outside of the relevant domain of the function since I almost never see newborns using the cardio equipment at the gym, but it can be interpreted as the starting point from which ideal cardio rates decline with age.  b. ; This is the age at which the ideal heart rate reaches zero using this function. While it is true that most 220 year old people have a heart rate of zero, this probably falls outside of the relevant domain as well.  c. The horizontal intercept.   "
+  "body": "  According to an exercise science textbook, the ideal heart rate for a cardio workout is a linear function of your age. The formula for ideal heart rate as a function of age is .   Find and interpret the vertical intercept of this function.    Find and interpret the horizontal intercept of this function.    Neither of these intercepts has a realistically useful meaning. Which do you think is the more useless and why?      "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-9",
@@ -15649,7 +15649,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.9",
   "title": "",
-  "body": "  Boyan Sea Cruises normally charges for a 7 day Caribbean cruise, but it offers a discount for customers who refer other people to the cruise line. If you refer people who also take the cruise, you will pay dollars for your own cruise. Find and interpret   the slope,    the vertical intercept, and    the horizontal intercept for this function.      "
+  "body": "  Boyan Sea Cruises normally charges for a 7 day Caribbean cruise, but it offers a discount for customers who refer other people to the cruise line. If you refer people who also take the cruise, you will pay dollars for your own cruise. Find and interpret   the slope,    the vertical intercept, and    the horizontal intercept for this function.       a. The slope is . Each referral who takes the cruise reduces your fare by .  b. The vertical intercept gives the fare of with no referrals.  c. The horizontal intercept means that your cruise is free if ten people you refer take the cruise.   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-10",
@@ -15658,7 +15658,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.10",
   "title": "",
-  "body": "  Rachel does face-painting for kids at fairs and street festivals. The amount of profit she makes as a function of how any face paintings she does in a day is given by the equation . If this function is linear, find and explain the meaning of (a) its slope, (b) its vertical intercept, and (c) its horizontal intercept. If it is not linear, explain how you know it is not.    Slope: ; Her profits increase by for each face painting that she does.  Vertical Intercept: ; Her profits would be , or in other words she would have a loss of if she did no face painting. This probably represents how much it costs her for the booth rental, travel, supplies, etc.  c. Horizontal Intercept: ; When she does 25 face paintings her profit is . In plainer terms this means that she needs to do 25 face paintings to break even.   "
+  "body": "  Rachel does face-painting for kids at fairs and street festivals. The amount of profit she makes as a function of how any face paintings she does in a day is given by the equation . If this function is linear, find and explain the meaning of (a) its slope, (b) its vertical intercept, and (c) its horizontal intercept. If it is not linear, explain how you know it is not.   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-11",
@@ -15667,7 +15667,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.11",
   "title": "",
-  "body": "  Sid and Nancy are trying to make sense of their electric bill. The electric company charges them each month for providing electric service, regardless of how much electricity they use, and then per kilowatt hour used.  Nancy says that their electric bill is a linear function of their electric usage, because the rate per kilowatt-hour is always the same . Since the rate per kilowatt-hour is always the same, the function is linear.  Sid disagrees. Sid calculates that if they use 100 kilowatt-hours they would pay , and divided by 100 kilowatt hours is per kilowatt-hour. But if they use, say, 400 kilowatt-hours, their bill would be , and divided by 400 kilowatt-hours works out to per kilowatt-hour. So the rate per kilowatt hour is not always the same, and so it's not a linear function after all.  Who is right, who is wrong, and where is the mistake in the reasoning of the person who is wrong?   "
+  "body": "  Sid and Nancy are trying to make sense of their electric bill. The electric company charges them each month for providing electric service, regardless of how much electricity they use, and then per kilowatt hour used.  Nancy says that their electric bill is a linear function of their electric usage, because the rate per kilowatt-hour is always the same . Since the rate per kilowatt-hour is always the same, the function is linear.  Sid disagrees. Sid calculates that if they use 100 kilowatt-hours they would pay , and divided by 100 kilowatt hours is per kilowatt-hour. But if they use, say, 400 kilowatt-hours, their bill would be , and divided by 400 kilowatt-hours works out to per kilowatt-hour. So the rate per kilowatt hour is not always the same, and so it's not a linear function after all.  Who is right, who is wrong, and where is the mistake in the reasoning of the person who is wrong?    Nancy is right. The bill in dollars for kilowatt-hours is . Each additional kilowatt-hour adds to the bill. Sid calculates the average cost per kilowatt-hour, , which falls as the fixed charge is spread over more kilowatt-hours.   "
 },
 {
   "id": "LinearFunctionsandIntercepts-6-5-2-12",
@@ -15676,7 +15676,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.2.4.4.12",
   "title": "",
-  "body": "   . What is the -intercept of this function?    Since the input variable is , the -intercept in this context is the horizontal intercept of the function which is or    "
+  "body": "   . What is the -intercept of this function?   "
 },
 {
   "id": "FormulaLinearFunctions",
@@ -16657,7 +16657,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "5.5",
   "title": "Systems of Linear Equations",
-  "body": " Systems of Linear Equations   In this chapter we've mostly concerned ourselves with linear functions. In this last section we'll take a look at, and find some uses for, a related but slightly different approach. We'll begin by defining some terms.    Linear Systems and their Solutions  A linear equation is an equation that either explicitly or implicitly defines a linear function. For example is a linear equation, because if we treat as the output variable it defines the linear function (which we know is linear because it is written in slope-intercept form.)  The equation is also a linear equation, because it implicitly defines a linear function. We can solve this equation to get: which we can recognize as linear. Actually we could just as well have solved for . It's more common for to be the output variable, but as we've seen before that's not a requirement.   Usually, we do not need to actually go through the work of solving for one of the variables to see that the equation is linear; usually we can recognize this just by looking at the equation and envisioning what would happen if we solved for one of the variables.  A system of linear equations, or linear system ,  System of Linear Equations  is simply any collection of one or more linear equations. For example: is a linear system because it consists of these two linear equations. The bracket that you see on the left side is often used with a linear system to make it clear that these equations are meant to be considered together as a linear system, and not just as two individual equations with no connection to each other. The bracket is not always used in practice, and isn't required to have a linear system, but it usually is there and in this text we will always do so.  A solution to an equation is any pair of values for its variables that satisfy the equation (that is, any pair of values for its variables that make the equation true when substituted in). For example, and is a solution for the equation because when we substitute these values in we get: which is true. However, this is not a solution to because if we plug these values into this equation we get: which is obviously not true.  A simultaneous solution to a linear system (sometimes just called a solution   System of Linear Equations  Solution  to the system) is any pair of values that satisfies all of the equations in the system. For example, and is not a simultaneous solution to the system: because we've just seen that it does not satisfy both of these equations (it satisfies the first, but not the second.)  One the other hand, and is a simultaneous solution to this system, because both: and: are true.  We say that we have solved a linear system when we have determined all of its simultaneous solutions.    Solving Linear Systems Graphically  The graphical solution methods we used in Section can often be used to solve linear systems. We will present this method by way of an example, and then give a general description of how to use this method. Read through this example carefully; you'll probably recognize a lot in the method we will use, though setting things up as a linear system will be new.    Menauhant Publishing Company has a contract that costs them a straight per hour for computer support over the phone. They are considering switching to a new contract that would require them to pay an annual fee of regardless of how much service they use, but they would then only be charged per hour.    If they don't use much service, obviously their current plan is better. But if they use a lot of service, the new plan would be better. If they were to switch to the new contract, how many hours of service would they have to use to break even on the switch?  We solved this problem in Section by setting up a single equation and solving it graphically. Here, we'll approach this as a linear system. Cost is a function of hours of service used with either contract, and if we let be the output (cost) variable and let be the input (hours of service) variable, we get the following two equations:  Current Contract:   New Contract:   To determine the break even between these two options, we need to figure out what number of hours would give the same cost with both of these. So, we need to find out the (hours) and (cost) values that would come out the same with both contracts.  In other words, we need to find a simultaneous solution to the linear system:   Now each of these equations defines a linear function. The graphs of those functions are straight lines consisting of all the points that satisfy their equations. So, the place where the two graphs intersect would give the values for the variables that satisfy both equations. Therefore, to find the simultaneous solution to this system, we find the intersection of the two graphs:   graph of and     (For discussion of how to find the appropriate window settings, refer back to Section , Solving Equations Graphically)  The solution to this system is and . That is, the break even between these two contracts is hours of computer support, costing . }  Solving a linear system graphically is basically the same as solving a linear equation graphically. The main difference is that, when we are solving a linear system, we start with the two different linear functions – one coming from each equation. We don't need the step of setting up a linear function based on each side of an equation.  The shortcoming of the approach to solving a linear system is that it requires us to have the equations already in a form that explicitly defines a linear function. The system in Example had both equations already set up in   form. When the equations are set up to explicitly define a function, you are ready to go. However, for a linear system whose equations only implicitly define functions, like: we would first have to rewrite each equation in explicit function form. The next example will illustrate how this would work.    Solve the following linear system graphically:     We first must rewrite each equation in an explicit function form. So we solve each for . and   We now graph these both. Since we don't have any insights into the meanings of the equations, we'll simply start with the standard window and adjust if needed to find the intersection. Fortunately, the standard window works:   Graph to solve system    And so we see that the intersection occurs at and so conclude that this system's simultaneous solution is and . }  Most of the time, a given linear system will have one and only one solution. Each of the equations will define a linear function, those linear functions have graphs that are straight lines, and straight lines can only intersect in one place. However, sometimes something does go wrong, as we will see in the following example.    Solve:     Solving the first equation for we get:   Solving the second equation for we get:   Looking at these equations in slope-intercept form it is apparent that their graphs are parallel lines. So there is no point in looking for an intersection; the graphs will never intersect.  Therefore, this linear system has no simultaneous solution. }  So, as this example illustrates, not every linear system will have a solution. Each linear equation has a line as its graph. The lines can intersect once, giving a unique solution to the system. The lines can be parallel, giving no solution. And there is a third possibility: the two lines can turn out to actually be the same. For example, if we were trying to solve the system:   We'd see after solving both for that both of these equations actually turn into the same linear function: . In this case, since the two equations actually implicitly define the same function, any solution for the one equation also must be a solution for the other. In this case there are infinitely many solutions.  In summary, there are three possible results we can run into when solving a linear system:        If the graphs:  Then the linear system has:        Have one intersection  One unique solution        Are parallel lines  No solutions        Are the same line  Infinitely many solutions        We will now summarize this solution method.     Solving a Linear System Graphically     System of Linear Equations  Graphical Solution     If the equations are not already in explicit function form, put both equations in this form by solving them for one of the variables. If is one of the variables, that's usually the one we solve for. (It does not actually matter which variable you solve for, except that it should be the same one in both equations.)    If both functions have the same slope but different vertical intercepts, the graphs are parallel lines. The linear system does not have a solution.    If both functions have the same slope and the same vertical intercept, they are actually both the same function. The system then has infinitely many solutions - any of the infinitely many solutions to this equation will actually be a solution to the system.    Otherwise, graph both of the functions on your graphing calculator, and use the methods of graphical solution to find the intersection.    The intersection is the simultaneous solution to the system.       Graphical solution always works, but sometimes it is not the most efficient way to solve a linear system. In the rest of this chapter we will present two alternative solution methods.    Solving Linear Systems by Substitution  Suppose you are confronted with the following linear system:   We could of course solve this graphically. But notice that the second equation is solved for already. We know from it what must be in terms of for any solution to the system. So, we could replace the in the top equation with the that we know must be equal to it. If we do this we get:   Now the result of doing this is an equation with only one variable, which we can solve with ordinary algebra. We simplify the left side: and then finish solving to get:   Now this gives us one variable, but we need both to have a complete solution. But since we know we can substitute that value into either of the original equations and then use that to find . Either one works, but the equation already solved for would be easiest:   We can generalize and summarize what we've done here as a new method for solving linear systems.      System of Linear Equations  Substitution Solution    Solving a Linear System by Substitution     If one of the equations is solved for one variable in terms of the others, start with the next step. Otherwise, solve either one of the equations for one of the variables.    Use the expression that the solved-for variable is equal to as a replacement for the solved for variable in the other equation. The result will be a one variable equation.    Solve the resulting one variable equation. (If the equation has no solution, then the linear system has no solution. If the equation is an identity, then the linear system has infinitely many solutions.)    Substitute the value of the variable you solved for in Step 3 into any of the two variable equations to solve for the original variable.         I want to fence in a rectangular garden in my back yard. My feng shui adviser tells me the garden will be most harmonious if the length is twice the width. I have feet of fencing. What is the largest rectangular and harmonious garden I can enclose with this fencing?    If we let represent the width and the length, we know that the total perimeter is . Since that would use the feet of fencing we must have . Also, the length is twice the width, so . So we need to solve the linear system:   The second equation is already solved for , so we use that to substitute into the top equation and solve:   Now we substitute into the second equation because it is already solved for :     So the solution to this system is and . In other words, I should fence in a foot garden. }    Use substitution to solve the system:     We need to start by solving one of these equations for one of the variables. We can choose to solve either equation for either variable – the method will work regardless of what we choose.However, it makes sense to pick the equation and variable that will be simplest. In the top equation, solving for either variable will involve dividing by either or , and we can see that this will mean fractions will get involved. In the bottom equation solving for would require us to divide through by , which would make the coefficient of a fraction. But if we solve for we will have to divide through by and since everything in that equation is divisible by that will avoid fractions. So that seems the cleanest choice.   Now we plug this substitution into the other equation:   And solve the result:   To solve for we can plug this into either of the original equations. Or, we could use the equation since that is solved for already. Doing this:   So the solution to the system of equations is and . }  With one last example we will illustrate how things can go wrong. The problem will not be a problem with substitution itself – just like graphing, substitution always works - but there can be problems with the system itself.    Solve by substitution     As before, we can solve for either variable in either equation, but it makes sense to go with the cleanest and simplest choice. In this system, that choice would be to solve for in the top equation:   Now substitute that into the second equation:   This of course is a contradiction. This is not a failure of the substitution method though! When we arrive at a contradiction solving a regular equation, we simply conclude that the equation has no solutions. We draw the same conclusion here: the linear system has no solutions. From our previous discussion of solution by graphing, we furthermore know that this means that the graphs of the functions implicitly defined by these two equations must be parallel lines. }  Two solution methods down, there's still one more to go:    Solving Linear Systems by Elimination  Suppose you are presented with the linear system:   This system can of course be solved by graphing or by substitution, though either method will require some effort. Here, a third possibility presents itself. Notice that the terms in the two equations are just the opposite sign of each other - almost begging us to find a way to cancel each out against the other.  Now, the second equation says that is equal to . This is a big deal. This means that even though and look quite different, they actually have the same value. So if I were to add to one side of some other equation, and add to the other side, this would be OK because I'd be adding equal things to both sides.  That is precisely what I want to do. We will take the top equation, and add to its left side, and to its right:   So by doing this we've created a new equation where one of the variables ( ) has been eliminated! The result is easily solved for the remaining variable:    So we have our . Now to get the other variable, we can substitute this value for into either of the original equations:   So we've solved this system: and .  Now this was a pretty special case. This approach worked because the coefficients of in the two equations just happened to be of each other. That usually won't happen. But we can force it to happen if we want to. Suppose we were up against the system:   If we were to multiply both sides of the bottom equation through by we'd make the term of that equation , perfectly set up to cancel with the top equation's : which makes the system become: and we could proceed as before, adding the left side of the bottom equation to the left side of the top, and the right side of the bottom to the right side of the top to get:   So the value of actually falls out here beautifully. Plugging it back into either of the original equations we can solve for , and when you do that you will end up with the solution to this system: and .  Now in this system multiplying the bottom equation by and eliminating was the simplest solution. But we could have done it other ways too. For example, if we had multiplied the top equation by and the bottom one by we would have gotten: which is set up to eliminate which will work out just as well. The point here is that if we need to, we can multiply through one or both of the equations in a system to set up one of the variables for elimination. Let's generalize this method before looking at another example:      System of Linear Equations  Elimination Solution    Solving a Linear System by Elimination     If necessary, rearrange the equations so that the corresponding variables line up.    If one of the variables has coefficients that are of each other in the two equations, continue with the next step. If not, multiply both sides of one equation or of both equations by something so that one of the variables will have coefficients that are each other.    Add the corresponding sides of the equations. The result should be a one variable equation. You've eliminated one of the variables. (If the result is a contradiction, the system has no solutions. If the result is an identity, the system has infinitely many solutions.)    Solve the resulting one variable equation.    Substitute the value of the solved for variable into one of the original equations, and solve for the remaining variable.         Solve by elimination     In this system the variables are already lined up above and above so we are ready to go. We can choose to eliminate either variable; in this case neither one is really a better choice than the other. If we want to eliminate we could multiply the top equation through by and the bottom through by , or the top by and the bottom by , to make the terms . Or we could eliminate by multiplying the top by and the bottom by to make the terms .  For no particular reason, we'll take the path that eliminates : and now we add the corresponding sides of the system to get:   which we now solve to conclude that:   Substituting this into either equation (for no particular reason we'll choose the top one):   So the system's solution is and . }    Strategies for Solving Linear Systems  So we now have three methods to solve linear systems. All three methods always work - no matter which method you choose to use, if the system has a solution you will find it, and if there is no solution or are infinitely many solutions each system has a way of telling you that as well. So, in the face of a given linear system, how do you choose which method to use?  Even though all three methods will work on any system, it is often the case that one of them will be a lot less work than the others. For example, the system: is set up beautifully for a graphical solution (just letting become the Y and the X in your graphing calculator.  This system is also set up nicely for substitution, since both equations are already solved for , making it easy to replace the in either equation to get the equation   Actually elimination would also work pretty nicely with this system (just multiply both sides of either equation through by ), though given how nicely this is set up for the other methods elimination probably would not be the preferred way to go.  For a different example, consider this system:   Now with this system, graphing would work, but it would require solving the top equation for to start. That's not too difficult, but it would take a bit of algebra effort, and would introduce fractions. Not too bad, but not nearly as simple as noticing that the second equation is already solved for in terms of . Given that, it would be simple to use this to substitute into the top equation to get which is not a hard equation to solve.  Elimination on the other hand would take more doing. We would first have to rearrange the bottom equation so that the variables would line up, getting: and then proceeding. Now this actually is a pretty straightforward elimination problem, but the effort of rearranging and then doing the elimination seems to me to be much greater than the effort required to do substitution right from the start.  Now, which method would be the best bet with this system?   For this graphing would require solving both equations for one of the variables, requiring a fair amount of algebra and a fair amount of fractions. Not the end of the world, but maybe not too desirable if we can avoid it.  Substitution would probably not go well. Solving either equation for one of the variables would involve some messiness. The best bet would be to solve the second equation for , which would give which would then be substituted into the top equation to get . Again not the end of the world, but not too much fun, either.  On the other hand, this system is beautifully set up for elimination. Multiplying the top through by and the bottom by would set this up for a nice, clean, elimination of the . Now in each of these examples, it really doesn't matter which method you use. Again, any method will work on any system, so you never have to worry that you'll make the wrong choice and then be unable to solve the system because of your choice. But when confronted with a new system to solve it is worth spending a moment or two to think through how each method would play out. Investing a moment or two to strategize your solution method can save you unnecessary effort.  In the exercises for this section, you will find many problems where you are asked to solve a linear system by a specific method. It is important that you know how to use all three methods so that you have all three at your disposal, and also because each of the three methods can be generalized to other uses in mathematics. (For example, substitution can be used even if the equations in a system are non-linear, but elimination does not work so well in that case; while elimination adapts readily to linear systems with more than two variables while substitution does not do so nearly as well and graphing is hopeless!) For this reason, if a specific method is called for, you must use that method.  In other problems, though, you have your choice. In those cases, choose wisely! Making a good choice of method can save you an awful lot of needless effort.    Exercises   Linear Systems and their Solutions     Determine whether or not each of the given input-output pairs is a solution to the linear system.     ,      ,      ,      ,        a,c, and d are not; b is      Determine whether or not each of the given input-output pairs is a solution to the linear system.     ,      ,      ,      ,          Ticket prices for a play cost for kids under 12 and for everyone else. Two hundred tickets were sold for a total of . Let be the number of kids' tickets and let be the number of regular tickets sold. Based on this information, the number of tickets sold must satisfy the equations and . Which of the following could be the number of each type ticket sold?    kids tickets and regular     of each type of ticket     kids tickets and regular     regular and kids tickets.       c is possible; a, b, and d are not      Ticket prices for a play cost for kids under and for everyone else. Two hundred tickets were sold for a total of . Let be the number of kids' tickets and let be the number of regular tickets sold. Based on this information, the number of tickets sold must satisfy the equations and . Which of the following could be the number of each type ticket sold?    kids tickets at regular     of each type of ticket     kids tickets and regular     regular and kids tickets.          Solving Linear Systems Graphically  Solve each of the following linear systems graphically. When necessary, express your final answers either with fractions in lowest terms or decimals rounded to two places.           and                    and                    and                   No solutions              Solving Linear Systems by Substitution  Solve each of the following linear systems by substitution. When necessary, express your final answers either with fractions in lowest terms or decimals rounded to two places.           and                    and                    and                   identity; infinitely many solutions              Solving Linear Systems by Elimination  Solve each of the following linear systems by elimination. When necessary, express your final answers either with fractions in lowest terms or decimals rounded to two places.           and                    and                   identity; infinitely many solutions                   and                    and               Strategies for Solving Linear Systems  Decide which solution method you feel would be the best approach to solving each of the following linear systems. You do not need to actually solve them.          elimination is probably the best                  any of the three methods would be fine; graphing and substitution are probably the best                  elimination would probably be the best choice, but substitution would also work well                  substitution since the second equation is already solved for one of the variables                  substitution since the first equation is already solved for one of the variables                  elimination would be a very good choice, but either substitution or graphing would also work well.                  any of the three methods would be fine, but graphing or substitution would probably be best       Grab Bag  Solve each of the following problems. You may use your choice of methods. When necessary, express your final answers either with fractions in lowest terms or decimals rounded to two places.     Solve       Solve      and       Solve       Solve      and       Solve       Solve      and       An office manager needs to buy software licenses. The vendor only sells licenses in packs. A Professional Pack includes spreadsheet and word processing licenses. An Analyst Pack includes spreadsheet and word processing licenses.   Let be the number of Professional Packs he buys, and let be the number of Analyst Packs he buys. Write an algebraic expression which gives the number of spreadsheet licenses he would receive.    Using the same variables as in write an algebraic expression which gives the number of word processing licenses he would receive.    Suppose he needs spreadsheet licenses and word processing licenses. Use your answers to and together with this information to write two equations.    Solve the linear system you got from . How many of each type of license pack should the office manager order?         Tim has just gone on the SuperCarboStarver Diet. He must plan his meals to precisely contain the exact amounts of fat and protein that the diet calls for. He has two types of food to eat for lunch. Each serving of B-B-Q pork rinds contains grams of fat and gram of protein. Each Teriyaki Turkey Jurkey Stick contains grams of fat at grams of protein.   Let be the number of servings of pork rinds he will eat, and let be the number of turkey jurkey sticks. Write an algebraic expression which gives the number of grams of fat he will get from his meal.    Using the same variables as in write an algebraic expression for the number of grams of protein he will get.    Suppose that according to his diet he should eat grams of fat and grams of protein for dinner. Use your answers to and together with this information two write as system of two equations.    Solve the linear system you got from . What should Tim have for dinner?       a. b. c. d. a green salad and a diet sprite. But according to this linear system he should have 5 turkey jurkey sticks and two servings of pork rinks.      Katrina set out to solve the linear system: using substitution. She solved the first equation for to get: and then substituted to get: and so, she concluded, since this is an identity, that the linear system has infinitely many solutions. However, the correct answer is that this system has only one solution, and . Where did she go wrong?       "
+  "body": " Systems of Linear Equations   In this chapter we've mostly concerned ourselves with linear functions. In this last section we'll take a look at, and find some uses for, a related but slightly different approach. We'll begin by defining some terms.    Linear Systems and their Solutions  A linear equation is an equation that either explicitly or implicitly defines a linear function. For example is a linear equation, because if we treat as the output variable it defines the linear function (which we know is linear because it is written in slope-intercept form.)  The equation is also a linear equation, because it implicitly defines a linear function. We can solve this equation to get: which we can recognize as linear. Actually we could just as well have solved for . It's more common for to be the output variable, but as we've seen before that's not a requirement.   Usually, we do not need to actually go through the work of solving for one of the variables to see that the equation is linear; usually we can recognize this just by looking at the equation and envisioning what would happen if we solved for one of the variables.  A system of linear equations, or linear system ,  System of Linear Equations  is simply any collection of one or more linear equations. For example: is a linear system because it consists of these two linear equations. The bracket that you see on the left side is often used with a linear system to make it clear that these equations are meant to be considered together as a linear system, and not just as two individual equations with no connection to each other. The bracket is not always used in practice, and isn't required to have a linear system, but it usually is there and in this text we will always do so.  A solution to an equation is any pair of values for its variables that satisfy the equation (that is, any pair of values for its variables that make the equation true when substituted in). For example, and is a solution for the equation because when we substitute these values in we get: which is true. However, this is not a solution to because if we plug these values into this equation we get: which is obviously not true.  A simultaneous solution to a linear system (sometimes just called a solution   System of Linear Equations  Solution  to the system) is any pair of values that satisfies all of the equations in the system. For example, and is not a simultaneous solution to the system: because we've just seen that it does not satisfy both of these equations (it satisfies the first, but not the second.)  One the other hand, and is a simultaneous solution to this system, because both: and: are true.  We say that we have solved a linear system when we have determined all of its simultaneous solutions.    Solving Linear Systems Graphically  The graphical solution methods we used in Section can often be used to solve linear systems. We will present this method by way of an example, and then give a general description of how to use this method. Read through this example carefully; you'll probably recognize a lot in the method we will use, though setting things up as a linear system will be new.    Menauhant Publishing Company has a contract that costs them a straight per hour for computer support over the phone. They are considering switching to a new contract that would require them to pay an annual fee of regardless of how much service they use, but they would then only be charged per hour.    If they don't use much service, obviously their current plan is better. But if they use a lot of service, the new plan would be better. If they were to switch to the new contract, how many hours of service would they have to use to break even on the switch?  We solved this problem in Section by setting up a single equation and solving it graphically. Here, we'll approach this as a linear system. Cost is a function of hours of service used with either contract, and if we let be the output (cost) variable and let be the input (hours of service) variable, we get the following two equations:  Current Contract:   New Contract:   To determine the break even between these two options, we need to figure out what number of hours would give the same cost with both of these. So, we need to find out the (hours) and (cost) values that would come out the same with both contracts.  In other words, we need to find a simultaneous solution to the linear system:   Now each of these equations defines a linear function. The graphs of those functions are straight lines consisting of all the points that satisfy their equations. So, the place where the two graphs intersect would give the values for the variables that satisfy both equations. Therefore, to find the simultaneous solution to this system, we find the intersection of the two graphs:   graph of and     (For discussion of how to find the appropriate window settings, refer back to Section , Solving Equations Graphically)  The solution to this system is and . That is, the break even between these two contracts is hours of computer support, costing . }  Solving a linear system graphically is basically the same as solving a linear equation graphically. The main difference is that, when we are solving a linear system, we start with the two different linear functions – one coming from each equation. We don't need the step of setting up a linear function based on each side of an equation.  The shortcoming of the approach to solving a linear system is that it requires us to have the equations already in a form that explicitly defines a linear function. The system in Example had both equations already set up in   form. When the equations are set up to explicitly define a function, you are ready to go. However, for a linear system whose equations only implicitly define functions, like: we would first have to rewrite each equation in explicit function form. The next example will illustrate how this would work.    Solve the following linear system graphically:     We first must rewrite each equation in an explicit function form. So we solve each for . and   We now graph these both. Since we don't have any insights into the meanings of the equations, we'll simply start with the standard window and adjust if needed to find the intersection. Fortunately, the standard window works:   Graph to solve system    And so we see that the intersection occurs at and so conclude that this system's simultaneous solution is and . }  Most of the time, a given linear system will have one and only one solution. Each of the equations will define a linear function, those linear functions have graphs that are straight lines, and straight lines can only intersect in one place. However, sometimes something does go wrong, as we will see in the following example.    Solve:     Solving the first equation for we get:   Solving the second equation for we get:   Looking at these equations in slope-intercept form it is apparent that their graphs are parallel lines. So there is no point in looking for an intersection; the graphs will never intersect.  Therefore, this linear system has no simultaneous solution. }  So, as this example illustrates, not every linear system will have a solution. Each linear equation has a line as its graph. The lines can intersect once, giving a unique solution to the system. The lines can be parallel, giving no solution. And there is a third possibility: the two lines can turn out to actually be the same. For example, if we were trying to solve the system:   We'd see after solving both for that both of these equations actually turn into the same linear function: . In this case, since the two equations actually implicitly define the same function, any solution for the one equation also must be a solution for the other. In this case there are infinitely many solutions.  In summary, there are three possible results we can run into when solving a linear system:        If the graphs:  Then the linear system has:        Have one intersection  One unique solution        Are parallel lines  No solutions        Are the same line  Infinitely many solutions        We will now summarize this solution method.     Solving a Linear System Graphically     System of Linear Equations  Graphical Solution     If the equations are not already in explicit function form, put both equations in this form by solving them for one of the variables. If is one of the variables, that's usually the one we solve for. (It does not actually matter which variable you solve for, except that it should be the same one in both equations.)    If both functions have the same slope but different vertical intercepts, the graphs are parallel lines. The linear system does not have a solution.    If both functions have the same slope and the same vertical intercept, they are actually both the same function. The system then has infinitely many solutions - any of the infinitely many solutions to this equation will actually be a solution to the system.    Otherwise, graph both of the functions on your graphing calculator, and use the methods of graphical solution to find the intersection.    The intersection is the simultaneous solution to the system.       Graphical solution always works, but sometimes it is not the most efficient way to solve a linear system. In the rest of this chapter we will present two alternative solution methods.    Solving Linear Systems by Substitution  Suppose you are confronted with the following linear system:   We could of course solve this graphically. But notice that the second equation is solved for already. We know from it what must be in terms of for any solution to the system. So, we could replace the in the top equation with the that we know must be equal to it. If we do this we get:   Now the result of doing this is an equation with only one variable, which we can solve with ordinary algebra. We simplify the left side: and then finish solving to get:   Now this gives us one variable, but we need both to have a complete solution. But since we know we can substitute that value into either of the original equations and then use that to find . Either one works, but the equation already solved for would be easiest:   We can generalize and summarize what we've done here as a new method for solving linear systems.      System of Linear Equations  Substitution Solution    Solving a Linear System by Substitution     If one of the equations is solved for one variable in terms of the others, start with the next step. Otherwise, solve either one of the equations for one of the variables.    Use the expression that the solved-for variable is equal to as a replacement for the solved for variable in the other equation. The result will be a one variable equation.    Solve the resulting one variable equation. (If the equation has no solution, then the linear system has no solution. If the equation is an identity, then the linear system has infinitely many solutions.)    Substitute the value of the variable you solved for in Step 3 into any of the two variable equations to solve for the original variable.         I want to fence in a rectangular garden in my back yard. My feng shui adviser tells me the garden will be most harmonious if the length is twice the width. I have feet of fencing. What is the largest rectangular and harmonious garden I can enclose with this fencing?    If we let represent the width and the length, we know that the total perimeter is . Since that would use the feet of fencing we must have . Also, the length is twice the width, so . So we need to solve the linear system:   The second equation is already solved for , so we use that to substitute into the top equation and solve:   Now we substitute into the second equation because it is already solved for :     So the solution to this system is and . In other words, I should fence in a foot garden. }    Use substitution to solve the system:     We need to start by solving one of these equations for one of the variables. We can choose to solve either equation for either variable – the method will work regardless of what we choose.However, it makes sense to pick the equation and variable that will be simplest. In the top equation, solving for either variable will involve dividing by either or , and we can see that this will mean fractions will get involved. In the bottom equation solving for would require us to divide through by , which would make the coefficient of a fraction. But if we solve for we will have to divide through by and since everything in that equation is divisible by that will avoid fractions. So that seems the cleanest choice.   Now we plug this substitution into the other equation:   And solve the result:   To solve for we can plug this into either of the original equations. Or, we could use the equation since that is solved for already. Doing this:   So the solution to the system of equations is and . }  With one last example we will illustrate how things can go wrong. The problem will not be a problem with substitution itself – just like graphing, substitution always works - but there can be problems with the system itself.    Solve by substitution     As before, we can solve for either variable in either equation, but it makes sense to go with the cleanest and simplest choice. In this system, that choice would be to solve for in the top equation:   Now substitute that into the second equation:   This of course is a contradiction. This is not a failure of the substitution method though! When we arrive at a contradiction solving a regular equation, we simply conclude that the equation has no solutions. We draw the same conclusion here: the linear system has no solutions. From our previous discussion of solution by graphing, we furthermore know that this means that the graphs of the functions implicitly defined by these two equations must be parallel lines. }  Two solution methods down, there's still one more to go:    Solving Linear Systems by Elimination  Suppose you are presented with the linear system:   This system can of course be solved by graphing or by substitution, though either method will require some effort. Here, a third possibility presents itself. Notice that the terms in the two equations are just the opposite sign of each other - almost begging us to find a way to cancel each out against the other.  Now, the second equation says that is equal to . This is a big deal. This means that even though and look quite different, they actually have the same value. So if I were to add to one side of some other equation, and add to the other side, this would be OK because I'd be adding equal things to both sides.  That is precisely what I want to do. We will take the top equation, and add to its left side, and to its right:   So by doing this we've created a new equation where one of the variables ( ) has been eliminated! The result is easily solved for the remaining variable:    So we have our . Now to get the other variable, we can substitute this value for into either of the original equations:   So we've solved this system: and .  Now this was a pretty special case. This approach worked because the coefficients of in the two equations just happened to be of each other. That usually won't happen. But we can force it to happen if we want to. Suppose we were up against the system:   If we were to multiply both sides of the bottom equation through by we'd make the term of that equation , perfectly set up to cancel with the top equation's : which makes the system become: and we could proceed as before, adding the left side of the bottom equation to the left side of the top, and the right side of the bottom to the right side of the top to get:   So the value of actually falls out here beautifully. Plugging it back into either of the original equations we can solve for , and when you do that you will end up with the solution to this system: and .  Now in this system multiplying the bottom equation by and eliminating was the simplest solution. But we could have done it other ways too. For example, if we had multiplied the top equation by and the bottom one by we would have gotten: which is set up to eliminate which will work out just as well. The point here is that if we need to, we can multiply through one or both of the equations in a system to set up one of the variables for elimination. Let's generalize this method before looking at another example:      System of Linear Equations  Elimination Solution    Solving a Linear System by Elimination     If necessary, rearrange the equations so that the corresponding variables line up.    If one of the variables has coefficients that are of each other in the two equations, continue with the next step. If not, multiply both sides of one equation or of both equations by something so that one of the variables will have coefficients that are each other.    Add the corresponding sides of the equations. The result should be a one variable equation. You've eliminated one of the variables. (If the result is a contradiction, the system has no solutions. If the result is an identity, the system has infinitely many solutions.)    Solve the resulting one variable equation.    Substitute the value of the solved for variable into one of the original equations, and solve for the remaining variable.         Solve by elimination     In this system the variables are already lined up above and above so we are ready to go. We can choose to eliminate either variable; in this case neither one is really a better choice than the other. If we want to eliminate we could multiply the top equation through by and the bottom through by , or the top by and the bottom by , to make the terms . Or we could eliminate by multiplying the top by and the bottom by to make the terms .  For no particular reason, we'll take the path that eliminates : and now we add the corresponding sides of the system to get:   which we now solve to conclude that:   Substituting this into either equation (for no particular reason we'll choose the top one):   So the system's solution is and . }    Strategies for Solving Linear Systems  So we now have three methods to solve linear systems. All three methods always work - no matter which method you choose to use, if the system has a solution you will find it, and if there is no solution or are infinitely many solutions each system has a way of telling you that as well. So, in the face of a given linear system, how do you choose which method to use?  Even though all three methods will work on any system, it is often the case that one of them will be a lot less work than the others. For example, the system: is set up beautifully for a graphical solution (just letting become the Y and the X in your graphing calculator.  This system is also set up nicely for substitution, since both equations are already solved for , making it easy to replace the in either equation to get the equation   Actually elimination would also work pretty nicely with this system (just multiply both sides of either equation through by ), though given how nicely this is set up for the other methods elimination probably would not be the preferred way to go.  For a different example, consider this system:   Now with this system, graphing would work, but it would require solving the top equation for to start. That's not too difficult, but it would take a bit of algebra effort, and would introduce fractions. Not too bad, but not nearly as simple as noticing that the second equation is already solved for in terms of . Given that, it would be simple to use this to substitute into the top equation to get which is not a hard equation to solve.  Elimination on the other hand would take more doing. We would first have to rearrange the bottom equation so that the variables would line up, getting: and then proceeding. Now this actually is a pretty straightforward elimination problem, but the effort of rearranging and then doing the elimination seems to me to be much greater than the effort required to do substitution right from the start.  Now, which method would be the best bet with this system?   For this graphing would require solving both equations for one of the variables, requiring a fair amount of algebra and a fair amount of fractions. Not the end of the world, but maybe not too desirable if we can avoid it.  Substitution would probably not go well. Solving either equation for one of the variables would involve some messiness. The best bet would be to solve the second equation for , which would give which would then be substituted into the top equation to get . Again not the end of the world, but not too much fun, either.  On the other hand, this system is beautifully set up for elimination. Multiplying the top through by and the bottom by would set this up for a nice, clean, elimination of the . Now in each of these examples, it really doesn't matter which method you use. Again, any method will work on any system, so you never have to worry that you'll make the wrong choice and then be unable to solve the system because of your choice. But when confronted with a new system to solve it is worth spending a moment or two to think through how each method would play out. Investing a moment or two to strategize your solution method can save you unnecessary effort.  In the exercises for this section, you will find many problems where you are asked to solve a linear system by a specific method. It is important that you know how to use all three methods so that you have all three at your disposal, and also because each of the three methods can be generalized to other uses in mathematics. (For example, substitution can be used even if the equations in a system are non-linear, but elimination does not work so well in that case; while elimination adapts readily to linear systems with more than two variables while substitution does not do so nearly as well and graphing is hopeless!) For this reason, if a specific method is called for, you must use that method.  In other problems, though, you have your choice. In those cases, choose wisely! Making a good choice of method can save you an awful lot of needless effort.    Exercises   Linear Systems and their Solutions     Determine whether or not each of the given input-output pairs is a solution to the linear system.     ,      ,      ,      ,        a,c, and d are not; b is      Determine whether or not each of the given input-output pairs is a solution to the linear system.     ,      ,      ,      ,          Ticket prices for a play cost for kids under 12 and for everyone else. Two hundred tickets were sold for a total of . Let be the number of kids' tickets and let be the number of regular tickets sold. Based on this information, the number of tickets sold must satisfy the equations and . Which of the following could be the number of each type ticket sold?    kids tickets and regular     of each type of ticket     kids tickets and regular     regular and kids tickets.       c is possible; a, b, and d are not      Ticket prices for a play cost for kids under and for everyone else. Two hundred tickets were sold for a total of . Let be the number of kids' tickets and let be the number of regular tickets sold. Based on this information, the number of tickets sold must satisfy the equations and . Which of the following could be the number of each type ticket sold?    kids tickets at regular     of each type of ticket     kids tickets and regular     regular and kids tickets.          Solving Linear Systems Graphically  Solve each of the following linear systems graphically. When necessary, express your final answers either with fractions in lowest terms or decimals rounded to two places.           and                    and                    and                   No solutions              Solving Linear Systems by Substitution  Solve each of the following linear systems by substitution. When necessary, express your final answers either with fractions in lowest terms or decimals rounded to two places.           and                    and                    and                   identity; infinitely many solutions              Solving Linear Systems by Elimination  Solve each of the following linear systems by elimination. When necessary, express your final answers either with fractions in lowest terms or decimals rounded to two places.           and                    and                   identity; infinitely many solutions                   and                    and               Strategies for Solving Linear Systems  Decide which solution method you feel would be the best approach to solving each of the following linear systems. You do not need to actually solve them.          elimination is probably the best                  any of the three methods would be fine; graphing and substitution are probably the best                  elimination would probably be the best choice, but substitution would also work well                  substitution since the second equation is already solved for one of the variables                  substitution since the first equation is already solved for one of the variables                  elimination would be a very good choice, but either substitution or graphing would also work well.                  any of the three methods would be fine, but graphing or substitution would probably be best       Grab Bag  Solve each of the following problems. You may use your choice of methods. When necessary, express your final answers either with fractions in lowest terms or decimals rounded to two places.     Solve     Double the first equation and subtract the second to get . Thus and .      Solve       Solve     Substitute into the first equation to get . Thus and .      Solve       Solve     Setting the expressions for equal gives . Thus and .      Solve       An office manager needs to buy software licenses. The vendor only sells licenses in packs. A Professional Pack includes spreadsheet and word processing licenses. An Analyst Pack includes spreadsheet and word processing licenses.   Let be the number of Professional Packs he buys, and let be the number of Analyst Packs he buys. Write an algebraic expression which gives the number of spreadsheet licenses he would receive.    Using the same variables as in write an algebraic expression which gives the number of word processing licenses he would receive.    Suppose he needs spreadsheet licenses and word processing licenses. Use your answers to and together with this information to write two equations.    Solve the linear system you got from . How many of each type of license pack should the office manager order?       a. spreadsheet licenses.  b. word processing licenses.  c. and .  d. Double the first equation and subtract the second to obtain . Then and . Order 16 Professional Packs and 10 Analyst Packs.      Tim has just gone on the SuperCarboStarver Diet. He must plan his meals to precisely contain the exact amounts of fat and protein that the diet calls for. He has two types of food to eat for lunch. Each serving of B-B-Q pork rinds contains grams of fat and gram of protein. Each Teriyaki Turkey Jurkey Stick contains grams of fat at grams of protein.   Let be the number of servings of pork rinds he will eat, and let be the number of turkey jurkey sticks. Write an algebraic expression which gives the number of grams of fat he will get from his meal.    Using the same variables as in write an algebraic expression for the number of grams of protein he will get.    Suppose that according to his diet he should eat grams of fat and grams of protein for dinner. Use your answers to and together with this information two write as system of two equations.    Solve the linear system you got from . What should Tim have for dinner?         Katrina set out to solve the linear system: using substitution. She solved the first equation for to get: and then substituted to get: and so, she concluded, since this is an identity, that the linear system has infinitely many solutions. However, the correct answer is that this system has only one solution, and . Where did she go wrong?    Katrina substituted into the same equation she used to find , so every point on that line passes her check. Substituting into the second equation gives , so and .       "
 },
 {
   "id": "SystemsofLinearEquationsExample1",
@@ -17161,7 +17161,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.5.6.6.1",
   "title": "",
-  "body": "  Solve    "
+  "body": "  Solve     Double the first equation and subtract the second to get . Thus and .   "
 },
 {
   "id": "SystemsofLinearEquations-8-7-3-2",
@@ -17170,7 +17170,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.5.6.6.2",
   "title": "",
-  "body": "  Solve      and    "
+  "body": "  Solve    "
 },
 {
   "id": "SystemsofLinearEquations-8-7-3-3",
@@ -17179,7 +17179,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.5.6.6.3",
   "title": "",
-  "body": "  Solve    "
+  "body": "  Solve     Substitute into the first equation to get . Thus and .   "
 },
 {
   "id": "SystemsofLinearEquations-8-7-3-4",
@@ -17188,7 +17188,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.5.6.6.4",
   "title": "",
-  "body": "  Solve      and    "
+  "body": "  Solve    "
 },
 {
   "id": "SystemsofLinearEquations-8-7-3-5",
@@ -17197,7 +17197,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.5.6.6.5",
   "title": "",
-  "body": "  Solve    "
+  "body": "  Solve     Setting the expressions for equal gives . Thus and .   "
 },
 {
   "id": "SystemsofLinearEquations-8-7-3-6",
@@ -17206,7 +17206,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.5.6.6.6",
   "title": "",
-  "body": "  Solve      and    "
+  "body": "  Solve    "
 },
 {
   "id": "SystemsofLinearEquations-8-7-3-7",
@@ -17215,7 +17215,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.5.6.6.7",
   "title": "",
-  "body": "  An office manager needs to buy software licenses. The vendor only sells licenses in packs. A Professional Pack includes spreadsheet and word processing licenses. An Analyst Pack includes spreadsheet and word processing licenses.   Let be the number of Professional Packs he buys, and let be the number of Analyst Packs he buys. Write an algebraic expression which gives the number of spreadsheet licenses he would receive.    Using the same variables as in write an algebraic expression which gives the number of word processing licenses he would receive.    Suppose he needs spreadsheet licenses and word processing licenses. Use your answers to and together with this information to write two equations.    Solve the linear system you got from . How many of each type of license pack should the office manager order?      "
+  "body": "  An office manager needs to buy software licenses. The vendor only sells licenses in packs. A Professional Pack includes spreadsheet and word processing licenses. An Analyst Pack includes spreadsheet and word processing licenses.   Let be the number of Professional Packs he buys, and let be the number of Analyst Packs he buys. Write an algebraic expression which gives the number of spreadsheet licenses he would receive.    Using the same variables as in write an algebraic expression which gives the number of word processing licenses he would receive.    Suppose he needs spreadsheet licenses and word processing licenses. Use your answers to and together with this information to write two equations.    Solve the linear system you got from . How many of each type of license pack should the office manager order?       a. spreadsheet licenses.  b. word processing licenses.  c. and .  d. Double the first equation and subtract the second to obtain . Then and . Order 16 Professional Packs and 10 Analyst Packs.   "
 },
 {
   "id": "SystemsofLinearEquations-8-7-3-8",
@@ -17224,7 +17224,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.5.6.6.8",
   "title": "",
-  "body": "  Tim has just gone on the SuperCarboStarver Diet. He must plan his meals to precisely contain the exact amounts of fat and protein that the diet calls for. He has two types of food to eat for lunch. Each serving of B-B-Q pork rinds contains grams of fat and gram of protein. Each Teriyaki Turkey Jurkey Stick contains grams of fat at grams of protein.   Let be the number of servings of pork rinds he will eat, and let be the number of turkey jurkey sticks. Write an algebraic expression which gives the number of grams of fat he will get from his meal.    Using the same variables as in write an algebraic expression for the number of grams of protein he will get.    Suppose that according to his diet he should eat grams of fat and grams of protein for dinner. Use your answers to and together with this information two write as system of two equations.    Solve the linear system you got from . What should Tim have for dinner?       a. b. c. d. a green salad and a diet sprite. But according to this linear system he should have 5 turkey jurkey sticks and two servings of pork rinks.   "
+  "body": "  Tim has just gone on the SuperCarboStarver Diet. He must plan his meals to precisely contain the exact amounts of fat and protein that the diet calls for. He has two types of food to eat for lunch. Each serving of B-B-Q pork rinds contains grams of fat and gram of protein. Each Teriyaki Turkey Jurkey Stick contains grams of fat at grams of protein.   Let be the number of servings of pork rinds he will eat, and let be the number of turkey jurkey sticks. Write an algebraic expression which gives the number of grams of fat he will get from his meal.    Using the same variables as in write an algebraic expression for the number of grams of protein he will get.    Suppose that according to his diet he should eat grams of fat and grams of protein for dinner. Use your answers to and together with this information two write as system of two equations.    Solve the linear system you got from . What should Tim have for dinner?      "
 },
 {
   "id": "SystemsofLinearEquations-8-7-3-9",
@@ -17233,7 +17233,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.5.6.6.9",
   "title": "",
-  "body": "  Katrina set out to solve the linear system: using substitution. She solved the first equation for to get: and then substituted to get: and so, she concluded, since this is an identity, that the linear system has infinitely many solutions. However, the correct answer is that this system has only one solution, and . Where did she go wrong?   "
+  "body": "  Katrina set out to solve the linear system: using substitution. She solved the first equation for to get: and then substituted to get: and so, she concluded, since this is an identity, that the linear system has infinitely many solutions. However, the correct answer is that this system has only one solution, and . Where did she go wrong?    Katrina substituted into the same equation she used to find , so every point on that line passes her check. Substituting into the second equation gives , so and .   "
 },
 {
   "id": "LinearFunctionsReviewQuestions",
@@ -17242,7 +17242,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "5.6",
   "title": "Linear Functions Review Questions",
-  "body": " Linear Functions Review Questions   Slope     is a linear function with and . Find its slope.            is a linear function with and . Find its slope.            is a linear function with and . Find its slope.           Suppose is linear. Use the table below to find its slope.            Given the table below, find the slope of the linear function.            Find the slope of the linear function whose graph passes through the points and .           Find the slope of the linear function whose graph passes through the points and .           Intercepts    Determine the vertical and horizontal intercepts for each of the linear functions.                                         a. Vertical: ; horizontal: . b. Vertical: ; horizontal: . c. Vertical: ; horizontal: . d. Both intercepts: . e. Vertical: ; horizontal: . f. Vertical: ; horizontal: . g. Vertical: ; horizontal: .      If the function is linear, state the slope and vertical intercept.                          a. Slope: , Vertical: b. Slope: , Vertical: c. Slope: , Vertical: d. Not linear      The number of bags of fertilizer needed to fertilize a lawn of size acres is given by the function . Write a sentence interpreting the vertical intercept and slope.    Slope: The number of bags of fertilizer needed increases by bags per acre. Vertical: No bags of fertilizer are needed for zero acres.      The monthly water bill for a resident of the town of Williamson is given by the function . Write a sentence interpreting the vertical intercept and slope.    Slope: The residents of the town of Williamson are charged an additional per additional gallon of water used each month. Vertical: The residents of the town of Williamson are charged a monthly fee of for water.      The cost for a cab ride is a function of the distance traveled. It costs to travel miles and to travel miles. Find the slope and vertical intercept and interpret both given the context of this function.    Slope: The cost for a cab ride increase by for each additional mile. Vertical: It costs to have the cab pick you up.      For the question above , find the horizontal intercept. Does that have a realistic meaning here?     ; no      Formula    Find the equation of a linear function whose slope is with a vertical intercept of .           Find the formula of a linear function whose slope is and its graph passes through the point .           Suppose is linear, and its graph passes through the points and . Find a formula for this function.           Find a formula for the linear function whose slope is and passes through the point .           Find a formula for the linear function whose graph passes through the points and .           Given that is linear and, and , find a formula for this function.           The price of a first class stamp in 1971 was . By 2018 it rose to . Assuming the price of a stamp is a linear function of years since 1971, write an equation that models this relationship.           The cost to refinish a hardwood floor is a linear function of the size of the room, in square feet. It costs to refinish a room sq. feet. And for a room sq. feet. Find a formula for this linear function.           Graphs  Solve the following equations graphically and algebraically.                                                              System of Linear Equations  Solve the system of equations using an algebraic method.          and             and             and            No Solution            and             and             and     Solve the system of equations using graphically.          and             and      "
+  "body": " Linear Functions Review Questions   Slope     is a linear function with and . Find its slope.            is a linear function with and . Find its slope.            is a linear function with and . Find its slope.           Suppose is linear. Use the table below to find its slope.            Given the table below, find the slope of the linear function.            Find the slope of the linear function whose graph passes through the points and .           Find the slope of the linear function whose graph passes through the points and .           Intercepts    Determine the vertical and horizontal intercepts for each of the linear functions.                                         a. Vertical: ; horizontal: . b. Vertical: ; horizontal: . c. Vertical: ; horizontal: . d. Both intercepts: . e. Vertical: ; horizontal: . f. Vertical: ; horizontal: . g. Vertical: ; horizontal: .      If the function is linear, state the slope and vertical intercept.                          a. Slope: , Vertical: b. Slope: , Vertical: c. Slope: , Vertical: d. Not linear      The number of bags of fertilizer needed to fertilize a lawn of size acres is given by the function . Write a sentence interpreting the vertical intercept and slope.    Slope: The number of bags of fertilizer needed increases by bags per acre. Vertical: No bags of fertilizer are needed for zero acres.      The monthly water bill for a resident of the town of Williamson is given by the function . Write a sentence interpreting the vertical intercept and slope.    Slope: The residents of the town of Williamson are charged an additional per additional gallon of water used each month. Vertical: The residents of the town of Williamson are charged a monthly fee of for water.      The cost for a cab ride is a function of the distance traveled. It costs to travel miles and to travel miles. Find the slope and vertical intercept and interpret both given the context of this function.    Slope: The cost for a cab ride increase by for each additional mile. Vertical: It costs to have the cab pick you up.      For the cab fare in , find the horizontal intercept. Does that have a realistic meaning here?     ; no      Formula    Find the equation of a linear function whose slope is with a vertical intercept of .           Find the formula of a linear function whose slope is and its graph passes through the point .           Suppose is linear, and its graph passes through the points and . Find a formula for this function.           Find a formula for the linear function whose slope is and passes through the point .           Find a formula for the linear function whose graph passes through the points and .           Given that is linear and, and , find a formula for this function.           The price of a first class stamp in 1971 was . By 2018 it rose to . Assuming the price of a stamp is a linear function of years since 1971, write an equation that models this relationship.           The cost to refinish a hardwood floor is a linear function of the size of the room, in square feet. It costs to refinish a room sq. feet. And for a room sq. feet. Find a formula for this linear function.           Graphs  Solve the following equations graphically and algebraically.                                                              System of Linear Equations    Solving by algebra   Solve the system of equations using an algebraic method.           and             and             and            No Solution            and             and             and       Solving by graphing   Solve each system of equations graphically.           and             and        "
 },
 {
   "id": "LinearFunctionsReviewQuestions-2-2-1",
@@ -17359,7 +17359,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "5.6.2.6",
   "title": "",
-  "body": "  For the question above , find the horizontal intercept. Does that have a realistic meaning here?     ; no   "
+  "body": "  For the cab fare in , find the horizontal intercept. Does that have a realistic meaning here?     ; no   "
 },
 {
   "id": "LinearFunctionsReviewQuestions-4-2-1",
@@ -17479,83 +17479,83 @@ var ptx_lunr_docs = [
   "body": "           "
 },
 {
-  "id": "LinearFunctionsReviewQuestions-6-3-1",
+  "id": "LinearFunctionsReviewQuestions-6-2-1-3",
   "level": "2",
-  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-3-1",
+  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-2-1-3",
   "type": "Exercise",
   "number": "5.6.5.1",
   "title": "",
   "body": "        and    "
 },
 {
-  "id": "LinearFunctionsReviewQuestions-6-3-2",
+  "id": "LinearFunctionsReviewQuestions-6-2-1-4",
   "level": "2",
-  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-3-2",
+  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-2-1-4",
   "type": "Exercise",
   "number": "5.6.5.2",
   "title": "",
   "body": "        and    "
 },
 {
-  "id": "LinearFunctionsReviewQuestions-6-3-3",
+  "id": "LinearFunctionsReviewQuestions-6-2-1-5",
   "level": "2",
-  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-3-3",
+  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-2-1-5",
   "type": "Exercise",
   "number": "5.6.5.3",
   "title": "",
   "body": "        and    "
 },
 {
-  "id": "LinearFunctionsReviewQuestions-6-3-4",
+  "id": "LinearFunctionsReviewQuestions-6-2-1-6",
   "level": "2",
-  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-3-4",
+  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-2-1-6",
   "type": "Exercise",
   "number": "5.6.5.4",
   "title": "",
   "body": "       No Solution   "
 },
 {
-  "id": "LinearFunctionsReviewQuestions-6-3-5",
+  "id": "LinearFunctionsReviewQuestions-6-2-1-7",
   "level": "2",
-  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-3-5",
+  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-2-1-7",
   "type": "Exercise",
   "number": "5.6.5.5",
   "title": "",
   "body": "        and    "
 },
 {
-  "id": "LinearFunctionsReviewQuestions-6-3-6",
+  "id": "LinearFunctionsReviewQuestions-6-2-1-8",
   "level": "2",
-  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-3-6",
+  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-2-1-8",
   "type": "Exercise",
   "number": "5.6.5.6",
   "title": "",
   "body": "        and    "
 },
 {
-  "id": "LinearFunctionsReviewQuestions-6-3-7",
+  "id": "LinearFunctionsReviewQuestions-6-2-1-9",
   "level": "2",
-  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-3-7",
+  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-2-1-9",
   "type": "Exercise",
   "number": "5.6.5.7",
   "title": "",
   "body": "        and    "
 },
 {
-  "id": "LinearFunctionsReviewQuestions-6-5-1",
+  "id": "LinearFunctionsReviewQuestions-6-2-2-3",
   "level": "2",
-  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-5-1",
+  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-2-2-3",
   "type": "Exercise",
-  "number": "5.6.5.1",
+  "number": "5.6.5.8",
   "title": "",
   "body": "        and    "
 },
 {
-  "id": "LinearFunctionsReviewQuestions-6-5-2",
+  "id": "LinearFunctionsReviewQuestions-6-2-2-4",
   "level": "2",
-  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-5-2",
+  "url": "LinearFunctionsReviewQuestions.html#LinearFunctionsReviewQuestions-6-2-2-4",
   "type": "Exercise",
-  "number": "5.6.5.2",
+  "number": "5.6.5.9",
   "title": "",
   "body": "        and    "
 },

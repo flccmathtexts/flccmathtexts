@@ -3,40 +3,44 @@
   <title>Foundations of Functions Review Questions</title>
   <subsection>
     <title>Function Terminology</title>
-    <p>
-      Each of the following relationships can be represented by a function.
-      For each relationship
-      <ol marker="a">
-        <li>
-          <p>
-            state the input variable and quantity,
-          </p>
-        </li>
-        <li>
-          <p>
-            state the output variable and quantity,
-          </p>
-        </li>
-        <li>
-          <p>
-            describe the relationship as a function using the phrasing
-            <q>
-              <fillin/> is a function of <fillin/>
-            </q>
-            using both the variables and the quantities they represent, and
-          </p>
-        </li>
-        <li>
-          <p>
-            write an equation which relates the variables and the function.
-          </p>
-        </li>
-      </ol>
-    </p>
-    <p>
-      You may find it helpful to draw a function diagram.
-    </p>
     <exercises>
+    <exercisegroup>
+      <title>Writing functions from descriptions</title>
+      <introduction>
+        <p>
+          Each of the following relationships can be represented by a function.
+          For each relationship
+          <ol marker="a">
+            <li>
+              <p>
+                state the input variable and quantity,
+              </p>
+            </li>
+            <li>
+              <p>
+                state the output variable and quantity,
+              </p>
+            </li>
+            <li>
+              <p>
+                describe the relationship as a function using the phrasing
+                <q>
+                  <fillin/> is a function of <fillin/>
+                </q>
+                using both the variables and the quantities they represent, and
+              </p>
+            </li>
+            <li>
+              <p>
+                write an equation which relates the variables and the function.
+              </p>
+            </li>
+          </ol>
+        </p>
+        <p>
+          You may find it helpful to draw a function diagram.
+        </p>
+      </introduction>
       <exercise>
         <statement>
           <p>
@@ -255,33 +259,36 @@
           </p>
         </solution>
       </exercise>
-    </exercises>
-    <p>
-      In each of the following problems,
-      two variables and the quantities they represent are given,
-      and an equation relating these variables with a function is also given.
-      <ol marker="a">
-        <li>
-          <p>
-            State the input variable and quantity,
-          </p>
-        </li>
-        <li>
-          <p>
-            State the output variable and quantity, and
-          </p>
-        </li>
-        <li>
-          <p>
-            describe the relationship using both the variables and the quantities they represent using the phrasing
-            <q>
-              <fillin/> a function of <fillin/>
-            </q>.
-          </p>
-        </li>
-      </ol>
-    </p>
-    <exercises>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Identifying inputs and outputs</title>
+      <introduction>
+        <p>
+          In each of the following problems,
+          two variables and the quantities they represent are given,
+          and an equation relating these variables with a function is also given.
+          <ol marker="a">
+            <li>
+              <p>
+                State the input variable and quantity,
+              </p>
+            </li>
+            <li>
+              <p>
+                State the output variable and quantity, and
+              </p>
+            </li>
+            <li>
+              <p>
+                describe the relationship using both the variables and the quantities they represent using the phrasing
+                <q>
+                  <fillin/> a function of <fillin/>
+                </q>.
+              </p>
+            </li>
+          </ol>
+        </p>
+      </introduction>
       <exercise>
         <statement>
           <p>
@@ -405,6 +412,7 @@
           </p>
         </solution>
       </exercise>
+    </exercisegroup>
     </exercises>
   </subsection>
   <subsection>
@@ -1289,11 +1297,15 @@
   </subsection>
   <subsection>
     <title>Function Models</title>
-    <p>
-      For the following,
-      evaluate and state your answers in ordinary English.
-    </p>
     <exercises>
+    <exercisegroup>
+      <title>Evaluating models</title>
+      <introduction>
+        <p>
+          For the following,
+          evaluate and state your answers in ordinary English.
+        </p>
+      </introduction>
       <exercise>
         <statement>
           <p>
@@ -1339,11 +1351,14 @@
         </p>
         </solution>
       </exercise>
-    </exercises>
-    <p>
-      Give an interpretation in ordinary English for the following information given in function notation:
-    </p>
-    <exercises>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Reading function notation</title>
+      <introduction>
+        <p>
+          Give an interpretation in ordinary English for the following information given in function notation:
+        </p>
+      </introduction>
       <exercise>
         <statement>
           <p>
@@ -1385,11 +1400,14 @@
         </p>
         </solution>
       </exercise>
-    </exercises>
-    <p>
-      Express the following information using function notation.
-    </p>
-    <exercises>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Writing function notation</title>
+      <introduction>
+        <p>
+          Express the following information using function notation.
+        </p>
+      </introduction>
       <exercise>
         <statement>
           <p>
@@ -1430,11 +1448,14 @@
           </p>
         </solution>
       </exercise>
-    </exercises>
-    <p>
-      For the following scenarios give the relevant domain and relevant range:
-    </p>
-    <exercises>
+    </exercisegroup>
+    <exercisegroup>
+      <title>Domain and range</title>
+      <introduction>
+        <p>
+          For the following scenarios give the relevant domain and relevant range:
+        </p>
+      </introduction>
       <exercise>
         <statement>
           <p>
@@ -1474,6 +1495,7 @@
           <p>A reasonable domain is the whole numbers <m>c=0,1,\ldots,50</m>. Its corresponding range is <m>\{5c-20:c=0,1,\ldots,50\}</m>, from <m>-20</m> to <m>230</m> dollars in steps of <m>5</m> dollars.</p>
         </solution>
       </exercise>
+    </exercisegroup>
     </exercises>
   </subsection>
   <subsection>

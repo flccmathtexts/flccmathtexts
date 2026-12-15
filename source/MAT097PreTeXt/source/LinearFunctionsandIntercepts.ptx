@@ -1392,6 +1392,9 @@
             and (c) horizontal intercept for the linear function <m>f(x) = 80 - 10x</m>.
           </p>
         </statement>
+        <solution>
+          <p>a. The slope is <m>-10</m>. b. The vertical intercept is <m>(0,80)</m>. c. Solving <m>80-10x=0</m> gives the horizontal intercept <m>(8,0)</m>.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1403,13 +1406,6 @@
             Find and interpret the horizontal intercept of this function.
           </p>
         </statement>
-        <solution>
-          <p>
-            <m>14.29</m>; This would be the number of visits after which his card balance would reach <m>\$0</m>.
-            Since he cannot make a fractional visit,
-            we would interpret this to mean that his card will allow him 14 visits before it is exhausted.
-          </p>
-        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1419,6 +1415,9 @@
             If not, explain how you know it is not.
           </p>
         </statement>
+        <solution>
+          <p>Yes. Distributing gives <m>f(x)=6x^2-6x^2+15x=15x</m>. The slope is <m>15</m> and the vertical intercept is <m>(0,0)</m>.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1432,13 +1431,6 @@
             Find and interpret the vertical intercept of this function.
           </p>
         </statement>
-        <solution>
-          <p>
-            <m>0</m>; The rocks speed when it was dropped was <m>0</m> feet per second.
-            In other words,
-            the rock was at rest when it began to fall <mdash /> it was dropped rather than thrown downward.
-          </p>
-        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1467,6 +1459,11 @@
             </ol>
           </p>
         </statement>
+        <solution>
+          <p>a. The slope is <m>5.75</m>. Each additional dozen costs <m>\$5.75</m>.</p>
+          <p>b. The vertical intercept <m>(0,3.25)</m> represents a fixed charge of <m>\$3.25</m> per order.</p>
+          <p>c. Solving <m>3.25+5.75x=0</m> gives <m>(-13/23,0)</m>. A negative number of dozens has no practical meaning here.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1475,13 +1472,6 @@
             and (c) horizontal intercept for the linear function <m>p(t) = 35 - 4t</m>.
           </p>
         </statement>
-        <solution>
-          <p>
-            a. <m>-4</m> b.
-            <m>35</m> c.
-            <m>\frac{35}{4}</m>
-          </p>
-        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1491,6 +1481,9 @@
             If it isn't, explain how you know that it is not.
           </p>
         </statement>
+        <solution>
+          <p>Yes. Simplifying gives <m>g(x)=18-6+3x=3x+12</m>. The slope is <m>3</m> and the vertical intercept is <m>(0,12)</m>.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1518,21 +1511,6 @@
             </ol>
           </p>
         </statement>
-        <solution>
-          <p>
-            a. <m>176</m>; The ideal heart rate for a newborn (age 0) would be 176.
-            This age probably falls outside of the relevant domain of the function since I almost never see newborns using the cardio equipment at the gym,
-            but it can be interpreted as the starting point from which ideal cardio rates decline with age.
-          </p>
-          <p>
-            b. <m>220</m>; This is the age at which the ideal heart rate reaches zero using this function.
-            While it is true that most 220 year old people have a heart rate of zero,
-            this probably falls outside of the relevant domain as well.
-          </p>
-          <p>
-            c. The horizontal intercept.
-          </p>
-        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1562,6 +1540,11 @@
             </ol>
           </p>
         </statement>
+        <solution>
+          <p>a. The slope is <m>-250</m>. Each referral who takes the cruise reduces your fare by <m>\$250</m>.</p>
+          <p>b. The vertical intercept <m>(0,2500)</m> gives the fare of <m>\$2{,}500</m> with no referrals.</p>
+          <p>c. The horizontal intercept <m>(10,0)</m> means that your cruise is free if ten people you refer take the cruise.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1574,24 +1557,6 @@
             If it is not linear, explain how you know it is not.
           </p>
         </statement>
-        <solution>
-          <p>
-            Slope: <m>3.2</m>; Her profits increase by
-            <m>\$3.20</m> for each face painting that she does.
-          </p>
-          <p>
-            Vertical Intercept: <m>-80</m>; Her profits would be <m>\$-80</m>,
-            or in other words she would have a loss of
-            <m>\$80</m> if she did no face painting.
-            This probably represents how much it costs her for the booth rental, travel,
-            supplies, etc.
-          </p>
-          <p>
-            c. Horizontal Intercept:
-            <m>25</m>; When she does 25 face paintings her profit is <m>\$0</m>.
-            In plainer terms this means that she needs to do 25 face paintings to break even.
-          </p>
-        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1622,6 +1587,9 @@
             and where is the mistake in the reasoning of the person who is wrong?
           </p>
         </statement>
+        <solution>
+          <p>Nancy is right. The bill in dollars for <m>x</m> kilowatt-hours is <m>B(x)=10+0.10x</m>. Each additional kilowatt-hour adds <m>\$0.10</m> to the bill. Sid calculates the average cost per kilowatt-hour, <m>B(x)/x=10/x+0.10</m>, which falls as the fixed charge is spread over more kilowatt-hours.</p>
+        </solution>
       </exercise>
       <exercise>
         <statement>
@@ -1630,12 +1598,6 @@
             What is the <m>y</m>-intercept of this function?
           </p>
         </statement>
-        <solution>
-          <p>
-            Since the input variable is <m>y</m>,
-            the <m>y</m>-intercept in this context is the horizontal intercept of the function which is <m>4</m> or <m>(4,0)</m>
-          </p>
-        </solution>
       </exercise>
     </exercises></subsubsection>
   </subsection>

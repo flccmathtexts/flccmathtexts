@@ -937,40 +937,44 @@
     <title>Exercises</title>
     <subsubsection>
       <title>Function Terminology</title>
-      <p>
-        Each of the following relationships can be represented by a function.
-        For each relationship
-        <ol marker="a">
-          <li>
-            <p>
-              state the input variable and quantity,
-            </p>
-          </li>
-          <li>
-            <p>
-              state the output variable and quantity,
-            </p>
-          </li>
-          <li>
-            <p>
-              describe the relationship as a function using the phrasing
-              <q>
-                <em>
-              the output is a function of the input
-              </em>
-              </q>
-              using both the variables and the quantities they represent, and
-            </p>
-          </li>
-          <li>
-            <p>
-              write an equation which relates the variables and the function.
-              You may find it helpful to draw a function diagram.
-            </p>
-          </li>
-        </ol>
-      </p>
       <exercises>
+      <exercisegroup>
+        <title>Writing functions from descriptions</title>
+        <introduction>
+          <p>
+            Each of the following relationships can be represented by a function.
+            For each relationship
+            <ol marker="a">
+              <li>
+                <p>
+                  state the input variable and quantity,
+                </p>
+              </li>
+              <li>
+                <p>
+                  state the output variable and quantity,
+                </p>
+              </li>
+              <li>
+                <p>
+                  describe the relationship as a function using the phrasing
+                  <q>
+                    <em>
+                  the output is a function of the input
+                  </em>
+                  </q>
+                  using both the variables and the quantities they represent, and
+                </p>
+              </li>
+              <li>
+                <p>
+                  write an equation which relates the variables and the function.
+                  You may find it helpful to draw a function diagram.
+                </p>
+              </li>
+            </ol>
+          </p>
+        </introduction>
         <exercise>
           <statement>
             <p>
@@ -1181,36 +1185,39 @@
           </p>
           </statement>
         </exercise>
-      </exercises>
-      <p>
-        In each of the following problems,
-        two variables and the quantities they represent are given,
-        and an equation relating these variables with a function is also given.
-        <ol marker="a">
-          <li>
-            <p>
-              state the input variable and quantity,
-            </p>
-          </li>
-          <li>
-            <p>
-              state the output variable and quantity,
-            </p>
-          </li>
-          <li>
-            <p>
-              describe the relationship as a function using the phrasing
-              <q>
-                <em>
-              the output is a function of the input
-              </em>
-              </q>
-              using both the variables and the quantities they represent, and
-            </p>
-          </li>
-        </ol>
-      </p>
-      <exercises>
+      </exercisegroup>
+      <exercisegroup>
+        <title>Identifying inputs and outputs</title>
+        <introduction>
+          <p>
+            In each of the following problems,
+            two variables and the quantities they represent are given,
+            and an equation relating these variables with a function is also given.
+            <ol marker="a">
+              <li>
+                <p>
+                  state the input variable and quantity,
+                </p>
+              </li>
+              <li>
+                <p>
+                  state the output variable and quantity,
+                </p>
+              </li>
+              <li>
+                <p>
+                  describe the relationship as a function using the phrasing
+                  <q>
+                    <em>
+                  the output is a function of the input
+                  </em>
+                  </q>
+                  using both the variables and the quantities they represent, and
+                </p>
+              </li>
+            </ol>
+          </p>
+        </introduction>
         <exercise>
           <statement>
             <p>
@@ -1401,6 +1408,7 @@
           </p>
           </statement>
         </exercise>
+      </exercisegroup>
       </exercises>
     </subsubsection>
     <subsubsection>
@@ -1616,68 +1624,72 @@
     </subsubsection>
     <subsubsection>
       <title>Function Defined by Tables</title>
-      <p>
-        Answer the following questions based on the table below,
-        which gives the price of each lunch special as a function of the entree ordered.
-        Assume the function's name is <m>p</m>.
-      </p>
-      <tabular>
-        <col width="45.0%"/>
-        <col width="45.0%"/>
-        <row>
-          <cell>
-            <p>Lunch Special</p>
-          </cell>
-          <cell>
-            <p>Price (includes soup, eggroll, or can of soda)</p>
-          </cell>
-        </row>
-        <row bottom="minor">
-          <cell/>
-          <cell/>
-        </row>
-        <row>
-          <cell>
-            <p>Beef with broccoli</p>
-          </cell>
-          <cell>
-            <p>
-              <m>\$7.95</m>
-            </p>
-          </cell>
-        </row>
-        <row>
-          <cell>
-            <p>Kung pao chicken</p>
-          </cell>
-          <cell>
-            <p>
-              <m>\$6.95</m>
-            </p>
-          </cell>
-        </row>
-        <row>
-          <cell>
-            <p>Shrimp with lobster sauce</p>
-          </cell>
-          <cell>
-            <p>
-              <m>\$8.95</m>
-            </p>
-          </cell>
-        </row>
-        <row>
-          <cell>
-            <p>Szechuan tofu</p>
-          </cell>
-          <cell>
-            <p>
-              <m>\$7.50</m>
-            </p>
-          </cell>
-        </row>
-      </tabular>
       <exercises>
+      <exercisegroup>
+        <title>Lunch prices</title>
+        <introduction>
+          <p>
+            Answer the following questions based on the table below,
+            which gives the price of each lunch special as a function of the entree ordered.
+            Assume the function's name is <m>p</m>.
+          </p>
+          <tabular>
+            <col width="45.0%"/>
+            <col width="45.0%"/>
+            <row>
+              <cell>
+                <p>Lunch Special</p>
+              </cell>
+              <cell>
+                <p>Price (includes soup, eggroll, or can of soda)</p>
+              </cell>
+            </row>
+            <row bottom="minor">
+              <cell/>
+              <cell/>
+            </row>
+            <row>
+              <cell>
+                <p>Beef with broccoli</p>
+              </cell>
+              <cell>
+                <p>
+                  <m>\$7.95</m>
+                </p>
+              </cell>
+            </row>
+            <row>
+              <cell>
+                <p>Kung pao chicken</p>
+              </cell>
+              <cell>
+                <p>
+                  <m>\$6.95</m>
+                </p>
+              </cell>
+            </row>
+            <row>
+              <cell>
+                <p>Shrimp with lobster sauce</p>
+              </cell>
+              <cell>
+                <p>
+                  <m>\$8.95</m>
+                </p>
+              </cell>
+            </row>
+            <row>
+              <cell>
+                <p>Szechuan tofu</p>
+              </cell>
+              <cell>
+                <p>
+                  <m>\$7.50</m>
+                </p>
+              </cell>
+            </row>
+          </tabular>
+        </introduction>
         <exercise>
           <statement>
             <p>
@@ -1689,7 +1701,7 @@
           <solution>
             <p>
               <m>p(\text{ Szechuan tofu } )=7.50</m>;
-            the price of the Szechuan tofulunch special is <m>\$7.50</m>
+            the price of the Szechuan tofu lunch special is <m>\$7.50</m>
             </p>
           </solution>
         </exercise>
@@ -1702,57 +1714,60 @@
           </p>
           </statement>
         </exercise>
-      </exercises>
-      <p>
-        Answer the following questions based on the table below,
-        which gives the weight in pounds at which a <m>35</m> year old man is considered
-        <q>obese</q>
-        according to USDA diet guidelines as a function of his height in inches.
-        Assume the function's name is <m>f</m>.
-      </p>
-      <tabular>
-        <row>
-          <cell>Height (inches)</cell>
-          <cell>Weight (pounds)</cell>
-        </row>
-        <row bottom="minor">
-          <cell/>
-          <cell/>
-        </row>
-        <row>
-          <cell>
-            <m>66</m>
-          </cell>
-          <cell>
-            <m>186</m>
-          </cell>
-        </row>
-        <row>
-          <cell>
-            <m>68</m>
-          </cell>
-          <cell>
-            <m>197</m>
-          </cell>
-        </row>
-        <row>
-          <cell>
-            <m>70</m>
-          </cell>
-          <cell>
-            <m>209</m>
-          </cell>
-        </row>
-        <row>
-          <cell>
-            <m>72</m>
-          </cell>
-          <cell>
-            <m>221</m>
-          </cell>
-        </row>
-      </tabular>
-      <exercises>
+      </exercisegroup>
+      <exercisegroup>
+        <title>Height and weight</title>
+        <introduction>
+          <p>
+            Answer the following questions based on the table below,
+            which gives the weight in pounds at which a <m>35</m> year old man is considered
+            <q>obese</q>
+            according to USDA diet guidelines as a function of his height in inches.
+            Assume the function's name is <m>f</m>.
+          </p>
+          <tabular>
+            <row>
+              <cell>Height (inches)</cell>
+              <cell>Weight (pounds)</cell>
+            </row>
+            <row bottom="minor">
+              <cell/>
+              <cell/>
+            </row>
+            <row>
+              <cell>
+                <m>66</m>
+              </cell>
+              <cell>
+                <m>186</m>
+              </cell>
+            </row>
+            <row>
+              <cell>
+                <m>68</m>
+              </cell>
+              <cell>
+                <m>197</m>
+              </cell>
+            </row>
+            <row>
+              <cell>
+                <m>70</m>
+              </cell>
+              <cell>
+                <m>209</m>
+              </cell>
+            </row>
+            <row>
+              <cell>
+                <m>72</m>
+              </cell>
+              <cell>
+                <m>221</m>
+              </cell>
+            </row>
+          </tabular>
+        </introduction>
         <exercise>
           <statement>
             <p>
@@ -1777,6 +1792,7 @@
           </p>
           </statement>
         </exercise>
+      </exercisegroup>
       </exercises>
     </subsubsection>
     <subsubsection>
@@ -1899,15 +1915,10 @@
           </statement>
           <solution>
             <p>
-            Domain is all real numbers greater than or equal to 3, or <m>\{x \vert x \ge 3 \}</m>
+            The domain is <m>\{t \mid t \ge 3\}</m>, or <m>[3,\infty)</m>.
             </p>
           </solution>
         </exercise>
-      </exercises>
-      <p>,
-        or <m>[3,\infty)</m>]
-      </p>
-      <exercises>
         <exercise>
           <statement>
             <p>

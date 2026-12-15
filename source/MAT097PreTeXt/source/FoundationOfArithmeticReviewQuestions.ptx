@@ -1,7 +1,6 @@
 <section xml:id="FoundationOfArithmeticReviewQuestions">
   <title>Foundation of Arithmetic Review Questions</title>
   <exercises>
-    <title>Order of Operations</title>
     <exercisegroup cols="2">
       <title>Order of Operations</title>
       <introduction>
@@ -408,9 +407,6 @@
         </solution>
       </exercise>
     </exercisegroup>
-  </exercises>
-  <exercises>
-    <title>Algebraic Substitution</title>
     <exercisegroup>
       <title>Algebraic Substitution</title>
       <introduction>

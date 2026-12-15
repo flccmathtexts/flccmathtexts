@@ -1260,7 +1260,7 @@
           </p>
         </statement>
       </exercise>
-      <exercise>
+      <exercise xml:id="catering-rate">
         <statement>
           <p>
             A caterer's fee for a wedding depends on the number of invited guests.
@@ -1736,7 +1736,7 @@
       <exercise>
         <statement>
           <p>
-            (This question is a continuation of question #21.) A caterer's fee for a wedding depends on the number of invited guests.
+            This question continues <xref ref="catering-rate" text="type-global"/>. A caterer's fee for a wedding depends on the number of invited guests.
             She uses the formula <m>C(x) = 35x + 800</m> to set her prices,
             where <m>x</m> is the number of guests.
             <ol marker="a">
@@ -1760,14 +1760,19 @@
               </li>
               <li>
                 <p>
-                  Both these average costs you calculated here and the average rates of change you calculated in #21 can be thought of as the cost per guest invited.
-                  Yet the amounts are different.
-                  Explain the difference in practical terms between the cost-per-guest values you calculated in #21 and the cost-per-guest you calculated here.
+                  Compare the average costs per guest in parts (a) through (c) with the average rates of change in <xref ref="catering-rate" text="type-global"/>.
+                  What does each measure tell you about the cost of inviting guests?
                 </p>
               </li>
             </ol>
           </p>
         </statement>
+        <solution>
+          <p>a. <m>C(80)=\$3{,}600</m>, or <m>\$45.00</m> per guest.</p>
+          <p>b. <m>C(115)=\$4{,}825</m>, or about <m>\$41.96</m> per guest.</p>
+          <p>c. <m>C(90)=\$3{,}950</m>, or about <m>\$43.89</m> per guest.</p>
+          <p>d. Each additional guest increases the fee by <m>\$35</m>. The average cost per guest, <m>C(x)/x=35+800/x</m>, also includes each guest’s share of the fixed <m>\$800</m> fee.</p>
+        </solution>
       </exercise>
     </exercises></subsubsection>
   </subsection>
